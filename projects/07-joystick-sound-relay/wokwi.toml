@@ -1,0 +1,8 @@
+[wokwi]
+version = 1
+firmware = "build/07-joystick-sound-relay.ino.hex"
+
+[preview]
+delay_ms = 1500
+width = 1200
+height = 800
