@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "embedded-hub",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "tilt1",
+      "top": 310,
+      "left": 100,
+      "attrs": { "color": "red", "label": "TILT" }
+    },
+    { "type": "wokwi-buzzer", "id": "buzzer1", "top": 90, "left": 326, "attrs": {} },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonar1",
+      "top": 200,
+      "left": 326,
+      "attrs": { "distance": "80" }
+    }
+  ],
+  "connections": [
+    ["uno:2", "tilt1:1.l", "green", ["v0"]],
+    ["tilt1:2.l", "uno:GND.1", "black", ["v0"]],
+    ["buzzer1:1", "uno:GND.2", "black", ["v0"]],
+    ["uno:12", "buzzer1:2", "green", ["v0"]],
+    ["sonar1:VCC", "uno:5V", "red", ["v0"]],
+    ["sonar1:GND", "uno:GND.2", "black", ["v0"]],
+    ["sonar1:TRIG", "uno:7", "yellow", ["v0"]],
+    ["sonar1:ECHO", "uno:6", "blue", ["v0"]]
+  ],
+  "dependencies": {}
+}
