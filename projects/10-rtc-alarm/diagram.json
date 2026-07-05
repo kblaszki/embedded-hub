@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "embedded-hub",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
+    { "type": "wokwi-ds1307", "id": "rtc1", "top": 90, "left": 326, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": 80, "left": 480, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": 40, "left": 530, "attrs": { "color": "red" } }
+  ],
+  "connections": [
+    ["rtc1:VCC", "uno:5V", "red", ["v0"]],
+    ["rtc1:GND", "uno:GND.1", "black", ["v0"]],
+    ["rtc1:SDA", "uno:A4", "green", ["v0"]],
+    ["rtc1:SCL", "uno:A5", "blue", ["v0"]],
+    ["uno:13", "r1:1", "green", ["v0"]],
+    ["r1:2", "led1:A", "green", ["v0"]],
+    ["led1:C", "uno:GND.2", "black", ["v0"]]
+  ],
+  "dependencies": {}
+}
