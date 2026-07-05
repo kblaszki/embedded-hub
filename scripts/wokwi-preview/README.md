@@ -45,7 +45,7 @@ offset_top = 0
 - `width` / `height` — iframe and viewport size
 - `offset_left` / `offset_top` — optional fine-tune after auto-centering
 
-Centering runs automatically only for **single-part** diagrams. Multi-part circuits are not shifted. The committed `diagram.json` is never modified.
+Centering runs automatically for all diagrams using approximate part bounding boxes. The committed `diagram.json` is never modified.
 
 ## Troubleshooting
 

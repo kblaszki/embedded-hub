@@ -18,6 +18,8 @@ Use Wokwi when you want to:
 
 Both Wokwi files live **in the project folder** next to the sketch, e.g. `projects/00-blink/`.
 
+In Cursor/VS Code, `diagram.json` opens as **plain JSON** (see `.vscode/settings.json`). Use **Wokwi: Start Simulator** to view the circuit; the visual diagram editor requires a Wokwi Hobby+ plan.
+
 ## diagram.json basics
 
 JSON with two main arrays:
@@ -148,7 +150,7 @@ offset_top = 0
 
 `delay_ms` controls how long the simulation runs before the screenshot (e.g. catch LED on-state). The preview reflects the compile-time `DEMO` constant in each sketch.
 
-Circuits are **auto-centered** in the preview frame when the diagram has only one part (e.g. `00-blink`). Multi-part diagrams are left as-is. Optional `offset_left` / `offset_top` in `[preview]` fine-tune any project.
+Centering runs automatically from approximate part bounding boxes. Optional `offset_left` / `offset_top` in `[preview]` fine-tune any project.
 
 See [scripts/wokwi-preview/README.md](scripts/wokwi-preview/README.md) for troubleshooting.
 

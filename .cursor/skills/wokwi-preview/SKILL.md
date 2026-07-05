@@ -67,7 +67,7 @@ On Windows PowerShell use `;` instead of `&&` between commands if needed.
 Check that `projects/NN-name/schematics/preview.png` exists and looks correct.
 
 - Single-part diagrams (e.g. `00-blink`) are auto-centered in the frame.
-- Multi-part diagrams are not shifted — Wokwi embed frames them as designed.
+- Multi-part diagrams are also auto-centered using approximate part bounding boxes.
 - Preview reflects compile-time `DEMO` constant in `.ino` when applicable.
 - Tune timing via `[preview] delay_ms` in `wokwi.toml`; fine-tune position via `offset_left` / `offset_top`.
 

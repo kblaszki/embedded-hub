@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "author": "embedded-hub",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
+    { "type": "wokwi-74hc595", "id": "sr1", "top": 80, "left": 326, "attrs": {} },
+    {
+      "type": "wokwi-7segment",
+      "id": "seg1",
+      "top": 60,
+      "left": 480,
+      "attrs": { "digits": "4", "common": "cathode", "color": "red" }
+    },
+    { "type": "wokwi-resistor", "id": "r1", "top": 304, "left": 280, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 304, "left": 330, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 304, "left": 380, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r4", "top": 304, "left": 430, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    ["uno:8", "sr1:DS", "green", ["v0"]],
+    ["uno:9", "sr1:STCP", "yellow", ["v0"]],
+    ["uno:10", "sr1:SHCP", "blue", ["v0"]],
+    ["uno:5V", "sr1:VCC", "red", ["v0"]],
+    ["uno:5V", "sr1:MR", "red", ["v0"]],
+    ["uno:GND.1", "sr1:GND", "black", ["v0"]],
+    ["uno:GND.1", "sr1:OE", "black", ["v0"]],
+    ["sr1:Q0", "seg1:DP", "green", ["v0"]],
+    ["sr1:Q1", "seg1:G", "green", ["v0"]],
+    ["sr1:Q2", "seg1:F", "green", ["v0"]],
+    ["sr1:Q3", "seg1:E", "green", ["v0"]],
+    ["sr1:Q4", "seg1:D", "green", ["v0"]],
+    ["sr1:Q5", "seg1:C", "green", ["v0"]],
+    ["sr1:Q6", "seg1:B", "green", ["v0"]],
+    ["sr1:Q7", "seg1:A", "green", ["v0"]],
+    ["uno:2", "r1:1", "orange", ["v0"]],
+    ["r1:2", "seg1:DIG1", "orange", ["v0"]],
+    ["uno:3", "r2:1", "orange", ["v0"]],
+    ["r2:2", "seg1:DIG2", "orange", ["v0"]],
+    ["uno:4", "r3:1", "orange", ["v0"]],
+    ["r3:2", "seg1:DIG3", "orange", ["v0"]],
+    ["uno:5", "r4:1", "orange", ["v0"]],
+    ["r4:2", "seg1:DIG4", "orange", ["v0"]]
+  ],
+  "dependencies": {}
+}
