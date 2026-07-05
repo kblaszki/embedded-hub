@@ -1,0 +1,8 @@
+[wokwi]
+version = 1
+firmware = "build/09-keypad-door.ino.hex"
+
+[preview]
+delay_ms = 1500
+width = 1200
+height = 800

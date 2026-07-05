@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "embedded-hub",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 80, "left": 80, "attrs": {} },
+    { "type": "wokwi-membrane-keypad", "id": "kp1", "top": 60, "left": 326, "attrs": {} },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": 380,
+      "left": 400,
+      "attrs": { "common": "cathode" }
+    }
+  ],
+  "connections": [
+    ["kp1:R1", "uno:4", "green", ["v0"]],
+    ["kp1:R2", "uno:5", "green", ["v0"]],
+    ["kp1:R3", "uno:6", "green", ["v0"]],
+    ["kp1:R4", "uno:7", "green", ["v0"]],
+    ["kp1:C1", "uno:2", "blue", ["v0"]],
+    ["kp1:C2", "uno:3", "blue", ["v0"]],
+    ["kp1:C3", "uno:8", "blue", ["v0"]],
+    ["kp1:C4", "uno:12", "blue", ["v0"]],
+    ["rgb1:COM", "uno:GND.1", "black", ["v0"]],
+    ["uno:9", "rgb1:R", "red", ["v0"]],
+    ["uno:10", "rgb1:G", "green", ["v0"]],
+    ["uno:11", "rgb1:B", "blue", ["v0"]]
+  ],
+  "dependencies": {}
+}
