@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "embedded-hub",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
+    { "type": "wokwi-ir-receiver", "id": "ir1", "top": 310, "left": 100, "attrs": {} },
+    { "type": "wokwi-stepper-motor", "id": "step1", "top": 40, "left": 326, "attrs": { "size": "17" } }
+  ],
+  "connections": [
+    ["ir1:VCC", "uno:5V", "red", ["v0"]],
+    ["ir1:GND", "uno:GND.1", "black", ["v0"]],
+    ["ir1:OUT", "uno:3", "green", ["v0"]],
+    ["step1:A+", "uno:4", "orange", ["v0"]],
+    ["step1:A-", "uno:5", "brown", ["v0"]],
+    ["step1:B+", "uno:6", "yellow", ["v0"]],
+    ["step1:B-", "uno:7", "blue", ["v0"]]
+  ],
+  "dependencies": {}
+}
