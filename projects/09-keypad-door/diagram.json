@@ -3,13 +3,13 @@
   "author": "embedded-hub",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-arduino-uno", "id": "uno", "top": 80, "left": 80, "attrs": {} },
-    { "type": "wokwi-membrane-keypad", "id": "kp1", "top": 60, "left": 326, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-membrane-keypad", "id": "kp1", "top": -20, "left": 246, "attrs": {} },
     {
       "type": "wokwi-rgb-led",
       "id": "rgb1",
-      "top": 380,
-      "left": 400,
+      "top": 300,
+      "left": 320,
       "attrs": { "common": "cathode" }
     }
   ],

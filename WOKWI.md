@@ -144,13 +144,13 @@ Optional `[preview]` section in `wokwi.toml`:
 delay_ms = 1500
 width = 1200
 height = 675
-offset_left = 0   # optional fine-tune after auto-center
+offset_left = 0   # optional fine-tune after auto-center (projects 00–04 only)
 offset_top = 0
 ```
 
 `delay_ms` controls how long the simulation runs before the screenshot (e.g. catch LED on-state). The preview reflects the compile-time `DEMO` constant in each sketch.
 
-Centering runs automatically from approximate part bounding boxes. Optional `offset_left` / `offset_top` in `[preview]` fine-tune any project.
+For projects `00`–`04`, centering runs at capture time from approximate part bounding boxes (committed `diagram.json` is never modified). Projects `05+` use `diagram.json` coordinates as-is.
 
 See [scripts/wokwi-preview/README.md](scripts/wokwi-preview/README.md) for troubleshooting.
 

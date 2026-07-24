@@ -3,19 +3,19 @@
   "author": "embedded-hub",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
-    { "type": "wokwi-74hc595", "id": "sr1", "top": 80, "left": 326, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-74hc595", "id": "sr1", "top": -40, "left": 200, "attrs": {} },
     {
       "type": "wokwi-7segment",
       "id": "seg1",
-      "top": 60,
-      "left": 480,
+      "top": -70,
+      "left": 400,
       "attrs": { "digits": "4", "common": "cathode", "color": "red" }
     },
-    { "type": "wokwi-resistor", "id": "r1", "top": 304, "left": 280, "attrs": { "value": "220" } },
-    { "type": "wokwi-resistor", "id": "r2", "top": 304, "left": 330, "attrs": { "value": "220" } },
-    { "type": "wokwi-resistor", "id": "r3", "top": 304, "left": 380, "attrs": { "value": "220" } },
-    { "type": "wokwi-resistor", "id": "r4", "top": 304, "left": 430, "attrs": { "value": "220" } }
+    { "type": "wokwi-resistor", "id": "r1", "top": 130, "left": 180, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 130, "left": 230, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 130, "left": 280, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r4", "top": 130, "left": 330, "attrs": { "value": "220" } }
   ],
   "connections": [
     ["uno:8", "sr1:DS", "green", ["v0"]],

@@ -84,15 +84,15 @@ async function captureOnce(projectPath) {
   }
 
   const diagramRaw = readFileSync(join(absoluteProject, 'diagram.json'), 'utf8');
-  const diagram = centerDiagramForPreview(
-    diagramRaw,
-    config.preview.width,
-    config.preview.height,
-    {
-      left: config.preview.offset_left,
-      top: config.preview.offset_top,
-    },
-  );
+  // Projects 05+ keep diagram.json coordinates as-is (no runtime centering).
+  const projectOrdinal = Number((projectPath.match(/projects\/(\d+)-/) ?? [])[1]);
+  const skipCentering = Number.isFinite(projectOrdinal) && projectOrdinal >= 5;
+  const diagram = skipCentering
+    ? diagramRaw
+    : centerDiagramForPreview(diagramRaw, config.preview.width, config.preview.height, {
+        left: config.preview.offset_left,
+        top: config.preview.offset_top,
+      });
   const firmwareBytes = readFileSync(firmwarePath);
   const firmwareName = config.firmware.split('/').pop() ?? 'firmware.hex';
 

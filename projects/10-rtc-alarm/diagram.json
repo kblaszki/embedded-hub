@@ -3,10 +3,10 @@
   "author": "embedded-hub",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-arduino-uno", "id": "uno", "top": 100, "left": 80, "attrs": {} },
-    { "type": "wokwi-ds1307", "id": "rtc1", "top": 90, "left": 326, "attrs": {} },
-    { "type": "wokwi-resistor", "id": "r1", "top": 80, "left": 480, "attrs": { "value": "220" } },
-    { "type": "wokwi-led", "id": "led1", "top": 40, "left": 530, "attrs": { "color": "red" } }
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ds1307", "id": "rtc1", "top": -10, "left": 246, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": -20, "left": 400, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": -60, "left": 450, "attrs": { "color": "red" } }
   ],
   "connections": [
     ["rtc1:VCC", "uno:5V", "red", ["v0"]],

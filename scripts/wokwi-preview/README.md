@@ -45,7 +45,7 @@ offset_top = 0
 - `width` / `height` — iframe and viewport size
 - `offset_left` / `offset_top` — optional fine-tune after auto-centering
 
-Centering runs automatically for all diagrams using approximate part bounding boxes. The committed `diagram.json` is never modified.
+For projects `00`–`04`, centering runs at capture time using approximate part bounding boxes (committed `diagram.json` is never modified). Projects `05+` use `diagram.json` coordinates as-is.
 
 ## Troubleshooting
 

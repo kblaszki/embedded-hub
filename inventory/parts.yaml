@@ -9,8 +9,9 @@ meta:
 
 kits:
   - id: kit-01-uno-learning
-    name: Arduino UNO comprehensive learning kit
+    name: TENSTAR ROBOT - RFID Starter Kit (Arduino UNO R3)
     manifest: kits/kit-01-uno.md
+    product_url: https://pl.aliexpress.com/item/1005005970564532.html
     board: arduino-uno-r3
   - id: kit-02-sensors-45
     name: 45-in-1 sensor module kit
@@ -61,6 +62,8 @@ passives:
     used_in:
       - 01-led-buttons
       - 04-shift-register
+      - 08-lcd-sensors
+      - 10-rtc-alarm
     notes: Kit 01 includes 5 pcs; use with series resistor.
 
   - id: led-5mm-blue
@@ -235,7 +238,9 @@ passives:
     interface: pwm
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 02-rgb-led
+      - 09-keypad-door
     notes: 3-color RGB LED module on PCB; common cathode or anode — verify silkscreen.
 
   - id: rgb-led-smd
@@ -245,7 +250,8 @@ passives:
     interface: pwm
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 09-keypad-door
     notes: Surface-mount RGB on breakout; verify common anode/cathode.
 
   - id: led-dual-3mm-cc
@@ -255,7 +261,8 @@ passives:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 09-keypad-door
     notes: Two-color 3 mm LED module; common cathode typical.
 
   - id: led-dual-color
@@ -265,7 +272,8 @@ passives:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 09-keypad-door
     notes: Two-pin or three-pin dual LED breakout.
 
 modules:
@@ -287,7 +295,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Drives itself when powered; digital HIGH typical.
 
   - id: buzzer-passive-small
@@ -297,7 +306,8 @@ modules:
     interface: pwm
     voltage: 5v
     kits: [kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Needs square wave / tone(); smaller than kit 01 buzzer board.
 
   - id: laser-module
@@ -307,7 +317,8 @@ modules:
     interface: pwm
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Laser diode on breakout; avoid direct eye exposure.
 
   - id: ir-transmitter
@@ -317,7 +328,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: IR LED transmitter; pair with ir-receiver for tests.
 
   - id: rotary-encoder
@@ -327,7 +339,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: CLK/DT/SW pins typical; debounce in software.
 
   - id: magic-light-cup
@@ -337,7 +350,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Tilt-activated RGB LED board; shake or invert to trigger.
 
   - id: reed-switch-mini
@@ -347,7 +361,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Magnetic proximity switch on small PCB.
 
   - id: reed-switch-large
@@ -357,7 +372,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Larger reed switch breakout than mini variant.
 
   - id: breadboard-power
@@ -367,7 +383,8 @@ modules:
     interface: none
     voltage: both
     kits: [kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: 3.3 V / 5 V rails for breadboard; external DC input typical.
 
   - id: buck-mp1584
@@ -377,7 +394,8 @@ modules:
     interface: none
     voltage: both
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Step-down DC-DC; adjust output before connecting loads.
 
   - id: sd-card-module
@@ -387,7 +405,8 @@ modules:
     interface: spi
     voltage: 3v3
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: SPI microSD breakout; 3.3 V logic.
 
   - id: ps2-joystick
@@ -397,7 +416,8 @@ modules:
     interface: gpio
     voltage: 3v3
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: PlayStation-style pad; many GPIO lines; 3.3 V typical.
 
   - id: led-blink-auto
@@ -407,7 +427,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Self-flashing LED on PCB; power only, no MCU pin required.
 
   - id: l298n-motor-driver
@@ -417,7 +438,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-03-4wd]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Drives two DC motor channels (four wires per side); external motor supply recommended.
 
   - id: 74hc595
@@ -429,6 +451,7 @@ modules:
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
     used_in:
       - 04-shift-register
+      - 05-four-digit-7seg
     notes: 8-bit SIPO.
 
   - id: photoresistor
@@ -449,7 +472,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 11-ir-stepper
     notes: Use with IR remote; IRremote or similar library.
 
   - id: ir-remote
@@ -459,7 +483,8 @@ modules:
     interface: none
     voltage: both
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 11-ir-stepper
     notes: Paired with ir-receiver; battery often included in remote.
 
   - id: relay-1ch
@@ -469,7 +494,8 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
     notes: Often opto-isolated; do not drive heavy loads from Arduino 5V pin.
 
   - id: sound-sensor
@@ -479,7 +505,8 @@ modules:
     interface: analog
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
     notes: Microphone / sound level board; analog + digital out typical.
 
   - id: sound-microphone
@@ -489,7 +516,8 @@ modules:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
     notes: KY-038 class board; separate from kit 01 sound-sensor.
 
   - id: rtc-module
@@ -499,7 +527,9 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 10-rtc-alarm
     notes: RTC board; DS1302 in kit 02 — check chip and backup battery.
 
   - id: uln2003-stepper-driver
@@ -509,7 +539,9 @@ modules:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 11-ir-stepper
     notes: 4-pin connector to 28BYJ-48 stepper.
 
   - id: rfid-rc522
@@ -519,7 +551,9 @@ modules:
     interface: spi
     voltage: 3v3
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 12-rfid-servo
     notes: 3.3 V logic; level shifters or 3.3 V board recommended on 5 V Uno.
 
   - id: rfid-key-fob
@@ -529,7 +563,9 @@ modules:
     interface: none
     voltage: both
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 12-rfid-servo
     notes: Works with rfid-rc522.
 
   - id: rfid-card
@@ -539,7 +575,9 @@ modules:
     interface: none
     voltage: both
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 12-rfid-servo
     notes: Works with rfid-rc522.
 
 sensors:
@@ -550,7 +588,9 @@ sensors:
     interface: onewire
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
+      - 08-lcd-sensors
     notes: Waterproof probe or TO-92 on breakout; 4.7 kΩ pull-up may be needed.
 
   - id: flame-sensor
@@ -560,7 +600,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 07-joystick-sound-relay
     notes: IR flame detection; analog and digital outputs.
 
   - id: tilt-switch
@@ -570,7 +611,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Ball / tilt switch module; orientation alarm.
 
   - id: temp-sensor-module
@@ -580,7 +622,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Separate from DS18B20; often LM35 or NTC on PCB — verify chip. Kit 02 includes 2 boards.
 
   - id: water-sensor
@@ -590,7 +633,9 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-01-uno-learning, kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
+      - 08-lcd-sensors
     notes: Exposed trace sensor; keep dry when not testing.
 
   - id: joystick-xy
@@ -600,7 +645,9 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
+      - 07-joystick-sound-relay
     notes: Two potentiometers + SW pin; analogRead on X/Y.
 
   - id: soil-moisture
@@ -610,7 +657,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Capacitive or resistive probe; keep electronics dry.
 
   - id: dht-temp-humidity
@@ -619,8 +667,10 @@ sensors:
     status: owned
     interface: gpio
     voltage: 5v
-    kits: [kit-02-sensors-45, kit-04-esp32-keyestudio]
-    used_in: []
+    kits: [kit-01-uno-learning, kit-02-sensors-45, kit-04-esp32-keyestudio]
+    used_in:
+      - 06-proximity-alarms
+      - 08-lcd-sensors
     notes: DHT11 or DHT22 on PCB; single data pin.
 
   - id: gyro-module
@@ -630,7 +680,8 @@ sensors:
     interface: i2c
     voltage: 3v3
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: 6-axis IMU typical; I2C address 0x68 or 0x69.
 
   - id: pulse-sensor
@@ -640,7 +691,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Photoplethysmography clip; analog heartbeat waveform.
 
   - id: mic-sensitivity
@@ -650,7 +702,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Adjustable gain mic board; analog and digital outs.
 
   - id: touch-metal
@@ -660,7 +713,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Capacitive metal pad; digital output typical.
 
   - id: hall-switch
@@ -670,7 +724,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Digital Hall switch; magnet proximity.
 
   - id: hall-linear
@@ -680,7 +735,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Analog output vs magnetic field strength.
 
   - id: hall-analog
@@ -690,7 +746,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Linear Hall variant; verify vs hall-linear board silkscreen.
 
   - id: hall-magnetic
@@ -700,7 +757,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Digital Hall effect board; separate from hall-switch variant.
 
   - id: ultrasonic-hcsr04
@@ -709,8 +767,9 @@ sensors:
     status: owned
     interface: gpio
     voltage: 5v
-    kits: [kit-02-sensors-45, kit-03-4wd, kit-04-esp32-keyestudio]
-    used_in: []
+    kits: [kit-01-uno-learning, kit-02-sensors-45, kit-03-4wd, kit-04-esp32-keyestudio]
+    used_in:
+      - 06-proximity-alarms
     notes: TRIG/ECHO pins; NewPing or similar library.
 
   - id: knock-sensor
@@ -720,7 +779,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Vibration piezo knock board; digital or analog out.
 
   - id: obstacle-ir
@@ -730,7 +790,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: IR proximity sensor; digital output when object near.
 
   - id: impact-sensor
@@ -740,7 +801,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Spring or ball shock detector; digital trigger.
 
   - id: vibration-switch
@@ -750,7 +812,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Vibration-activated switch; digital output.
 
   - id: optical-break
@@ -760,7 +823,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-02-sensors-45]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Slot-type interrupter; beam broken when object inserted.
 
   - id: line-tracker-module
@@ -770,7 +834,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-03-4wd]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Multi-channel IR reflectance board for line follow; analog outputs typical.
 
   - id: lm35
@@ -780,7 +845,8 @@ sensors:
     interface: analog
     voltage: 5v
     kits: [kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Linear °C output; 10 mV/°C typical.
 
   - id: pir-motion
@@ -790,7 +856,8 @@ sensors:
     interface: gpio
     voltage: 5v
     kits: [kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: HC-SR501 class; digital out on motion.
 
 actuators:
@@ -801,7 +868,9 @@ actuators:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
+      - 11-ir-stepper
     notes: Use with uln2003-stepper-driver; external 5 V supply for torque.
 
   - id: servo-sg90
@@ -811,7 +880,9 @@ actuators:
     interface: pwm
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
+      - 12-rfid-servo
     notes: Servo library; adequate 5 V current recommended.
 
   - id: dc-motor-130
@@ -821,7 +892,8 @@ actuators:
     interface: gpio
     voltage: 5v
     kits: [kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Small brushed motor; drive via transistor or driver board.
 
   - id: fan-dc-small
@@ -831,7 +903,8 @@ actuators:
     interface: gpio
     voltage: 5v
     kits: [kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Fan blade on motor; used with S8050 driver in kit projects.
 
   - id: gear-motor-tt
@@ -841,7 +914,8 @@ actuators:
     interface: gpio
     voltage: 5v
     kits: [kit-03-4wd]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Yellow TT motor typical; driven via L298N H-bridge.
 
   - id: tire-tt
@@ -851,7 +925,8 @@ actuators:
     interface: none
     voltage: both
     kits: [kit-03-4wd]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Press-fit on TT motor shaft; ~65 mm diameter typical.
 
 displays:
@@ -862,7 +937,8 @@ displays:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 06-proximity-alarms
     notes: Common cathode or anode — verify before wiring.
 
   - id: 7seg-common-cathode
@@ -883,7 +959,8 @@ displays:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 05-four-digit-7seg
     notes: Often TM1637 or bare 4-digit CC; check driver chip.
 
   - id: led-matrix-8x8
@@ -903,7 +980,8 @@ displays:
     interface: i2c
     voltage: 5v
     kits: [kit-01-uno-learning]
-    used_in: []
+    used_in:
+      - 08-lcd-sensors
     notes: LiquidCrystal I2C; address 0x27 or 0x3F typical.
 
   - id: lcd128x32-i2c
@@ -923,7 +1001,8 @@ displays:
     interface: gpio
     voltage: 5v
     kits: [kit-01-uno-learning, kit-04-esp32-keyestudio]
-    used_in: []
+    used_in:
+      - 09-keypad-door
     notes: 8 pins; Keypad library; scan rows/columns.
 
 tools:

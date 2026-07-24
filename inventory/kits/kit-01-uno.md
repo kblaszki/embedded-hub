@@ -1,4 +1,8 @@
-# Learning kit 01 — Arduino UNO comprehensive set
+# Learning kit 01 — TENSTAR ROBOT - RFID Starter Kit (Arduino UNO R3)
+
+**Product:** [TENSTAR ROBOT - RFID Starter Kit (Arduino UNO R3)](https://pl.aliexpress.com/item/1005005970564532.html) (AliExpress)
+
+Lesson track: [lessons/kit-01-uno/](../../lessons/kit-01-uno/) (20 lessons).
 
 ## Contents
 
@@ -29,6 +33,8 @@
 | 1 | Micro servo 9 g (SG90 class) | `servo-sg90` |
 | 1 | LCD 1602 with I2C backpack | `lcd1602-i2c` |
 | 1 | XY joystick module | `joystick-xy` |
+| 1 | Ultrasonic distance sensor module (HC-SR04 class) | `ultrasonic-hcsr04` |
+| 1 | Temperature and humidity sensor module (DHT11 class) | `dht-temp-humidity` |
 | 1 | Temperature sensor module (analog/DHT-class) | `temp-sensor-module` |
 | 1 | Water level / rain detection module | `water-sensor` |
 | 1 | RFID reader module (RC522 class) | `rfid-rc522` |

@@ -3,9 +3,9 @@
   "author": "embedded-hub",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-arduino-uno", "id": "uno", "top": 80, "left": 80, "attrs": {} },
-    { "type": "board-mfrc522", "id": "rfid1", "top": 60, "left": 326, "attrs": {} },
-    { "type": "wokwi-servo", "id": "servo1", "top": 280, "left": 360, "attrs": {} }
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "board-mfrc522", "id": "rfid1", "top": -20, "left": 246, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": 180, "left": 280, "attrs": {} }
   ],
   "connections": [
     ["rfid1:3.3V", "uno:3.3V", "red", ["v0"]],

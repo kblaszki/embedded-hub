@@ -3,20 +3,20 @@
   "author": "embedded-hub",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-arduino-uno", "id": "uno", "top": 80, "left": 80, "attrs": {} },
-    { "type": "wokwi-analog-joystick", "id": "joy1", "top": 280, "left": 60, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-analog-joystick", "id": "joy1", "top": 200, "left": -20, "attrs": {} },
     {
       "type": "wokwi-potentiometer",
       "id": "sound1",
-      "top": 420,
-      "left": 60,
+      "top": 340,
+      "left": -20,
       "attrs": { "value": "10k" }
     },
-    { "type": "wokwi-resistor", "id": "r1", "top": 100, "left": 326, "attrs": { "value": "220" } },
-    { "type": "wokwi-led", "id": "led1", "top": 60, "left": 390, "attrs": { "color": "yellow" } },
-    { "type": "wokwi-relay-module", "id": "relay1", "top": 280, "left": 326, "attrs": {} },
-    { "type": "wokwi-resistor", "id": "r2", "top": 180, "left": 326, "attrs": { "value": "220" } },
-    { "type": "wokwi-led", "id": "led2", "top": 140, "left": 390, "attrs": { "color": "green" } }
+    { "type": "wokwi-resistor", "id": "r1", "top": 20, "left": 246, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": -20, "left": 310, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 200, "left": 246, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r2", "top": 100, "left": 246, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led2", "top": 60, "left": 310, "attrs": { "color": "green" } }
   ],
   "connections": [
     ["joy1:VCC", "uno:5V", "red", ["v0"]],

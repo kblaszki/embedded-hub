@@ -14,6 +14,7 @@ Catalog of boards and components you **physically own** (or plan to buy). Used t
 | File | Contents |
 |------|----------|
 | [kits/](kits/) | Learning kit manifests |
+| [lessons/](../lessons/) | Kit lesson tracks (TENSTAR manual, etc.) |
 | [parts.yaml](parts.yaml) | Master list — boards, modules, passives, tools |
 | [boards.md](boards.md) | MCU boards (Uno, ESP32) |
 | [passives.md](passives.md) | Resistors, capacitors, LEDs, buttons |
@@ -49,6 +50,18 @@ Cross-check [../README.md](../README.md#projects). When suggesting new work, pre
 | 02 | rgb-led | RGB LED, PWM |
 | 03 | buzzer | Buzzer (active/passive) |
 | 04 | shift-register | 74HC595, LEDs, 7-segment, LDR |
+| 05 | four-digit-7seg | 4-digit 7-seg + 74HC595 |
+| 06 | proximity-alarms | Tilt, ultrasonic, buzzer |
+| 07 | joystick-sound-relay | Joystick, sound sensor, relay |
+| 08 | lcd-sensors | I2C LCD, rain, DS18B20, DHT11 |
+| 09 | keypad-door | Keypad, RGB |
+| 10 | rtc-alarm | DS1302 RTC |
+| 11 | ir-stepper | IR remote, stepper |
+| 12 | rfid-servo | RC522 RFID, servo |
+
+## Learning path
+
+Follow [lessons/kit-01-uno/](../lessons/kit-01-uno/) for the [TENSTAR ROBOT RFID Starter Kit](https://pl.aliexpress.com/item/1005005970564532.html) curriculum (20 lessons → projects 00–12).
 
 ## Asking for project ideas
 
