@@ -33,3 +33,5 @@ None.
 ## Repo project
 
 [projects/06-proximity-alarms](../../projects/06-proximity-alarms/) — set `MODE` to `Tilt`
+
+**Details:** [docs/overview.md](../../projects/06-proximity-alarms/docs/overview.md) — signal flow, pins, and configuration.

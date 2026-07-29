@@ -34,6 +34,8 @@ Set a time-based alarm with a DS1302 RTC module; turn on an LED when the program
 
 [projects/10-rtc-alarm](../../projects/10-rtc-alarm/)
 
+**Details:** [docs/overview.md](../../projects/10-rtc-alarm/docs/overview.md) — signal flow, pins, and configuration.
+
 ## Notes
 
 Install backup battery on the RTC module if not already fitted. Chip may be DS1302 or DS3231 — verify silkscreen on `rtc-module`.

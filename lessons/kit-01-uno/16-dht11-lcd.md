@@ -35,6 +35,8 @@ Read temperature and relative humidity from a DHT11 module and display both valu
 
 [projects/08-lcd-sensors](../../projects/08-lcd-sensors/) — set `MODE` to `Dht11`
 
+**Details:** [docs/overview.md](../../projects/08-lcd-sensors/docs/overview.md) — signal flow, pins, and configuration.
+
 ## Notes
 
 TENSTAR kit lists DHT11 explicitly. If your board is labeled differently, check whether `temp-sensor-module` in inventory is DHT11 or another chip (LM35/NTC).

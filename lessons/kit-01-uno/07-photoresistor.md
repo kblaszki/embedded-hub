@@ -34,3 +34,5 @@ None.
 ## Repo project
 
 [projects/04-shift-register](../../projects/04-shift-register/) — set `DEMO` to `LightBar`
+
+**Details:** [docs/overview.md](../../projects/04-shift-register/docs/overview.md) — signal flow, pins, and configuration.

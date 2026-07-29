@@ -33,3 +33,5 @@ None.
 ## Repo project
 
 [projects/02-rgb-led](../../projects/02-rgb-led/)
+
+**Details:** [docs/overview.md](../../projects/02-rgb-led/docs/overview.md) — signal flow, pins, and configuration.

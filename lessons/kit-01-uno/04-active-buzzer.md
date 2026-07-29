@@ -32,3 +32,5 @@ None.
 ## Repo project
 
 [projects/03-buzzer](../../projects/03-buzzer/) — set `BUZZER` to `Active`
+
+**Details:** [docs/overview.md](../../projects/03-buzzer/docs/overview.md) — signal flow, pins, and configuration.

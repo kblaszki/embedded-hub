@@ -34,3 +34,5 @@ None.
 ## Repo project
 
 [projects/05-four-digit-7seg](../../projects/05-four-digit-7seg/)
+
+**Details:** [docs/overview.md](../../projects/05-four-digit-7seg/docs/overview.md) — signal flow, pins, and configuration.

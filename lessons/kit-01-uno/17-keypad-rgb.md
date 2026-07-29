@@ -33,3 +33,5 @@ Build a simple door-lock UI: enter a passcode on a 4×4 membrane keypad; show su
 ## Repo project
 
 [projects/09-keypad-door](../../projects/09-keypad-door/)
+
+**Details:** [docs/overview.md](../../projects/09-keypad-door/docs/overview.md) — signal flow, pins, and configuration.

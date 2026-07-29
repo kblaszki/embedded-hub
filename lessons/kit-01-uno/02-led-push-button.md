@@ -34,3 +34,5 @@ None.
 ## Repo project
 
 [projects/01-led-buttons](../../projects/01-led-buttons/)
+
+**Details:** [docs/overview.md](../../projects/01-led-buttons/docs/overview.md) — signal flow, pins, and configuration.

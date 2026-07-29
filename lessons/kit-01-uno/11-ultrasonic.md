@@ -34,6 +34,8 @@ None (manual pulse timing) or NewPing (optional).
 
 [projects/06-proximity-alarms](../../projects/06-proximity-alarms/) — set `MODE` to `Ultrasonic`
 
+**Details:** [docs/overview.md](../../projects/06-proximity-alarms/docs/overview.md) — signal flow, pins, and configuration.
+
 ## Notes
 
 Listed in the TENSTAR kit material list. Also in [inventory/parts.yaml](../../inventory/parts.yaml) via kit 01 manifest entry `ultrasonic-hcsr04`.

@@ -35,3 +35,5 @@ Read RFID tags (card or key fob) with an RC522 module over SPI and move an SG90 
 ## Repo project
 
 [projects/12-rfid-servo](../../projects/12-rfid-servo/)
+
+**Details:** [docs/overview.md](../../projects/12-rfid-servo/docs/overview.md) — signal flow, pins, and configuration.

@@ -36,3 +36,5 @@ Decode IR remote button presses with a VS1838B receiver and control a 28BYJ-48 s
 ## Repo project
 
 [projects/11-ir-stepper](../../projects/11-ir-stepper/)
+
+**Details:** [docs/overview.md](../../projects/11-ir-stepper/docs/overview.md) — signal flow, pins, and configuration.

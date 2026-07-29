@@ -33,3 +33,5 @@ Read a rain / water level sensor on an analog pin, convert the value to a moistu
 ## Repo project
 
 [projects/08-lcd-sensors](../../projects/08-lcd-sensors/) — set `MODE` to `Rain`
+
+**Details:** [docs/overview.md](../../projects/08-lcd-sensors/docs/overview.md) — signal flow, pins, and configuration.

@@ -31,3 +31,5 @@ None (Arduino core only).
 ## Repo project
 
 [projects/00-blink](../../projects/00-blink/)
+
+**Details:** [docs/overview.md](../../projects/00-blink/docs/overview.md) — signal flow, pins, and configuration.

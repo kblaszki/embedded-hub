@@ -34,3 +34,5 @@ None.
 ## Repo project
 
 [projects/07-joystick-sound-relay](../../projects/07-joystick-sound-relay/) — set `MODE` to `SoundRelay`
+
+**Details:** [docs/overview.md](../../projects/07-joystick-sound-relay/docs/overview.md) — signal flow, pins, and configuration.
