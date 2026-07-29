@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — 74HC595 LED chase" />
 
+If you are new, read [docs/overview.md](docs/overview.md) first (signal flow).
+
 ## Goal
 
 Learn the 74HC595 serial-in parallel-out shift register with `shiftOut()` — expand 3 Arduino pins into 8 outputs.

@@ -37,6 +37,14 @@
 | VCC | 5V |
 | GND | GND |
 
+## Why these pins
+
+| Pins | Why |
+|------|-----|
+| D8 / D9 / D10 | Three GPIOs for `shiftOut` (data / latch / clock) — convention shared with project 05 |
+| A0 | ADC for photoresistor divider (LightBar only) |
+| Q0–Q7 | Parallel outputs after each latch |
+
 ## Libraries
 
 None. Uses Arduino core (`pinMode`, `digitalWrite`, `shiftOut`, `analogRead`, `delay`).

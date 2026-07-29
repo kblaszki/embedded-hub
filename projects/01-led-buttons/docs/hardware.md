@@ -19,6 +19,13 @@
 | Breadboard + jumper wires | 1 set | For prototyping |
 | USB cable | 1 | Data-capable |
 
+## Why these pins
+
+| Pins | Why |
+|------|-----|
+| D9 | Digital out for LED (PWM-capable if you later dim) |
+| D10 / D11 | `INPUT_PULLUP` — button to GND reads LOW when pressed (no external pull-up) |
+
 ## Libraries
 
 None. Uses only the Arduino core (`pinMode`, `digitalRead`, `digitalWrite`, `delay`).

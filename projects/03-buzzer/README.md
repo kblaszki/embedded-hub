@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — buzzer on Arduino Uno" />
 
+If you are new, read [docs/overview.md](docs/overview.md) first (signal flow).
+
 ## Goal
 
 Compare active buzzers (fixed tone when powered) with passive buzzers (frequency controlled via `tone()`).

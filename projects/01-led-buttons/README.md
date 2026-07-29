@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — external LED and push buttons" />
 
+If you are new, read [docs/overview.md](docs/overview.md) first (signal flow).
+
 ## Goal
 
 Learn digital output on an external LED and digital input with internal pull-up resistors on two push buttons.

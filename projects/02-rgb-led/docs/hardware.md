@@ -18,6 +18,13 @@
 | Breadboard + jumper wires | 1 set | For prototyping |
 | USB cable | 1 | Data-capable |
 
+## Why these pins
+
+| Pins | Why |
+|------|-----|
+| D3, D5, D6 | Hardware PWM (`~`) for `analogWrite` brightness |
+| A0 | Floating analog noise for `randomSeed` (not wired) |
+
 ## Libraries
 
 None. Uses only the Arduino core (`pinMode`, `analogWrite`, `analogRead`, `random`, `delay`).

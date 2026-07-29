@@ -1,6 +1,6 @@
 # Wiring — 04-shift-register
 
-## Shared shift-register pins
+## Pin map
 
 | Pin | Function | 74HC595 |
 |-----|----------|---------|

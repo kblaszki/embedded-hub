@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — RGB LED color mixing" />
 
+If you are new, read [docs/overview.md](docs/overview.md) first (signal flow).
+
 ## Goal
 
 Learn `analogWrite()` PWM on three pins to mix red, green, and blue on a common-cathode RGB LED.

@@ -26,6 +26,12 @@
 
 Typical 3-pin modules: `S` (signal) → D12, `+`/`VCC` → 5V, `−`/`GND` → GND. Some 2-pin modules connect directly between D12 and GND (check your datasheet).
 
+## Why these pins
+
+| Pins | Why |
+|------|-----|
+| D12 | Any digital out; `tone()` works on most Uno GPIOs |
+
 ## Libraries
 
 None. Uses Arduino core (`pinMode`, `digitalWrite`, `tone`, `noTone`, `delay`).

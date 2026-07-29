@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — Arduino Uno built-in LED blink" />
 
+If you are new, read [docs/overview.md](docs/overview.md) first.
+
 ## Goal
 
 Toggle the built-in LED on and off every second. Serves as the first template project and verifies your Arduino IDE upload workflow.

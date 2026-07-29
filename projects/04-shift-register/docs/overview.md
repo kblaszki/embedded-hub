@@ -4,6 +4,19 @@
 
 Three demos share one 74HC595 pinout (data D8, latch D9, clock D10). Each demo uses `shiftOut()` to send an 8-bit pattern to the shift register outputs Q0–Q7.
 
+## Signal flow
+
+```mermaid
+flowchart LR
+  unoPins["Arduino D8 D9 D10"] --> sr595[74HC595]
+  sr595 --> outs["Q0-Q7"]
+  outs --> loads["LEDs or 7-seg segments"]
+  ldr["Photoresistor LightBar"] --> a0["A0 analogRead"]
+  a0 --> sr595
+```
+
+Control bytes come from `shiftOut` on `DATA_PIN` / `LATCH_PIN` / `CLOCK_PIN`. LightBar only: A0 sets how many Q bits are lit.
+
 ## Behavior
 
 ### LedChase (default)
@@ -35,6 +48,12 @@ Three demos share one 74HC595 pinout (data D8, latch D9, clock D10). Each demo u
 | `LIGHT_PIN` | A0 | Photoresistor analog input (LightBar only) |
 
 Change `constexpr ShiftDemo DEMO = LedChase;` at the top of `04-shift-register.ino`, rewire if needed per [wiring.md](wiring.md), then re-upload.
+
+## Related lessons
+
+- [Lesson 6 — eight LEDs](../../lessons/kit-01-uno/06-74hc595-eight-leds.md) (`LedChase`)
+- [Lesson 7 — photoresistor](../../lessons/kit-01-uno/07-photoresistor.md) (`LightBar`)
+- [Lesson 8 — 1-digit 7-seg](../../lessons/kit-01-uno/08-74hc595-7seg.md) (`SevenSegment`)
 
 ## Legacy note
 

@@ -4,6 +4,26 @@
 
 Controls an external LED on pin 9. Two demo modes cover basic blink timing and interactive on/off control with push buttons.
 
+## Signal flow
+
+### DemoButtons
+
+```mermaid
+flowchart LR
+  btn["Button to GND INPUT_PULLUP"] --> pins["D10 / D11"]
+  pins --> sketch[Sketch]
+  sketch --> ledPin["LED_PIN D9"]
+  ledPin --> led["220 ohm + LED"]
+```
+
+### DemoBlink
+
+```mermaid
+flowchart LR
+  timing[Sketch timing] --> ledPin["D9 GPIO"]
+  ledPin --> led[LED]
+```
+
 ## Behavior
 
 ### DemoButtons (default)
@@ -28,3 +48,7 @@ Controls an external LED on pin 9. Two demo modes cover basic blink timing and i
 | `OFF_BUTTON_PIN` | 11 | OFF button (active low) |
 
 Change `constexpr DemoMode DEMO = DemoButtons;` at the top of `01-led-buttons.ino` to switch modes, then re-upload.
+
+## Related lesson
+
+[Lesson 2 — LED + push button](../../lessons/kit-01-uno/02-led-push-button.md)
