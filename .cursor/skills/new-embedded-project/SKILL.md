@@ -51,9 +51,12 @@ Use [project-template.md](project-template.md) for README and docs content. Repl
 | `Board` | Target board (e.g. Arduino Uno) |
 | `Description` | One-line summary |
 
-Create a minimal `.ino` stub:
+**Docs depth (required):** fill overview / hardware / wiring so a beginner can answer *what signal*, *which part*, *which pin*, *which constant/library*. Follow the **Docs checklist** in `project-template.md` and the **`project-docs-beginner`** skill (Mermaid Signal flow, component roles, Why these pins, full pin map). Do not leave stub tables only.
+
+Create a minimal `.ino` stub with a short header comment pointing to `docs/overview.md`:
 
 ```cpp
+// See docs/overview.md for signal flow and configuration.
 void setup() {
   // TODO: initialize hardware
 }

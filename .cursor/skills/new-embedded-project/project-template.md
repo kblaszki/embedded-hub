@@ -2,6 +2,9 @@
 
 Replace all `NN`, `name`, `Title`, `Board`, and `Description` placeholders.
 
+Docs must answer **what comes from where**: signal → part → pin → constant/library in code.
+Write for a beginner who has the kit but no other manual. English only.
+
 ---
 
 ## README.md
@@ -14,6 +17,8 @@ Replace all `NN`, `name`, `Title`, `Board`, and `Description` placeholders.
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — NN-name" />
 
+If you are new to this circuit, read [docs/overview.md](docs/overview.md) first (signal flow), then [hardware](docs/hardware.md) and [wiring](docs/wiring.md).
+
 ## Goal
 
 Brief description of what this project does.
@@ -23,7 +28,8 @@ Brief description of what this project does.
 1. Open `projects/NN-name/` in Arduino IDE (`File → Open`).
 2. Select board: **Board**.
 3. Select port: your USB serial port (e.g. `COM3` on Windows).
-4. Click **Upload**.
+4. Wire per [docs/wiring.md](docs/wiring.md).
+5. Click **Upload**.
 
 ## Expected behavior
 
@@ -31,26 +37,13 @@ Describe what should happen after a successful upload.
 
 ## Simulation (Wokwi)
 
-Optional. Add `diagram.json`, `wokwi.toml`, and `schematics/preview.png`. See [WOKWI.md](../../WOKWI.md). Show the preview image at the top of README (see above).
-
-Preview timing in `wokwi.toml`:
-
-```toml
-[preview]
-delay_ms = 1500
-width = 1200
-height = 675
-offset_left = 0
-offset_top = 0
-```
-
-Preview PNGs are auto-centered at capture time for single-part diagrams only; use `offset_*` for fine-tuning.
+Optional. Add `diagram.json`, `wokwi.toml`, and `schematics/preview.png`. See [WOKWI.md](../../WOKWI.md).
 
 ## Documentation
 
-- [Overview](docs/overview.md)
-- [Hardware](docs/hardware.md)
-- [Wiring](docs/wiring.md)
+- [Overview](docs/overview.md) — behavior and signal flow
+- [Hardware](docs/hardware.md) — parts and why these pins
+- [Wiring](docs/wiring.md) — pin map
 ```
 
 ---
@@ -62,15 +55,35 @@ Preview PNGs are auto-centered at capture time for single-part diagrams only; us
 
 ## Summary
 
-What this firmware does and why.
+What this firmware does and why (1–3 sentences).
+
+## Signal flow
+
+Use a Mermaid flowchart (required for beginners). Keep node IDs without spaces:
+
+```mermaid
+flowchart LR
+  input["Sensor or button"] --> mcu["Arduino pin + sketch"]
+  mcu --> output["Actuator or LED"]
+```
+
+Add 1–2 sentences naming which `.ino` constants or library calls own each step.
 
 ## Behavior
 
-Step-by-step description of runtime behavior.
+Step-by-step `setup` / `loop` (or one subsection per `DEMO` / `MODE`).
 
 ## Configuration
 
-List any `#define` constants, thresholds, or compile-time options.
+| Constant | Default | Purpose |
+|----------|---------|---------|
+| — | — | — |
+
+Change constants at the top of `NN-name.ino`, rewire if needed, then re-upload.
+
+## Related lesson
+
+Optional: link to `lessons/kit-01-uno/…` when this project maps to a kit lesson.
 ```
 
 ---
@@ -90,15 +103,19 @@ List any `#define` constants, thresholds, or compile-time options.
 
 ## Components
 
-| Component | Qty | Notes |
-|-----------|-----|-------|
+| Component | Qty | Role (why it is here) |
+|-----------|-----|------------------------|
 | — | — | — |
+
+## Why these pins
+
+Explain constraints: PWM (`~` pins), hardware I2C (Uno A4/A5), hardware SPI (11/12/13/10), interrupts, or “any digital GPIO”.
 
 ## Libraries
 
-| Library | Version | Source |
-|---------|---------|--------|
-| — | — | Built-in / Arduino Library Manager |
+| Library | Source | Role in this project |
+|---------|--------|----------------------|
+| — | Built-in / Library Manager | — |
 ```
 
 ---
@@ -110,18 +127,35 @@ List any `#define` constants, thresholds, or compile-time options.
 
 ## Pin map
 
-| Pin | Function | Connected to |
-|-----|----------|--------------|
+| Arduino | Part pin | Function |
+|---------|----------|----------|
 | — | — | — |
+
+## Mode-specific wiring
+
+If the sketch has multiple `DEMO` / `MODE` values, list shared pins once, then mode-only pins in subsections.
 
 ## Diagram
 
-Add a Fritzing export or photo to `schematics/` when available.
+See [schematics/preview.png](../schematics/preview.png) (Wokwi). Details: [WOKWI.md](../../../WOKWI.md).
 
 ## Notes
 
-Any pull-up/pull-down resistors, voltage dividers, or power considerations.
+Pull-ups, voltage, common anode/cathode, kit vs Wokwi part differences, power for motors/servos.
 ```
+
+---
+
+## Docs checklist (do not ship stubs)
+
+- [ ] Overview has **Signal flow** with a **Mermaid** flowchart
+- [ ] Hardware **Components** column explains **role**, not only qty
+- [ ] Hardware has **Why these pins**
+- [ ] Wiring has a complete pin map (and per-mode sections if needed)
+- [ ] Configuration table matches constants in the `.ino`
+- [ ] README points beginners to overview first
+
+Use the **`project-docs-beginner`** skill when writing or reviewing docs.
 
 ---
 
