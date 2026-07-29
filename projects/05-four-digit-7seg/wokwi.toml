@@ -4,5 +4,5 @@ firmware = "build/05-four-digit-7seg.ino.hex"
 
 [preview]
 delay_ms = 1500
-width = 1200
-height = 800
+width = 1900
+height = 1300

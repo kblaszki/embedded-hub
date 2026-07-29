@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — I2C LCD with sensor modes" />
 
+If you are new to this circuit, read [docs/overview.md](docs/overview.md) first (signal flow), then [hardware](docs/hardware.md) and [wiring](docs/wiring.md).
+
 ## Lessons
 
 - [Lesson 14 — Rain + LCD](../../lessons/kit-01-uno/14-rain-lcd.md)

@@ -1,4 +1,5 @@
-// Lessons 10–11: Tilt alarm or HC-SR04 ultrasonic proximity buzzer
+// Lessons 10–11: Tilt alarm or HC-SR04 ultrasonic proximity buzzer.
+// Signal flow and modes: docs/overview.md
 enum AlarmMode { Tilt, Ultrasonic };
 constexpr AlarmMode MODE = Tilt;
 

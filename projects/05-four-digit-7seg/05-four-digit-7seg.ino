@@ -1,5 +1,5 @@
-// Lesson 9: 4-digit common-cathode display via 74HC595
-
+// Lesson 9: 4-digit common-cathode display via 74HC595.
+// Signal flow and multiplexing: docs/overview.md
 constexpr int DATA_PIN = 8;
 constexpr int LATCH_PIN = 9;
 constexpr int CLOCK_PIN = 10;

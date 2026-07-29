@@ -5,6 +5,8 @@
 
 <img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — 4-digit 7-segment via 74HC595" />
 
+If you are new to this circuit, read [docs/overview.md](docs/overview.md) first (signal flow), then [hardware](docs/hardware.md) and [wiring](docs/wiring.md).
+
 ## Lessons
 
 - [Lesson 9 — 74HC595 and 4-digit 7-segment](../../lessons/kit-01-uno/09-74hc595-4digit-7seg.md)

@@ -1,37 +1,52 @@
 # Wiring — 08-lcd-sensors
 
-## I2C LCD (all modes)
+Always wire the I2C LCD. Add only the sensor for your `MODE`.
 
-| Uno | LCD backpack |
-|-----|--------------|
-| 5 V | VCC |
-| GND | GND |
-| A4 (SDA) | SDA |
-| A5 (SCL) | SCL |
+## Pin map
 
-## Rain mode (default)
+### I2C LCD (all modes)
 
-| Pin | Connect |
-|-----|---------|
-| A0 | Rain / moisture sensor analog out |
+| Arduino | LCD backpack | Function |
+|---------|--------------|----------|
+| 5V | VCC | Power |
+| GND | GND | Ground |
+| A4 | SDA | I2C data |
+| A5 | SCL | I2C clock |
 
-## DS18B20 mode
+If the screen stays blank, run an I2C scanner or try `LCD_ADDRESS` `0x3F` instead of `0x27`.
 
-| Pin | Connect |
-|-----|---------|
-| 2 | DS18B20 DQ |
-| — | 4.7 kΩ from DQ to 5 V |
+### Rain mode
 
-## DHT11 mode
+| Arduino | Part | Function |
+|---------|------|----------|
+| A0 | Rain AO / S | Moisture voltage |
+| 5V / GND | Sensor VCC / GND | Power |
 
-| Pin | Connect |
-|-----|---------|
-| 3 | DHT data (Wokwi uses `wokwi-dht22` stand-in) |
+### DS18B20 mode
 
-## Alarm LED (DS18B20 temp threshold)
+| Arduino | Part | Function |
+|---------|------|----------|
+| D2 | DQ | OneWire data |
+| 5V | VDD (if 3-pin) | Power (some probes are parasitic-powered) |
+| GND | GND | Ground |
+| — | 4.7 kΩ DQ→5V | Pull-up (required) |
+| D13 | → 220 Ω → LED | Temp alarm |
 
-| Pin | Connect |
-|-----|---------|
-| 13 | LED anode via 220 Ω; cathode → GND |
+### DHT11 mode
 
-Set `MODE` in the sketch to `Rain`, `Ds18b20`, or `Dht11`.
+| Arduino | Part | Function |
+|---------|------|----------|
+| D3 | DATA | Sensor data |
+| 5V / GND | VCC / GND | Power |
+
+Wokwi may use `wokwi-dht22` as a stand-in part.
+
+## Diagram
+
+See [schematics/preview.png](../schematics/preview.png). [WOKWI.md](../../../WOKWI.md).
+
+## Notes
+
+- Only one `MODE` runs; unused sensors can stay unwired.
+- Rain `map(moisture, 0, 1023, 100, 0)` assumes higher ADC = drier — invert if your module is opposite.
+- DHT needs ~2 s between reads (`delay(2000)` in the sketch).

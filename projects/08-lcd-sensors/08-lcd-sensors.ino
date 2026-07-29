@@ -1,4 +1,5 @@
-// Lessons 14–16: Rain %, DS18B20 temp, or DHT11 on I2C LCD
+// Lessons 14–16: Rain %, DS18B20 temp, or DHT11 on I2C LCD.
+// Signal flow and modes: docs/overview.md
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <OneWire.h>

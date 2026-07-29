@@ -9,8 +9,8 @@
 | D8 | DS | Serial data |
 | D9 | STCP | Latch |
 | D10 | SHCP | Shift clock |
-| 5V | VCC, MR | Power, reset held high |
-| GND | GND, OE | Ground, output enabled |
+| 5V | VCC, MR | Power; master reset held inactive |
+| GND | GND, OE | Ground; outputs enabled |
 
 ### Segments via 74HC595 (LSBFIRST, `0bABCDEFGX`)
 
@@ -29,7 +29,7 @@ Same bit order as [04-shift-register](../04-shift-register/) `SEGMENT_DIGITS`.
 
 ### Digit select (multiplex, common cathode)
 
-Each digit cathode is driven LOW through a 220 Ω resistor to enable that digit.
+Drive a digit **LOW** (through 220 Ω) to turn it on; keep others **HIGH**.
 
 | Arduino | Resistor | Display | Digit |
 |---------|----------|---------|-------|
@@ -38,8 +38,12 @@ Each digit cathode is driven LOW through a 220 Ω resistor to enable that digit.
 | D4 | 220 Ω | DIG3 | |
 | D5 | 220 Ω | DIG4 | Rightmost |
 
+## Diagram
+
+See [schematics/preview.png](../schematics/preview.png). [WOKWI.md](../../../WOKWI.md).
+
 ## Notes
 
-- Display module: common cathode, 4-digit (`attrs.common = "cathode"` in Wokwi).
-- Multiplex loop: set segment pattern on the 595, enable one digit pin at a time, repeat quickly.
-- See TENSTAR Lesson 9 connection diagram on the kit product page.
+- Module must be **common cathode** (Wokwi `attrs.common = "cathode"`).
+- If digits ghost or look dim, check multiplex timing and that only one DIG is low at a time.
+- Kit Lesson 9 diagram on the product page is an alternate visual of the same nets.

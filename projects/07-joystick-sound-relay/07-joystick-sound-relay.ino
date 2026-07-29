@@ -1,4 +1,5 @@
-// Lessons 12–13: Joystick LED dimming or sound-triggered relay
+// Lessons 12–13: Joystick LED dimming or sound-triggered relay.
+// Signal flow and modes: docs/overview.md
 enum InputMode { Joystick, SoundRelay };
 constexpr InputMode MODE = Joystick;
 
