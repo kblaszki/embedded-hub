@@ -1,4 +1,5 @@
-// Lesson 20: RFID RC522 sets servo angle by tag UID
+// Lesson 20: RFID RC522 sets servo angle by tag UID.
+// Signal flow and SPI pin map: docs/overview.md, docs/wiring.md
 #include <SPI.h>
 #include <MFRC522.h>
 #include <Servo.h>

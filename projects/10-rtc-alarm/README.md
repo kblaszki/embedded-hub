@@ -1,9 +1,11 @@
 # 10-rtc-alarm — RTC scheduled alarm
 
 **Board:** Arduino Uno  
-**DS1302 real-time clock turns on an LED at a programmed time.**
+**RTC clock turns on an LED at a programmed time (Wokwi: DS1307 I2C; kit may use DS1302).**
 
-<img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — DS1302 RTC scheduled alarm" />
+<img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — RTC scheduled alarm" />
+
+If you are new to this circuit, read [docs/overview.md](docs/overview.md) first (signal flow), then [hardware](docs/hardware.md) and [wiring](docs/wiring.md).
 
 ## Lessons
 

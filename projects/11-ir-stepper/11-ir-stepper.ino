@@ -1,4 +1,5 @@
-// Lesson 19: IR remote controls stepper motor
+// Lesson 19: IR remote controls stepper motor.
+// Signal flow and pin map: docs/overview.md, docs/wiring.md
 #include <IRremote.hpp>
 #include <Stepper.h>
 

@@ -1,4 +1,5 @@
-// Lesson 18: RTC scheduled LED alarm (Wokwi: DS1307; hardware kit may use DS1302)
+// Lesson 18: RTC scheduled LED alarm (Wokwi: DS1307; kit may use DS1302).
+// Signal flow and kit vs Wokwi: docs/overview.md, docs/wiring.md
 #include <Wire.h>
 #include <RTClib.h>
 

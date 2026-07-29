@@ -1,4 +1,5 @@
-// Lesson 17: 4x4 keypad passcode + RGB feedback
+// Lesson 17: 4x4 keypad passcode + RGB feedback.
+// Signal flow and pin map: docs/overview.md, docs/wiring.md
 #include <Keypad.h>
 
 const char SECRET_PIN[] = "1234";
