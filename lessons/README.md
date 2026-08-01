@@ -1,9 +1,12 @@
 # Lessons
 
-Structured learning tracks aligned with physical kit manuals. Each kit has its own subdirectory with one markdown file per lesson.
+Learning tracks for this hub.
 
-| Kit | Track | Product / manifest |
-|-----|-------|-------------------|
-| 01 | [kit-01-uno/](kit-01-uno/) | [TENSTAR ROBOT - RFID Starter Kit (Uno R3)](https://pl.aliexpress.com/item/1005005970564532.html) · [manifest](../inventory/kits/kit-01-uno.md) |
+| Track | Path | Purpose |
+|-------|------|---------|
+| **Components** (primary) | [components/](components/) → [en/](components/en/) · [pl/](components/pl/) | Bilingual component mastery — learn each part, then combine toward robots, weather stations, and remote toys |
+| Kit 01 (vendor) | [kit-01-uno/](kit-01-uno/) | Ready-made TENSTAR kit recipes mapped to [projects/](../projects/) 00–12 (English) |
 
-When a lesson is implemented in firmware, its file links to the matching folder under [projects/](../projects/).
+Prefer **components/** for new study. Keep `en/` and `pl/` filenames in sync. Kit-01 remains a reference for kit demos.
+
+Skills: `propose-component-lessons`, `author-component-lesson`, `expand-component-lesson`.
