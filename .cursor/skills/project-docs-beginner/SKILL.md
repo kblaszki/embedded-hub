@@ -86,4 +86,4 @@ Before finishing docs work:
 
 ## Commits
 
-If **incremental-commits** is active this session, commit each coherent docs fragment (e.g. one project’s docs trio) after it passes the checklist.
+Commit each coherent docs fragment by default (e.g. one project’s docs trio) after it passes the checklist — see `.cursor/rules/incremental-commits.mdc`.

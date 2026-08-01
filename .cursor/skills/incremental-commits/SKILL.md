@@ -1,20 +1,16 @@
 ---
 name: incremental-commits
 description: >-
-  Creates a git commit after each coherent work fragment during multi-step
-  tasks. Use when the user asks for incremental commits, fragment commits, or
-  to use this skill while implementing a multi-step plan.
+  Documents the fragment-commit procedure used by default in this repo via the
+  alwaysApply incremental-commits rule. Use when refreshing the workflow during
+  long multi-step tasks, or when the user mentions incremental/fragment commits.
 ---
 
 # Incremental commits
 
-When this skill is **active** for the session, treat it as explicit permission to commit after each major coherent fragment. That overrides the default “commit only when asked” rule for this session only.
+**Default in this repo:** the always-applied rule `.cursor/rules/incremental-commits.mdc` grants standing permission to commit after each major coherent fragment. That overrides “commit only when asked” for embedded-hub only.
 
-## When to use
-
-- User says “use incremental-commits”, “commit in fragments”, or similar
-- A plan explicitly requires committing after each fragment
-- Long multi-step work where readable history matters
+This skill is the detailed procedure reference for long sessions; follow the same hard rules as the rule file.
 
 ## Fragment = one logical topic
 
@@ -22,6 +18,7 @@ Good fragments:
 
 - One new skill + its template mentions
 - Docs for one project (or a small contiguous group such as 00–04)
+- One bilingual lesson pair (`en/` + `pl/` same `NN-kebab`)
 - One validator script + npm script
 - One cleanup (e.g. remove dead scripts)
 
@@ -60,7 +57,13 @@ EOF
 - **Never** update git config
 - **Never** commit secrets (`.env`, credentials, `secrets.h`)
 - Empty commits: skip if nothing changed
+- Do not commit WIP the agent did not introduce
+- If the user says “don’t commit,” respect that for the rest of the session
+
+## Wokwi previews
+
+When regenerating `schematics/preview.png` is the task, commit those PNGs as their own fragment. Do not mix them with unrelated code or docs.
 
 ## End of session
 
-If several fragments remain uncommitted, finish with one last fragment commit (or ask the user how to split)—do not leave a large mixed WIP if this skill was requested.
+If several fragments remain uncommitted, finish with one last fragment commit (or ask the user how to split)—do not leave a large mixed WIP.

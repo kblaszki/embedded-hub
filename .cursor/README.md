@@ -27,6 +27,8 @@ Rules are `.mdc` files with YAML frontmatter. They teach the agent repo conventi
 - Project-specific details belong in `projects/NN-name/docs/`, not in rules.
 - Use `alwaysApply: true` only for repo-wide conventions.
 
+**Always-applied behavioral rules:** `golden-rule.mdc` (how to work in this repo), `incremental-commits.mdc` (commit after each coherent fragment; never push unless asked).
+
 ### Adding a new rule
 
 1. Create `.cursor/rules/your-rule-name.mdc`.
@@ -54,7 +56,8 @@ Skills are directories containing a `SKILL.md` file. They guide multi-step workf
 | Scope | Location |
 |-------|----------|
 | Repo-wide conventions | `.cursor/rules/` |
-| Reusable workflows | `.cursor/skills/` (e.g. `new-embedded-project`, `project-docs-beginner`, `incremental-commits`, `wokwi-preview`, `suggest-embedded-projects`) |
+| Reusable workflows | `.cursor/skills/` (e.g. `new-embedded-project`, `project-docs-beginner`, `propose-component-lessons`, `author-component-lesson`, `expand-component-lesson`, `incremental-commits`, `wokwi-preview`, `suggest-embedded-projects`) |
+| Component mastery lessons | `lessons/components/en/` and `lessons/components/pl/` (keep filenames in sync) |
 | Parts you own | `inventory/parts.yaml` |
 | Project-specific docs | `projects/NN-name/docs/` |
 | Quick start per project | `projects/NN-name/README.md` |
