@@ -63,6 +63,8 @@ Cross-check [../README.md](../README.md#projects). When suggesting new work, pre
 
 Follow [lessons/kit-01-uno/](../lessons/kit-01-uno/) for the [TENSTAR ROBOT RFID Starter Kit](https://pl.aliexpress.com/item/1005005970564532.html) curriculum (20 lessons → projects 00–12).
 
+Follow [lessons/kit-03-4wd/](../lessons/kit-03-4wd/) for the [4WD smart car kit](https://pl.aliexpress.com/item/1005006682320516.html) (chassis → drive → sensors → autonomy).
+
 ## Asking for project ideas
 
 In Cursor, ask e.g. *“What should I build next?”* — the agent should read `inventory/parts.yaml` and existing `projects/` before proposing `05-name` ideas.

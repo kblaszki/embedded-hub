@@ -17,7 +17,7 @@ See [parts.yaml](parts.yaml) → `sensors`. Kits: [kit-01-uno](kits/kit-01-uno.m
 | gyro-module | Gyro / IMU (MPU6050 class) | i2c |
 | pulse-sensor | Pulse / finger detection | analog |
 | ultrasonic-hcsr04 | Ultrasonic HC-SR04 | gpio |
-| line-tracker-module | Line tracker IR array | analog |
+| line-tracker-module | IR line tracker (×3 in kit 03) | analog |
 | hall-switch | Hall switch | gpio |
 | hall-linear | Linear Hall | analog |
 | hall-analog | Analog Hall | analog |

@@ -9,7 +9,8 @@ See [parts.yaml](parts.yaml) → `tools`. Kits: [kit-01-uno](kits/kit-01-uno.md)
 | dupont-mf-40 | Dupont M-F wires | 40 |
 | usb-cable-uno | USB cable (Uno) | 2 |
 | usb-cable-esp32 | USB cable (ESP32) | 1 |
-| battery-holder | Battery holder | 1 |
+| battery-holder | Battery holder (kit 04) | 1 |
+| battery-holder-4aa | Battery holder 4×AA (kit 03) | 1 |
 | resistor-reference-card | Resistor code card | 1 |
 | dupont-10p-female-male | Dupont 10-pin F-M cable | 1 |
 | usb-cable-uno | USB cable | 1 |
