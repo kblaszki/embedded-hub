@@ -7,7 +7,7 @@ alwaysApply: true
 
 - Do not invent part ids absent from `inventory/parts.yaml`. If a part is missing, say so or ask before adding it.
 - Lesson tracks stay separate: `lessons/components/`, `lessons/kit-01-uno/`, `lessons/kit-03-4wd/`. Do not mix them in one edit. Component skills do not edit kit lessons.
-- Component lessons: keep `en/` and `pl/` in sync (same `NN-kebab-name.md` filenames).
+- Bilingual tracks (`lessons/components/`, `lessons/kit-03-4wd/`): keep `en/` and `pl/` in sync (same `NN-kebab-name.md` filenames).
 - Sketches do only what was asked. Do not add ESP32 or robotics behavior to an Uno-scoped project.
 - Do not create `lib/`, `photos/`, or `schematics/` until the task needs them.
 - Do not edit adjacent projects, docs, or inventory entries in the same change.

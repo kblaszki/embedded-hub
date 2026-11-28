@@ -20,9 +20,9 @@ alwaysApply: true
 
 ## Language
 
-- Project docs, READMEs, kit lessons (`lessons/kit-01-uno/`, `lessons/kit-03-4wd/`), and code comments: **English**.
-- Prose in `lessons/components/pl/` is **Polish**. Keep filenames, part ids, APIs, and pin labels in English there too.
-- `lessons/components/en/` is the English pair of the same lesson.
+- Project docs, READMEs, `lessons/kit-01-uno/`, and code comments: **English**.
+- Prose in `lessons/components/pl/` and `lessons/kit-03-4wd/pl/` is **Polish**. Keep filenames, part ids, APIs, and pin labels in English there too.
+- `lessons/components/en/` and `lessons/kit-03-4wd/en/` are the English pairs of the same lessons.
 
 ## Line endings
 
