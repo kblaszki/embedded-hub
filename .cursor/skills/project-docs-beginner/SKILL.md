@@ -25,7 +25,7 @@ English only. Prefer depth like `projects/04-shift-register/docs/` plus Mermaid.
 2. **Signal flow** — Mermaid diagram (see below) + 1–2 sentences naming sketch constants/APIs
 3. **Behavior** — setup/loop or per `DEMO`/`MODE`
 4. **Configuration** — table matching `.ino` constants
-5. **Related lesson** — when mapped to `lessons/kit-01-uno/`
+5. **Related lesson** — when the project maps to `lessons/kit-01-uno/`. `lessons/kit-03-4wd/` is a separate track and is not the project map.
 
 ### hardware.md
 
@@ -38,7 +38,7 @@ English only. Prefer depth like `projects/04-shift-register/docs/` plus Mermaid.
 
 1. **Pin map** (complete)
 2. **Mode-specific wiring** when multiple modes share a sketch
-3. **Diagram** link to `schematics/preview.png`
+3. **Diagram** — link `schematics/preview.png` when that file exists
 4. **Notes** — polarity, 3.3 V, kit vs Wokwi, power
 
 ### README
@@ -49,29 +49,12 @@ Keep quick start short. Add: read overview first if new. Link Documentation trio
 
 Use a fenced `mermaid` block inside **Signal flow**. Prefer `flowchart LR` or `flowchart TD`.
 
-Rules (GitHub-safe):
+- Node IDs: camelCase, no spaces
+- Labels with special characters: `id["Label with pins"]`
+- Quote edge labels that contain parentheses
+- No `click` handlers and no custom colors or styles
 
-- Node IDs: camelCase / no spaces
-- Labels with special chars: `id["Label with pins"]`
-- No spaces in edge labels with parentheses unless quoted
-- Do not use `click` or custom colors/styles
-
-Trivial boards (e.g. onboard LED only) still get a short flowchart (2–3 nodes).
-
-Example:
-
-```mermaid
-flowchart LR
-  unoPins["Uno D8 D9 D10"] --> sr595[74HC595]
-  sr595 --> segs["Segments A-G DP"]
-  digPins["Uno D2-D5"] --> digs[DIG1-DIG4]
-  segs --> display[4digitDisplay]
-  digs --> display
-```
-
-After the diagram, add prose: where the glyph/command/value comes from in code.
-
-Templates: [project-template.md](../new-embedded-project/project-template.md).
+Trivial boards (onboard LED only) still get a short flowchart (2–3 nodes). After the diagram, name where the value comes from in the sketch. Example: [project-template.md](../new-embedded-project/project-template.md).
 
 ## Agent validation checklist
 

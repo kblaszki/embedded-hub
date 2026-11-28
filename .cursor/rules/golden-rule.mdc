@@ -1,54 +1,15 @@
 ---
-description: Behavioral guidelines for embedded-hub — surface assumptions, keep changes surgical, verify against repo artifacts, then commit coherent fragments.
+description: Repo-specific constraints for embedded-hub — parts catalog, lesson tracks, and surgical edits.
 alwaysApply: true
 ---
 
-# Embedded-hub behavioral guidelines
+# Embedded-hub constraints
 
-Bias toward caution over speed. For trivial one-liners, use judgment.
-
-## 1. Think Before Coding
-
-**Don't assume. Don't hide confusion. Surface tradeoffs.**
-
-- Do not invent parts absent from `inventory/parts.yaml`; if a part is missing, say so or ask before adding it.
-- If board, pins, or locale scope are unclear, stop and ask.
-- Present competing interpretations; do not pick silently.
-- For multi-step work, prefer existing skills (`new-embedded-project`, `author-component-lesson`, `expand-component-lesson`, `project-docs-beginner`, `propose-component-lessons`, `wokwi-preview`, `suggest-embedded-projects`) over ad-hoc workflows.
-
-## 2. Simplicity First
-
-**Minimum that solves the request. Nothing speculative.**
-
-- Sketches: keep `setup()` / `loop()` simple; no features beyond what was asked.
-- Do not add ESP32/robotics complexity to an Uno-scoped project.
-- Do not create optional folders (`lib/`, `photos/`, `schematics/`) “for later.”
-- Do not mix `lessons/kit-01-uno/` with the `lessons/components/` track.
-
-## 3. Surgical Changes
-
-**Touch only what you must. Clean up only your own mess.**
-
-- Do not “improve” adjacent projects, docs, or inventory entries.
+- Do not invent part ids absent from `inventory/parts.yaml`. If a part is missing, say so or ask before adding it.
+- Lesson tracks stay separate: `lessons/components/`, `lessons/kit-01-uno/`, `lessons/kit-03-4wd/`. Do not mix them in one edit. Component skills do not edit kit lessons.
 - Component lessons: keep `en/` and `pl/` in sync (same `NN-kebab-name.md` filenames).
-- Use LF line endings only.
-- Remove only imports/vars your change made unused; leave pre-existing dead code unless asked.
-
-Every changed line should trace to the user’s request.
-
-## 4. Goal-Driven Execution
-
-**Define success criteria. Loop until verified.**
-
-Examples:
-
-- New project → `projects/NN-name/`, matching `.ino`, `README.md`, `docs/`
-- Wiring docs → Signal flow Mermaid present; pins match the sketch
-- Component lesson → EN + PL files; template sections filled
-- Inventory → ids consistent with `parts.yaml`
-
-For multi-step tasks, state a brief plan with verify checks.
-
-## Commits
-
-After each coherent fragment, follow the always-applied `incremental-commits` rule (do not leave a large mixed WIP).
+- Sketches do only what was asked. Do not add ESP32 or robotics behavior to an Uno-scoped project.
+- Do not create `lib/`, `photos/`, or `schematics/` until the task needs them.
+- Do not edit adjacent projects, docs, or inventory entries in the same change.
+- Leave pre-existing unused code unless the task is to remove it.
+- Done means: a new project has a matching `.ino`, `README.md`, and `docs/`; wiring docs include a Signal flow diagram and pins that match the sketch; a component lesson has both locales with the template sections filled; inventory ids match `parts.yaml`.

@@ -7,53 +7,33 @@ description: Scaffolds a new numbered embedded project under projects/ with sket
 
 ## Workflow
 
-Copy this checklist and track progress:
-
-```
-- [ ] Step 1: Determine next project ordinal
-- [ ] Step 2: Create project directory structure
-- [ ] Step 3: Write sketch stub, README, and docs from templates
-- [ ] Step 4: Update root README.md project table
-```
-
-### Step 1: Determine next ordinal
+### 1. Determine next ordinal
 
 List `projects/` and find the highest `NN` prefix. Increment by one, zero-padded to two digits.
 
 Example: if `00-blink` and `01-sensor` exist, next is `02`.
 
-### Step 2: Create directory structure
+### 2. Create directory structure
 
 ```
 projects/NN-name/
 ├── NN-name.ino
 ├── README.md
-├── diagram.json          # optional — Wokwi circuit
-├── wokwi.toml            # optional — Wokwi firmware + [preview] timing
-├── schematics/           # preview.png — generate with wokwi-preview skill
 └── docs/
     ├── overview.md
     ├── hardware.md
     └── wiring.md
 ```
 
-Folder name, `.ino` filename, and sketch name must all be `NN-name`.
+Folder name and `.ino` filename must both be `NN-name`. Add `diagram.json`, `wokwi.toml`, and `schematics/` only when the user wants a Wokwi simulation.
 
-### Step 3: Fill files from templates
+### 3. Fill files from templates
 
-Use [project-template.md](project-template.md) for README and docs content. Replace placeholders:
+Use [project-template.md](project-template.md) for README and docs. Replace `NN`, `name`, `Title`, `Board`, and `Description`.
 
-| Placeholder | Replace with |
-|-------------|--------------|
-| `NN` | Two-digit ordinal |
-| `name` | Kebab-case slug |
-| `Title` | Human-readable title |
-| `Board` | Target board (e.g. Arduino Uno) |
-| `Description` | One-line summary |
+Docs must answer what signal, which part, which pin, and which constant or library. Follow the docs checklist in `project-template.md` and the `project-docs-beginner` skill (Signal flow Mermaid, component roles, Why these pins, full pin map). Do not leave stub tables.
 
-**Docs depth (required):** fill overview / hardware / wiring so a beginner can answer *what signal*, *which part*, *which pin*, *which constant/library*. Follow the **Docs checklist** in `project-template.md` and the **`project-docs-beginner`** skill (Mermaid Signal flow, component roles, Why these pins, full pin map). Do not leave stub tables only.
-
-Create a minimal `.ino` stub with a short header comment pointing to `docs/overview.md`:
+Minimal `.ino` stub:
 
 ```cpp
 // See docs/overview.md for signal flow and configuration.
@@ -66,17 +46,15 @@ void loop() {
 }
 ```
 
-Add optional folders only when the user requests them: `lib/`, `schematics/`, `photos/`, `docs/troubleshooting.md`.
+Add `lib/`, `photos/`, or `docs/troubleshooting.md` only when the user asks for them.
 
-### Step 4: Update root README
+### 4. Update root README
 
-Add a row to the project table in the root [README.md](../../README.md):
+Add a row to the project table in the root [README.md](../../README.md), sorted by ordinal:
 
 ```markdown
 | NN | [NN-name](projects/NN-name/) | Board | Description |
 ```
-
-Keep rows sorted by ordinal.
 
 ## Additional resources
 

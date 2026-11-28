@@ -20,19 +20,23 @@ alwaysApply: true
 
 ## Language
 
-- Documentation and README files: **English**
-- Code and comments: **English**
+- Project docs, READMEs, kit lessons (`lessons/kit-01-uno/`, `lessons/kit-03-4wd/`), and code comments: **English**.
+- Prose in `lessons/components/pl/` is **Polish**. Keep filenames, part ids, APIs, and pin labels in English there too.
+- `lessons/components/en/` is the English pair of the same lesson.
 
-## Do not commit
+## Line endings
 
-- Build artifacts (`build/`, `*.hex`, `*.elf`, `*.bin`)
-- Secrets (`secrets.h`, `.env`, credentials files)
+- LF only. `.editorconfig` and `.gitattributes` already set `end_of_line = lf`.
+
+## Artifacts
+
+- Do not commit `build/`, `*.hex`, `*.elf`, `*.bin`, or secrets (`secrets.h`, `.env`).
 
 ## Future platforms
 
 When adding ESP32 or robotics projects, document the board variant and toolchain in `docs/hardware.md`. Keep the same `NN-name` folder layout unless a project genuinely needs a split structure (e.g. separate `firmware/` and `companion/`).
 
-## Optional folders (add when needed)
+## Optional folders (add when the task needs them)
 
 - `lib/` — vendored libraries
 - `schematics/` — wiring diagrams

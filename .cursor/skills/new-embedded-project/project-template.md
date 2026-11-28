@@ -9,13 +9,17 @@ Write for a beginner who has the kit but no other manual. English only.
 
 ## README.md
 
+Include the preview image only when `schematics/preview.png` exists:
+
+```markdown
+<img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — NN-name" />
+```
+
 ```markdown
 # NN-name — Title
 
 **Board:** Board  
 **Description**
-
-<img src="schematics/preview.png" width="560" alt="Wokwi simulation preview — NN-name" />
 
 If you are new to this circuit, read [docs/overview.md](docs/overview.md) first (signal flow), then [hardware](docs/hardware.md) and [wiring](docs/wiring.md).
 
@@ -83,7 +87,7 @@ Change constants at the top of `NN-name.ino`, rewire if needed, then re-upload.
 
 ## Related lesson
 
-Optional: link to `lessons/kit-01-uno/…` when this project maps to a kit lesson.
+Optional: link to `lessons/kit-01-uno/…` when this project maps to a kit lesson. `lessons/kit-03-4wd/` is a separate track and is not the project map.
 ```
 
 ---
@@ -137,7 +141,7 @@ If the sketch has multiple `DEMO` / `MODE` values, list shared pins once, then m
 
 ## Diagram
 
-See [schematics/preview.png](../schematics/preview.png) (Wokwi). Details: [WOKWI.md](../../../WOKWI.md).
+When `schematics/preview.png` exists, link it here. Details: [WOKWI.md](../../../WOKWI.md).
 
 ## Notes
 

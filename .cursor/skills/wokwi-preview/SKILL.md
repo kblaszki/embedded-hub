@@ -5,7 +5,7 @@ description: Generates Wokwi simulation preview PNGs (schematics/preview.png) fo
 
 # Wokwi Preview Capture
 
-Generates `projects/NN-name/schematics/preview.png` via Playwright + Wokwi embed. Output is committed manually by the user.
+Generates `projects/NN-name/schematics/preview.png` via Playwright + Wokwi embed. After a successful capture, commit those PNGs as their own fragment.
 
 ## Prerequisites (first time only)
 
@@ -31,7 +31,7 @@ Copy this checklist:
 - [ ] Step 1: Determine scope (one project or all)
 - [ ] Step 2: Ensure npm + Playwright + arduino-cli are available
 - [ ] Step 3: Run capture script(s)
-- [ ] Step 4: Confirm preview.png files were updated
+- [ ] Step 4: Confirm preview.png files were updated, then commit them as their own fragment
 ```
 
 ### Step 1: Determine scope
@@ -60,8 +60,6 @@ cd ../..
 npm run capture-preview -- --project projects/NN-name
 ```
 
-On Windows PowerShell use `;` instead of `&&` between commands if needed.
-
 ### Step 3: Verify output
 
 Check that `projects/NN-name/schematics/preview.png` exists and looks correct.
@@ -71,13 +69,9 @@ Check that `projects/NN-name/schematics/preview.png` exists and looks correct.
 - Preview reflects compile-time `DEMO` constant in `.ino` when applicable.
 - Tune timing via `[preview] delay_ms` in `wokwi.toml`; for `00`–`04` fine-tune via `offset_left` / `offset_top`.
 
-### Step 4: Commit (user decides)
+### Step 4: Commit the previews
 
-Preview PNGs are **not** auto-committed. User commits when ready:
-
-```bash
-git add projects/*/schematics/preview.png
-```
+After a successful capture, commit only the `schematics/preview.png` files this run updated. Keep that commit separate from sketch or docs changes. See `.cursor/rules/incremental-commits.mdc`.
 
 ## Troubleshooting
 

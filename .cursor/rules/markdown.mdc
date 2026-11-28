@@ -1,13 +1,14 @@
 ---
-description: Write and edit project Markdown documentation in English only.
+description: English for project and kit Markdown; Polish prose only in lessons/components/pl.
 globs: **/*.md,**/*.mdx
 alwaysApply: false
 ---
 
 # Markdown documentation
 
-- Write all project Markdown in **English**: root `README.md`, `docs/`, `.cursor/README.md`, ADRs, changelogs, and comments in doc files.
-- When translating or updating docs, replace non-English prose; do not leave mixed languages in the same file.
+- Project docs, READMEs, kit lessons (`lessons/kit-01-uno/`, `lessons/kit-03-4wd/`), root docs, and `.cursor/` docs: **English**.
+- Prose in `lessons/components/pl/` stays **Polish**. Do not translate those files to English. Keep filenames, part ids, APIs, pin labels, and code comments in English.
+- `lessons/components/en/` is the English pair of the same lesson. Keep both locales in sync.
+- When editing an English doc, replace leftover non-English prose in that file.
 - Keep code blocks, paths, commands, and identifiers unchanged unless they are explanatory prose.
-- UI copy inside the app (React labels, etc.) is separate; this rule applies to `.md` / `.mdx` documentation only.
-- Match the tone of existing English docs: clear headings, short sections, copy-pasteable commands.
+- Match existing docs: clear headings, short sections, copy-pasteable commands.

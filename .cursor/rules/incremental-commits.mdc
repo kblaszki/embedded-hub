@@ -5,55 +5,10 @@ alwaysApply: true
 
 # Incremental commits (default)
 
-Standing permission to commit after each major coherent fragment. Overrides the default “commit only when asked” for this repository only. Push still requires an explicit user request.
+Standing permission to commit after each coherent fragment. This overrides “commit only when asked” for this repository. Push still requires an explicit user request.
 
-## Fragment = one logical topic
+A fragment is one logical topic: one new project (sketch + README + docs), one project’s docs trio, one bilingual lesson pair (`en/` + `pl/`, same `NN-kebab`), one skill, one rule, or one inventory change. Do not mix unrelated themes in one commit.
 
-Good fragments:
+When the task is regenerating `schematics/preview.png`, commit those PNGs as their own fragment.
 
-- One new project (sketch + README + docs) or one project’s docs trio
-- One bilingual lesson pair (`en/` + `pl/` same `NN-kebab`)
-- One skill, one rule, or one inventory change
-- One cleanup of a single area
-
-Do not mix unrelated themes in one commit.
-
-## After each fragment
-
-1. Run in parallel: `git status`, `git diff` (staged + unstaged), `git log -5 --oneline`
-2. Stage only files for this fragment
-3. Commit with a short “why” message. PowerShell:
-
-```powershell
-git commit -m @"
-Short subject explaining why.
-
-"@
-```
-
-Bash / Git Bash:
-
-```bash
-git commit -m "$(cat <<'EOF'
-Short subject explaining why.
-
-EOF
-)"
-```
-
-4. Confirm briefly: short hash + subject (`git log -1 --oneline`)
-
-## Hard rules
-
-- Never push unless the user separately asks
-- Never amend unless the user’s amend conditions are fully met
-- Never `--no-verify` / skip hooks
-- Never update git config
-- Never commit secrets (`.env`, credentials, `secrets.h`) or build artifacts
-- Skip empty commits
-- Do not commit WIP the agent did not introduce
-- If the user says “don’t commit,” respect that for the rest of the session
-
-## Wokwi previews
-
-When regenerating `schematics/preview.png` is the task, commit those PNGs as their own fragment. Do not mix them with unrelated code or docs.
+Follow the user git commit procedure (status, diff, log, then a short “why” message). Skip empty commits. If the user says “don’t commit,” stop for the rest of the session.
