@@ -119,7 +119,7 @@ void loop() {
 
 ### See also
 
-Optional: [projects/04-photoresistor-nightlight](../../../projects/04-photoresistor-nightlight/) and [projects/07-joystick-sound-relay](../../../projects/07-joystick-sound-relay/).
+Optional: [projects/06-proximity-alarms](../../../projects/06-proximity-alarms/) and [projects/07-joystick-sound-relay](../../../projects/07-joystick-sound-relay/).
 
 ---
 

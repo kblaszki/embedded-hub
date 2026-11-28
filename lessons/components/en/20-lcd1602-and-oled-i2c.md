@@ -27,7 +27,7 @@ Understand the **I2C 2-wire shared bus** (`A4 = SDA`, `A5 = SCL`), discover devi
 
 ## Prerequisites
 
-- [02 — Serial monitor debugging](02-serial-monitor-debug.md)
+- [02 — Digital output blink](02-digital-output-blink.md)
 
 ## Concepts
 
@@ -119,7 +119,7 @@ void loop() {
 
 ### See also
 
-Optional: [projects/09-lcd-i2c](../../../projects/09-lcd-i2c/) and [projects/12-oled-display](../../../projects/12-oled-display/).
+Optional: [projects/08-lcd-sensors](../../../projects/08-lcd-sensors/).
 
 ---
 

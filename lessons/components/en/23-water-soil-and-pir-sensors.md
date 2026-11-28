@@ -117,7 +117,7 @@ void loop() {
 
 ### See also
 
-Optional: [projects/06-pir-motion-alarm](../../../projects/06-pir-motion-alarm/).
+Optional: [projects/06-proximity-alarms](../../../projects/06-proximity-alarms/) and [projects/08-lcd-sensors](../../../projects/08-lcd-sensors/).
 
 ---
 

@@ -28,7 +28,7 @@ Poznać 2-przewodową magistralę **I2C** (`A4 = SDA`, `A5 = SCL`), wykrywać ad
 
 ## Wymagania wstępne
 
-- [02 — Debugowanie przez Serial Monitor](02-serial-monitor-debug.md)
+- [02 — Miganie wyjścia cyfrowego](02-digital-output-blink.md)
 
 ## Pojęcia
 
@@ -120,7 +120,7 @@ void loop() {
 
 ### Zobacz też
 
-Opcjonalnie: [projects/09-lcd-i2c](../../../projects/09-lcd-i2c/) oraz [projects/12-oled-display](../../../projects/12-oled-display/).
+Opcjonalnie: [projects/08-lcd-sensors](../../../projects/08-lcd-sensors/).
 
 ---
 

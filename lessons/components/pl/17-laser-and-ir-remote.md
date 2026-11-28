@@ -122,7 +122,7 @@ void loop() {
 
 ### Zobacz też
 
-Opcjonalnie: [projects/11-ir-remote-led](../../../projects/11-ir-remote-led/).
+Opcjonalnie: [projects/11-ir-stepper](../../../projects/11-ir-stepper/).
 
 ---
 

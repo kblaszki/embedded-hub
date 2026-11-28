@@ -105,7 +105,7 @@ void loop() {
 
 ### See also
 
-Optional: [projects/05-dht11-serial](../../../projects/05-dht11-serial/).
+Optional: [projects/08-lcd-sensors](../../../projects/08-lcd-sensors/).
 
 ---
 

@@ -29,7 +29,7 @@ Mierzyć bezdotykowo odległość (`2–400 cm`) sonarem `ultrasonic-hcsr04` (za
 
 ## Wymagania wstępne
 
-- [02 — Debugowanie przez Serial Monitor](02-serial-monitor-debug.md)
+- [02 — Miganie wyjścia cyfrowego](02-digital-output-blink.md)
 - [05 — Potencjometr jako wejście analogowe](05-potentiometer-analog-input.md)
 
 ## Pojęcia
@@ -123,7 +123,7 @@ void loop() {
 
 ### Zobacz też
 
-Opcjonalnie: [projects/08-ultrasonic-distance](../../../projects/08-ultrasonic-distance/) oraz [Kit 03 Lekcja 04 — Ultradźwięki i serwo](../../kit-03-4wd/pl/04-ultrasonic-and-servo.md).
+Opcjonalnie: [projects/06-proximity-alarms](../../../projects/06-proximity-alarms/) oraz [Kit 03 Lekcja 05 — Pomiar odległości ultradźwiękami](../../kit-03-4wd/pl/05-ultrasonic-distance.md).
 
 ---
 

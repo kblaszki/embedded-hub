@@ -28,7 +28,7 @@ Measure exact non-contact distance (`2–400 cm`) with the `ultrasonic-hcsr04` t
 
 ## Prerequisites
 
-- [02 — Serial monitor debugging](02-serial-monitor-debug.md)
+- [02 — Digital output blink](02-digital-output-blink.md)
 - [05 — Potentiometer analog input](05-potentiometer-analog-input.md)
 
 ## Concepts
@@ -122,7 +122,7 @@ void loop() {
 
 ### See also
 
-Optional: [projects/08-ultrasonic-distance](../../../projects/08-ultrasonic-distance/) and [Kit 03 Lesson 04 — Ultrasonic & Servo](../../kit-03-4wd/en/04-ultrasonic-and-servo.md).
+Optional: [projects/06-proximity-alarms](../../../projects/06-proximity-alarms/) and [Kit 03 Lesson 05 — Ultrasonic distance](../../kit-03-4wd/en/05-ultrasonic-distance.md).
 
 ---
 
