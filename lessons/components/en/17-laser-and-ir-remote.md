@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `laser-module`, `ir-transmitter`, `ir-receiver`, `ir-remote` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/laser-module.jpg" width="110" alt="laser-module" /> | <img src="../../../inventory/images/ir-transmitter.jpg" width="110" alt="ir-transmitter" /> | <img src="../../../inventory/images/ir-receiver.jpg" width="110" alt="ir-receiver" /> | <img src="../../../inventory/images/ir-remote.jpg" width="110" alt="ir-remote" /> |
+|:---:|:---:|:---:|:---:|
+| `laser-module` | `ir-transmitter` | `ir-receiver` | `ir-remote` |
+
 ## Goal
 
 Decode 38 kHz infrared remote control buttons (`ir-remote` → `ir-receiver`), understand how `ir-transmitter` sends modulated 940 nm IR bursts, safely drive the 650 nm `laser-module` (including eye safety!), and build an IR-controlled laser / LED switch on Arduino Uno.
@@ -18,14 +24,14 @@ Decode 38 kHz infrared remote control buttons (`ir-remote` → `ir-receiver`), u
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | IR receiver module (38 kHz) | `ir-receiver` |
-| 1 | IR remote control *(remove plastic battery pull-tab first!)* | `ir-remote` |
-| 1 | 650 nm red laser emitter module (`S`, `mid`, `−`) | `laser-module` |
-| 1 | *(Optional)* IR transmitter LED module | `ir-transmitter` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/ir-receiver.jpg" width="48" alt="ir-receiver" /> | 1 | IR receiver module (38 kHz) | `ir-receiver` |
+| <img src="../../../inventory/images/ir-remote.jpg" width="48" alt="ir-remote" /> | 1 | IR remote control *(remove plastic battery pull-tab first!)* | `ir-remote` |
+| <img src="../../../inventory/images/laser-module.jpg" width="48" alt="laser-module" /> | 1 | 650 nm red laser emitter module (`S`, `mid`, `−`) | `laser-module` |
+| <img src="../../../inventory/images/ir-transmitter.jpg" width="48" alt="ir-transmitter" /> | 1 | *(Optional)* IR transmitter LED module | `ir-transmitter` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

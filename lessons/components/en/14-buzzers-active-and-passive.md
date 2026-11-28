@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `buzzer-module`, `buzzer-active`, `buzzer-passive-small` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/buzzer-module.jpg" width="110" alt="buzzer-module" /> | <img src="../../../inventory/images/buzzer-active.jpg" width="110" alt="buzzer-active" /> | <img src="../../../inventory/images/buzzer-passive-small.jpg" width="110" alt="buzzer-passive-small" /> |
+|:---:|:---:|:---:|
+| `buzzer-module` | `buzzer-active` | `buzzer-passive-small` |
+
 ## Goal
 
 Tell active buzzers (`buzzer-active`) apart from passive buzzers (`buzzer-passive-small`) in seconds, understand how DC triggering vs `tone()` square-wave synthesis works, and wire a button-triggered alert / musical scale circuit on Arduino Uno.
@@ -18,12 +24,12 @@ Tell active buzzers (`buzzer-active`) apart from passive buzzers (`buzzer-passiv
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Active or passive buzzer module | `buzzer-active`, `buzzer-passive-small`, or `buzzer-module` |
-| 1 | Tactile pushbutton | `pushbutton-tactile` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/buzzer-active.jpg" width="48" alt="buzzer-active" /> <img src="../../../inventory/images/buzzer-passive-small.jpg" width="48" alt="buzzer-passive-small" /> | 1 | Active or passive buzzer module | `buzzer-active`, `buzzer-passive-small`, or `buzzer-module` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Tactile pushbutton | `pushbutton-tactile` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

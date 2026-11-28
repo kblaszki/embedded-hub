@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `led-matrix-8x8` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/led-matrix-8x8.jpg" width="110" alt="led-matrix-8x8" /> |
+|:---:|
+| `led-matrix-8x8` |
+
 ## Cel
 
 Sterować wszystkimi 64 diodami w module `led-matrix-8x8` za pomocą zaledwie **3 pinów Arduino Uno** (`DIN`, `CS`, `CLK`), pamiętać o podłączaniu zawsze do strony wejściowej `IN` (nigdy `OUT`), pilnować budżetu prądu USB przez `setIntensity` i wyświetlić animowane ikony (serce i uśmiech) na Arduino Uno.
@@ -19,11 +25,11 @@ Sterować wszystkimi 64 diodami w module `led-matrix-8x8` za pomocą zaledwie **
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł matrycy LED 8×8 (sterownik SPI MAX7219) | `led-matrix-8x8` |
-| 5 | Przewody połączeniowe (męsko-żeńskie) | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/led-matrix-8x8.jpg" width="48" alt="led-matrix-8x8" /> | 1 | Moduł matrycy LED 8×8 (sterownik SPI MAX7219) | `led-matrix-8x8` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 5 | Przewody połączeniowe (męsko-żeńskie) | `jumper-wires` |
 
 ## Wymagania wstępne
 

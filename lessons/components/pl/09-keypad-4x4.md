@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `keypad-4x4` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/keypad-4x4.jpg" width="110" alt="keypad-4x4" /> |
+|:---:|
+| `keypad-4x4` |
+
 ## Cel
 
 Zrozumieć, jak pasywna klawiatura matrycowa 4×4 mieści 16 klawiszy na zaledwie 8 pinach (4 wiersze + 4 kolumny), podłączyć `keypad-4x4` do Arduino Uno i zbudować zamek szyfrowy PIN z zieloną i czerwoną diodą statusu.
@@ -19,13 +25,13 @@ Zrozumieć, jak pasywna klawiatura matrycowa 4×4 mieści 16 klawiszy na zaledwi
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Klawiatura membranowa 4×4 | `keypad-4x4` |
-| 2 | Diody LED 5 mm (zielona + czerwona) | `led-5mm-green`, `led-5mm-red` |
-| 2 | Rezystory 220 Ω | `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/keypad-4x4.jpg" width="48" alt="keypad-4x4" /> | 1 | Klawiatura membranowa 4×4 | `keypad-4x4` |
+| <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 2 | Diody LED 5 mm (zielona + czerwona) | `led-5mm-green`, `led-5mm-red` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 2 | Rezystory 220 Ω | `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

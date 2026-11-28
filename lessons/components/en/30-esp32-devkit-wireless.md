@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `esp32-devkit` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/esp32-devkit.jpg" width="110" alt="esp32-devkit" /> |
+|:---:|
+| `esp32-devkit` |
+
 ## Goal
 
 Understand every critical electrical and architectural difference between your 5 V `arduino-uno-r3` and your dual-core 240 MHz **`esp32-devkit`** — strict **3.3 V GPIO tolerance**, strapping pins to avoid, **ADC1 vs ADC2** when Wi-Fi is active, and 1 kΩ + 2 kΩ level shifting for 5 V sensors — and launch a standalone **Wi-Fi Access Point web server** that toggles a blue LED on `GPIO23` right from your phone browser (no home Wi-Fi password needed!).
@@ -18,12 +24,12 @@ Understand every critical electrical and architectural difference between your 5
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | ESP32 DevKit (30/38-pin USB-C or Micro-USB board) | `esp32-devkit` |
-| 1 | Blue 5 mm LED + 220 Ω resistor | `led-5mm-blue`, `resistor-220` |
-| 3 | *(For 5 V sensor level-shifting demo)* 1 kΩ resistors *(1 kΩ top + 2× 1 kΩ = 2 kΩ bottom)* | `resistor-1k` |
-| 1 | Breadboard *(note: ESP32 is wide — straddle across two breadboards or align along one edge!)* + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/esp32-devkit.jpg" width="48" alt="esp32-devkit" /> | 1 | ESP32 DevKit (30/38-pin USB-C or Micro-USB board) | `esp32-devkit` |
+| <img src="../../../inventory/images/led-5mm-blue.jpg" width="48" alt="led-5mm-blue" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Blue 5 mm LED + 220 Ω resistor | `led-5mm-blue`, `resistor-220` |
+| <img src="../../../inventory/images/resistor-1k.jpg" width="48" alt="resistor-1k" /> | 3 | *(For 5 V sensor level-shifting demo)* 1 kΩ resistors *(1 kΩ top + 2× 1 kΩ = 2 kΩ bottom)* | `resistor-1k` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard *(note: ESP32 is wide — straddle across two breadboards or align along one edge!)* + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

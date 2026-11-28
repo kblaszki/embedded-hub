@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rotary-encoder` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/rotary-encoder.jpg" width="110" alt="rotary-encoder" /> |
+|:---:|
+| `rotary-encoder` |
+
 ## Goal
 
 Understand how a quadrature rotary encoder (`rotary-encoder`, KY-040 class) detects infinite 360° rotation direction and step count using two 90°-shifted digital outputs (`CLK`, `DT`) plus a center push button (`SW`), and control an LED's brightness in discrete steps on Arduino Uno.
@@ -18,12 +24,12 @@ Understand how a quadrature rotary encoder (`rotary-encoder`, KY-040 class) dete
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Rotary encoder module | `rotary-encoder` |
-| 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rotary-encoder.jpg" width="48" alt="rotary-encoder" /> | 1 | Rotary encoder module | `rotary-encoder` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

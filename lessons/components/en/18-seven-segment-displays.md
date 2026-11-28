@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `7seg-1digit`, `7seg-common-cathode`, `7seg-4digit` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/7seg-1digit.jpg" width="110" alt="7seg-1digit" /> | <img src="../../../inventory/images/7seg-common-cathode.jpg" width="110" alt="7seg-common-cathode" /> | <img src="../../../inventory/images/7seg-4digit.jpg" width="110" alt="7seg-4digit" /> |
+|:---:|:---:|:---:|
+| `7seg-1digit` | `7seg-common-cathode` | `7seg-4digit` |
+
 ## Goal
 
 Master how 7-segment LED displays (`a`–`g` + `DP`) work electrically, understand why **every segment** needs its own 220 Ω resistor (never just one on the common pin!), learn how 4-digit displays use fast **time-division multiplexing** (or a 2-wire TM1637 backpack), and build a `0–9` counter on Arduino Uno.
@@ -18,13 +24,13 @@ Master how 7-segment LED displays (`a`–`g` + `DP`) work electrically, understa
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | 1-digit 7-segment display (common cathode) | `7seg-1digit` or `7seg-common-cathode` |
-| 8 | 220 Ω resistors *(1 per segment `a..g` + `DP`)* | `resistor-220` |
-| 1 | *(Reference)* 4-digit 7-segment display | `7seg-4digit` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/7seg-1digit.jpg" width="48" alt="7seg-1digit" /> <img src="../../../inventory/images/7seg-common-cathode.jpg" width="48" alt="7seg-common-cathode" /> | 1 | 1-digit 7-segment display (common cathode) | `7seg-1digit` or `7seg-common-cathode` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 8 | 220 Ω resistors *(1 per segment `a..g` + `DP`)* | `resistor-220` |
+| <img src="../../../inventory/images/7seg-4digit.jpg" width="48" alt="7seg-4digit" /> | 1 | *(Reference)* 4-digit 7-segment display | `7seg-4digit` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

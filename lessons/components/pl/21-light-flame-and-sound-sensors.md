@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `photoresistor`, `resistor-10k`, `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/photoresistor.jpg" width="110" alt="photoresistor" /> | <img src="../../../inventory/images/resistor-10k.jpg" width="110" alt="resistor-10k" /> | <img src="../../../inventory/images/flame-sensor.jpg" width="110" alt="flame-sensor" /> | <img src="../../../inventory/images/sound-sensor.jpg" width="110" alt="sound-sensor" /> | <img src="../../../inventory/images/sound-microphone.jpg" width="110" alt="sound-microphone" /> | <img src="../../../inventory/images/mic-sensitivity.jpg" width="110" alt="mic-sensitivity" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `photoresistor` | `resistor-10k` | `flame-sensor` | `sound-sensor` | `sound-microphone` | `mic-sensitivity` |
+
 ## Cel
 
 Zrozumieć działanie **dzielnika napięcia** (goły `photoresistor` + `resistor-10k`) oraz **modułów z komparatorem LM393 (`AO` + `DO`)** (`flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity`), wyregulować próg niebieskim potencjometrem i zbudować alarm świetlny/dźwiękowy (`D8` LED + `D9` buzzer) na Arduino Uno.
@@ -19,13 +25,13 @@ Zrozumieć działanie **dzielnika napięcia** (goły `photoresistor` + `resistor
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Fotorezystor (LDR) + rezystor 10 kΩ *(dzielnik napięcia)* | `photoresistor`, `resistor-10k` |
-| 1 | *(Lub zamiennie)* Czujnik płomienia / dźwięku / mikrofonu | `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
-| 1 | Dioda LED 5 mm + 220 Ω + buzzer aktywny | `led-5mm`, `resistor-220`, `buzzer-active` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/photoresistor.jpg" width="48" alt="photoresistor" /> <img src="../../../inventory/images/resistor-10k.jpg" width="48" alt="resistor-10k" /> | 1 | Fotorezystor (LDR) + rezystor 10 kΩ *(dzielnik napięcia)* | `photoresistor`, `resistor-10k` |
+| <img src="../../../inventory/images/flame-sensor.jpg" width="48" alt="flame-sensor" /> <img src="../../../inventory/images/sound-sensor.jpg" width="48" alt="sound-sensor" /> | 1 | *(Lub zamiennie)* Czujnik płomienia / dźwięku / mikrofonu | `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Dioda LED 5 mm + 220 Ω + buzzer aktywny | `led-5mm`, `resistor-220`, `buzzer-active` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

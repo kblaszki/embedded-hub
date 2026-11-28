@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `pushbutton-tactile`, `key-switch`, `INPUT_PULLUP`, digital input → LED output |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="110" alt="pushbutton-tactile" /> | <img src="../../../inventory/images/key-switch.jpg" width="110" alt="key-switch" /> |
+|:---:|:---:|
+| `pushbutton-tactile` | `key-switch` |
+
 ## Goal
 
 Wire a tactile button to ground, read it with the Uno’s internal pull-up, and drive an LED from the button state. Learn why active-LOW is common and what “bouncing” means.
@@ -19,15 +25,15 @@ Wire a tactile button to ground, read it with the Uno’s internal pull-up, and 
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | USB cable | `usb-cable-uno` |
-| 1 | Breadboard | `breadboard` |
-| 1 | Tactile pushbutton | `pushbutton-tactile` |
-| 1 | 5 mm LED | `led-5mm` (or color variant) |
-| 1 | 220 Ω resistor | `resistor-220` |
-| several | Jumper wires | `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/usb-cable-uno.jpg" width="48" alt="usb-cable-uno" /> | 1 | USB cable | `usb-cable-uno` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Breadboard | `breadboard` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Tactile pushbutton | `pushbutton-tactile` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> | 1 | 5 mm LED | `led-5mm` (or color variant) |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 220 Ω resistor | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | several | Jumper wires | `jumper-wires` |
 
 Optional: `button-cap-yellow` for comfort.
 

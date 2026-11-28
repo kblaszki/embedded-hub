@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `touch-metal`, `optical-break`, `obstacle-ir`, `line-tracker-module` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/touch-metal.jpg" width="110" alt="touch-metal" /> | <img src="../../../inventory/images/optical-break.jpg" width="110" alt="optical-break" /> | <img src="../../../inventory/images/obstacle-ir.jpg" width="110" alt="obstacle-ir" /> | <img src="../../../inventory/images/line-tracker-module.jpg" width="110" alt="line-tracker-module" /> |
+|:---:|:---:|:---:|:---:|
+| `touch-metal` | `optical-break` | `obstacle-ir` | `line-tracker-module` |
+
 ## Cel
 
 Opanować cztery moduły z komparatorem LM393 — metalowy czujnik dotyku (`touch-metal`), transoptor szczelinowy (`optical-break`), czujnik przeszkód IR (`obstacle-ir`) oraz czujnik linii IR (`line-tracker-module`) — i zbudować licznik zdarzeń z diodą sygnalizacyjną na Arduino Uno.
@@ -19,12 +25,12 @@ Opanować cztery moduły z komparatorem LM393 — metalowy czujnik dotyku (`touc
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dowolny z 4 modułów dotyku/IR | `touch-metal`, `optical-break`, `obstacle-ir` lub `line-tracker-module` |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/touch-metal.jpg" width="48" alt="touch-metal" /> <img src="../../../inventory/images/optical-break.jpg" width="48" alt="optical-break" /> | 1 | Dowolny z 4 modułów dotyku/IR | `touch-metal`, `optical-break`, `obstacle-ir` lub `line-tracker-module` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

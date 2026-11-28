@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `esp32-devkit` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/esp32-devkit.jpg" width="110" alt="esp32-devkit" /> |
+|:---:|
+| `esp32-devkit` |
+
 ## Cel
 
 Poznać wszystkie kluczowe różnice elektryczne i architektoniczne między 5-woltowym `arduino-uno-r3` a dwurdzeniowym **`esp32-devkit`** 240 MHz — rygorystyczną **tolerancję 3,3 V na GPIO**, piny rozruchowe (strapping pins), **ADC1 vs ADC2** podczas pracy Wi-Fi oraz dzielnik 1 kΩ + 2 kΩ dla czujników 5 V — i uruchomić własny **serwer WWW w trybie Wi-Fi Access Point**, który przełącza niebieską diodę na `GPIO23` prosto z przeglądarki w telefonie (bez hasła do domowego routera!).
@@ -19,12 +25,12 @@ Poznać wszystkie kluczowe różnice elektryczne i architektoniczne między 5-wo
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Płytka ESP32 DevKit (USB-C lub Micro-USB) | `esp32-devkit` |
-| 1 | Niebieska LED 5 mm + rezystor 220 Ω | `led-5mm-blue`, `resistor-220` |
-| 3 | *(Do dzielnika dla czujników 5 V)* Rezystory 1 kΩ *(1 kΩ góra + 2× 1 kΩ = 2 kΩ dół)* | `resistor-1k` |
-| 1 | Płytka stykowa *(uwaga: ESP32 jest szeroki — wepnij okrakiem na dwóch płytkach lub przy krawędzi!)* + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/esp32-devkit.jpg" width="48" alt="esp32-devkit" /> | 1 | Płytka ESP32 DevKit (USB-C lub Micro-USB) | `esp32-devkit` |
+| <img src="../../../inventory/images/led-5mm-blue.jpg" width="48" alt="led-5mm-blue" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Niebieska LED 5 mm + rezystor 220 Ω | `led-5mm-blue`, `resistor-220` |
+| <img src="../../../inventory/images/resistor-1k.jpg" width="48" alt="resistor-1k" /> | 3 | *(Do dzielnika dla czujników 5 V)* Rezystory 1 kΩ *(1 kΩ góra + 2× 1 kΩ = 2 kΩ dół)* | `resistor-1k` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa *(uwaga: ESP32 jest szeroki — wepnij okrakiem na dwóch płytkach lub przy krawędzi!)* + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

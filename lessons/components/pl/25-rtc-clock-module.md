@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rtc-module` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/rtc-module.jpg" width="110" alt="rtc-module" /> |
+|:---:|
+| `rtc-module` |
+
 ## Cel
 
 Rozpoznać układ na swoim `rtc-module` (**DS1302** 3-przewodowy vs **DS3231** I2C — mają inne piny i biblioteki!), podtrzymywać dokładną datę i godzinę przy braku zasilania dzięki baterii CR2032, uniknąć klasycznego błędu „cofania zegara przy każdym resecie” oraz sterować harmonogramem diody LED (`D8`) na Arduino Uno.
@@ -19,12 +25,12 @@ Rozpoznać układ na swoim `rtc-module` (**DS1302** 3-przewodowy vs **DS3231** I
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł zegara RTC (z baterią pastylkową CR2032) | `rtc-module` |
-| 1 | Dioda LED 5 mm + rezystor 220 Ω *(wskaźnik harmonogramu)* | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rtc-module.jpg" width="48" alt="rtc-module" /> | 1 | Moduł zegara RTC (z baterią pastylkową CR2032) | `rtc-module` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Dioda LED 5 mm + rezystor 220 Ω *(wskaźnik harmonogramu)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `74hc595` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/74hc595.jpg" width="110" alt="74hc595" /> |
+|:---:|
+| `74hc595` |
+
 ## Cel
 
 Zrozumieć, jak układ scalony `74hc595` (DIP-16, wejście szeregowe → wyjście równoległe SIPO) zamienia **3 piny cyfrowe Arduino** (`DS`, `SHCP`, `STCP`) w **8 niezależnych wyjść** (a po połączeniu łańcuchowym nawet 16, 24…), poprawnie podłączyć wszystkie 16 nóżek wraz z obowiązkowymi `SRCLR` i `OE` oraz uruchomić animację „Knight Rider” i licznik binarny na Arduino Uno.
@@ -19,13 +25,13 @@ Zrozumieć, jak układ scalony `74hc595` (DIP-16, wejście szeregowe → wyjści
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Rejestr przesuwny 74HC595 (DIP-16) | `74hc595` |
-| 8 | Diody LED 5 mm *(mieszanka kolorów)* | `led-5mm-red`, `led-5mm-green`, `led-5mm-yellow`, `led-5mm-blue` |
-| 8 | Rezystory 220 Ω *(lub 330 Ω dla bezpiecznego prądu całkowitego <70 mA)* | `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/74hc595.jpg" width="48" alt="74hc595" /> | 1 | Rejestr przesuwny 74HC595 (DIP-16) | `74hc595` |
+| <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> | 8 | Diody LED 5 mm *(mieszanka kolorów)* | `led-5mm-red`, `led-5mm-green`, `led-5mm-yellow`, `led-5mm-blue` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 8 | Rezystory 220 Ω *(lub 330 Ω dla bezpiecznego prądu całkowitego <70 mA)* | `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

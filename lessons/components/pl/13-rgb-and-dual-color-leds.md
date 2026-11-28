@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rgb-led-cc`, `rgb-led-module`, `rgb-led-smd`, `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/rgb-led-cc.jpg" width="110" alt="rgb-led-cc" /> | <img src="../../../inventory/images/rgb-led-module.jpg" width="110" alt="rgb-led-module" /> | <img src="../../../inventory/images/rgb-led-smd.jpg" width="110" alt="rgb-led-smd" /> | <img src="../../../inventory/images/led-dual-3mm-cc.jpg" width="110" alt="led-dual-3mm-cc" /> | <img src="../../../inventory/images/led-dual-color.jpg" width="110" alt="led-dual-color" /> | <img src="../../../inventory/images/led-blink-auto.jpg" width="110" alt="led-blink-auto" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `rgb-led-cc` | `rgb-led-module` | `rgb-led-smd` | `led-dual-3mm-cc` | `led-dual-color` | `led-blink-auto` |
+
 ## Cel
 
 Poznać wszystkie sześć wielokolorowych i specjalnych diod LED z inwentarza — dyskretną RGB ze wspólną katodą, moduły RGB/SMD, diody dwukolorowe i samo-migającą — oraz mieszać płynne kolory na Arduino Uno trzema kanałami PWM (`D9`, `D10`, `D11`).
@@ -19,13 +25,13 @@ Poznać wszystkie sześć wielokolorowych i specjalnych diod LED z inwentarza �
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dioda RGB (dyskretna lub moduł PCB) | `rgb-led-cc`, `rgb-led-module` lub `rgb-led-smd` |
-| 3 | Rezystory 220 Ω *(dla gołej LED / modułów bez SMD R)* | `resistor-220` |
-| 1 | (Dla porównania) Diody dwukolorowe / auto-blink | `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rgb-led-cc.jpg" width="48" alt="rgb-led-cc" /> <img src="../../../inventory/images/rgb-led-module.jpg" width="48" alt="rgb-led-module" /> | 1 | Dioda RGB (dyskretna lub moduł PCB) | `rgb-led-cc`, `rgb-led-module` lub `rgb-led-smd` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 3 | Rezystory 220 Ω *(dla gołej LED / modułów bez SMD R)* | `resistor-220` |
+| <img src="../../../inventory/images/led-dual-3mm-cc.jpg" width="48" alt="led-dual-3mm-cc" /> <img src="../../../inventory/images/led-dual-color.jpg" width="48" alt="led-dual-color" /> | 1 | (Dla porównania) Diody dwukolorowe / auto-blink | `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

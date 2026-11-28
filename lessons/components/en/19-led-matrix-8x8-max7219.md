@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `led-matrix-8x8` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/led-matrix-8x8.jpg" width="110" alt="led-matrix-8x8" /> |
+|:---:|
+| `led-matrix-8x8` |
+
 ## Goal
 
 Control all 64 LEDs in your `led-matrix-8x8` module using only **3 Arduino Uno pins** (`DIN`, `CS`, `CLK`), understand why you must always wire the `IN` side (never `OUT`), keep USB power safe via brightness limits (`setIntensity`), and draw animated icons (heart, smiley) on Arduino Uno.
@@ -18,11 +24,11 @@ Control all 64 LEDs in your `led-matrix-8x8` module using only **3 Arduino Uno p
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | 8×8 LED matrix module (MAX7219 SPI driver) | `led-matrix-8x8` |
-| 5 | Jumper wires (male-to-female) | `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/led-matrix-8x8.jpg" width="48" alt="led-matrix-8x8" /> | 1 | 8×8 LED matrix module (MAX7219 SPI driver) | `led-matrix-8x8` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 5 | Jumper wires (male-to-female) | `jumper-wires` |
 
 ## Prerequisites
 

@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `ultrasonic-hcsr04`, `pulse-sensor` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/ultrasonic-hcsr04.jpg" width="110" alt="ultrasonic-hcsr04" /> | <img src="../../../inventory/images/pulse-sensor.jpg" width="110" alt="pulse-sensor" /> |
+|:---:|:---:|
+| `ultrasonic-hcsr04` | `pulse-sensor` |
+
 ## Cel
 
 Mierzyć bezdotykowo odległość (`2–400 cm`) sonarem `ultrasonic-hcsr04` (zawsze z bezpiecznym timeoutem `30000 µs` w `pulseIn`, żeby kod nie zamarzał!) oraz oglądać na żywo optyczną falę tętna PPG z `pulse-sensor` na Arduino Uno i Serial Plotterze.
@@ -19,13 +25,13 @@ Mierzyć bezdotykowo odległość (`2–400 cm`) sonarem `ultrasonic-hcsr04` (za
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Czujnik ultradźwiękowy (`VCC`, `TRIG`, `ECHO`, `GND`) | `ultrasonic-hcsr04` |
-| 1 | Optyczny czujnik pulsu / tętna PPG (`S`, `+`, `−`) | `pulse-sensor` |
-| 1 | Dioda LED 5 mm + rezystor 220 Ω *(wskaźnik zbliżenia)* | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/ultrasonic-hcsr04.jpg" width="48" alt="ultrasonic-hcsr04" /> | 1 | Czujnik ultradźwiękowy (`VCC`, `TRIG`, `ECHO`, `GND`) | `ultrasonic-hcsr04` |
+| <img src="../../../inventory/images/pulse-sensor.jpg" width="48" alt="pulse-sensor" /> | 1 | Optyczny czujnik pulsu / tętna PPG (`S`, `+`, `−`) | `pulse-sensor` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Dioda LED 5 mm + rezystor 220 Ω *(wskaźnik zbliżenia)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

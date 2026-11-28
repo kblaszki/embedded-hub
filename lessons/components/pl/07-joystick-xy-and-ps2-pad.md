@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `joystick-xy`, `ps2-joystick` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/joystick-xy.jpg" width="110" alt="joystick-xy" /> | <img src="../../../inventory/images/ps2-joystick.jpg" width="110" alt="ps2-joystick" /> |
+|:---:|:---:|
+| `joystick-xy` | `ps2-joystick` |
+
 ## Cel
 
 Zrozumieć, jak 2-osiowy joystick (`joystick-xy`) łączy dwa potencjometry 10 kΩ i przycisk pod gałką, odczytać `VRx`, `VRy` oraz `SW` na Arduino Uno z martwą strefą na środku oraz poznać różnicę napięciową (3,3 V) modułu `ps2-joystick`.
@@ -19,13 +25,13 @@ Zrozumieć, jak 2-osiowy joystick (`joystick-xy`) łączy dwa potencjometry 10 k
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł joysticka XY (2 osie + klik) | `joystick-xy` |
-| 1 | (Dla porównania) Moduł pada PS2 | `ps2-joystick` |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/joystick-xy.jpg" width="48" alt="joystick-xy" /> | 1 | Moduł joysticka XY (2 osie + klik) | `joystick-xy` |
+| <img src="../../../inventory/images/ps2-joystick.jpg" width="48" alt="ps2-joystick" /> | 1 | (Dla porównania) Moduł pada PS2 | `ps2-joystick` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

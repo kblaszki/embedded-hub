@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `potentiometer`, `analogRead()`, `analogWrite()` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/potentiometer.jpg" width="110" alt="potentiometer" /> |
+|:---:|
+| `potentiometer` |
+
 ## Cel
 
 Podłączyć 3-pinowy potencjometr jako regulowany dzielnik napięcia, odczytywać płynne wartości analogowe (`0`–`1023`) na pinie `A0` Arduino Uno i sterować jasnością diody LED przez sprzętowy PWM na `D9`.
@@ -19,14 +25,14 @@ Podłączyć 3-pinowy potencjometr jako regulowany dzielnik napięcia, odczytywa
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Płytka stykowa | `breadboard` |
-| 1 | Potencjometr (10 kΩ) | `potentiometer` |
-| 1 | LED 5 mm | `led-5mm` |
-| 1 | Rezystor 220 Ω | `resistor-220` |
-| kilka | Przewody | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Płytka stykowa | `breadboard` |
+| <img src="../../../inventory/images/potentiometer.jpg" width="48" alt="potentiometer" /> | 1 | Potencjometr (10 kΩ) | `potentiometer` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> | 1 | LED 5 mm | `led-5mm` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Rezystor 220 Ω | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | kilka | Przewody | `jumper-wires` |
 
 ## Wymagania wstępne
 

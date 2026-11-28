@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `servo-sg90`, `stepper-28byj-48`, `uln2003-stepper-driver` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/servo-sg90.jpg" width="110" alt="servo-sg90" /> | <img src="../../../inventory/images/stepper-28byj-48.jpg" width="110" alt="stepper-28byj-48" /> | <img src="../../../inventory/images/uln2003-stepper-driver.jpg" width="110" alt="uln2003-stepper-driver" /> |
+|:---:|:---:|:---:|
+| `servo-sg90` | `stepper-28byj-48` | `uln2003-stepper-driver` |
+
 ## Goal
 
 Understand the fundamental difference between a **closed-loop position servo** (`servo-sg90`, 0–180° via 50 Hz pulses) and an **open-loop geared stepper motor** (`stepper-28byj-48` + `uln2003-stepper-driver`, continuous 360° in exact `2048` steps/rev), avoid the two classic Uno traps (`Servo.h` disabling Timer1 PWM on `D9`/`D10` and the `4, 6, 5, 7` stepper pin order!), and run both actuators safely with external 5 V power on Arduino Uno.
@@ -18,13 +24,13 @@ Understand the fundamental difference between a **closed-loop position servo** (
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Micro servo 9 g (`0–180°`) | `servo-sg90` |
-| 1 | 5 V geared stepper motor + ULN2003 driver board | `stepper-28byj-48`, `uln2003-stepper-driver` |
-| 1 | External 5 V supply *(recommended for motor torque & clean Uno power)* | `breadboard-power` or `buck-mp1584` + `battery-holder-4aa` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/servo-sg90.jpg" width="48" alt="servo-sg90" /> | 1 | Micro servo 9 g (`0–180°`) | `servo-sg90` |
+| <img src="../../../inventory/images/stepper-28byj-48.jpg" width="48" alt="stepper-28byj-48" /> <img src="../../../inventory/images/uln2003-stepper-driver.jpg" width="48" alt="uln2003-stepper-driver" /> | 1 | 5 V geared stepper motor + ULN2003 driver board | `stepper-28byj-48`, `uln2003-stepper-driver` |
+| <img src="../../../inventory/images/breadboard-power.jpg" width="48" alt="breadboard-power" /> <img src="../../../inventory/images/buck-mp1584.jpg" width="48" alt="buck-mp1584" /> | 1 | External 5 V supply *(recommended for motor torque & clean Uno power)* | `breadboard-power` or `buck-mp1584` + `battery-holder-4aa` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

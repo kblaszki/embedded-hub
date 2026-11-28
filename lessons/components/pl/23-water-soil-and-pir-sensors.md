@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `water-sensor`, `soil-moisture`, `pir-motion` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/water-sensor.jpg" width="110" alt="water-sensor" /> | <img src="../../../inventory/images/soil-moisture.jpg" width="110" alt="soil-moisture" /> | <img src="../../../inventory/images/pir-motion.jpg" width="110" alt="pir-motion" /> |
+|:---:|:---:|:---:|
+| `water-sensor` | `soil-moisture` | `pir-motion` |
+
 ## Cel
 
 Poznać najważniejszą zasadę żywotności sond rezystancyjnych (`water-sensor`, `soil-moisture`) — **kluczowanie zasilania `VCC` z pinu `D7`**, aby elektroliza nie zjadła miedzianych ścieżek w kilka dni — oraz opanować czujnik ruchu **PIR `pir-motion` (HC-SR501)** (czas rozgrzewania, potencjometry czasu i czułości, zworka `H`/`L`) w jednym układzie na Arduino Uno.
@@ -19,13 +25,13 @@ Poznać najważniejszą zasadę żywotności sond rezystancyjnych (`water-sensor
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Czujnik poziomu wody **lub** wilgotności gleby | `water-sensor` lub `soil-moisture` |
-| 1 | Czujnik ruchu PIR (klasa HC-SR501, biała kopułka) | `pir-motion` |
-| 1 | Dioda LED 5 mm + rezystor 220 Ω *(alarm)* | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/water-sensor.jpg" width="48" alt="water-sensor" /> <img src="../../../inventory/images/soil-moisture.jpg" width="48" alt="soil-moisture" /> | 1 | Czujnik poziomu wody **lub** wilgotności gleby | `water-sensor` lub `soil-moisture` |
+| <img src="../../../inventory/images/pir-motion.jpg" width="48" alt="pir-motion" /> | 1 | Czujnik ruchu PIR (klasa HC-SR501, biała kopułka) | `pir-motion` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Dioda LED 5 mm + rezystor 220 Ω *(alarm)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

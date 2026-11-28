@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rotary-encoder` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/rotary-encoder.jpg" width="110" alt="rotary-encoder" /> |
+|:---:|
+| `rotary-encoder` |
+
 ## Cel
 
 Zrozumieć, jak kwadraturowy enkoder obrotowy (`rotary-encoder`, klasa KY-040) wykrywa kierunek i liczbę kroków nieskończonego obrotu 360° przez dwa przesunięte w fazie sygnały (`CLK`, `DT`) oraz przycisk (`SW`), a następnie skokowo ściemniać diodę LED na Arduino Uno.
@@ -19,12 +25,12 @@ Zrozumieć, jak kwadraturowy enkoder obrotowy (`rotary-encoder`, klasa KY-040) w
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł enkodera obrotowego | `rotary-encoder` |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rotary-encoder.jpg" width="48" alt="rotary-encoder" /> | 1 | Moduł enkodera obrotowego | `rotary-encoder` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

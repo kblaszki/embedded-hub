@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `74hc595` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/74hc595.jpg" width="110" alt="74hc595" /> |
+|:---:|
+| `74hc595` |
+
 ## Goal
 
 Understand how the `74hc595` DIP-16 serial-in, parallel-out (SIPO) shift register turns **3 Arduino digital pins** (`DS`, `SHCP`, `STCP`) into **8 independent outputs** (or 16, 24, … by daisy-chaining!), wire all 16 DIP pins accurately without missing `SRCLR` or `OE`, and run a binary counter & Knight-Rider LED chaser on Arduino Uno.
@@ -18,13 +24,13 @@ Understand how the `74hc595` DIP-16 serial-in, parallel-out (SIPO) shift registe
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | 74HC595 8-bit shift register IC (DIP-16) | `74hc595` |
-| 8 | 5 mm LEDs *(mix of red/yellow/green/blue)* | `led-5mm-red`, `led-5mm-green`, `led-5mm-yellow`, `led-5mm-blue` |
-| 8 | 220 Ω resistors *(or 330 Ω to keep total IC current well under 70 mA)* | `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/74hc595.jpg" width="48" alt="74hc595" /> | 1 | 74HC595 8-bit shift register IC (DIP-16) | `74hc595` |
+| <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> | 8 | 5 mm LEDs *(mix of red/yellow/green/blue)* | `led-5mm-red`, `led-5mm-green`, `led-5mm-yellow`, `led-5mm-blue` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 8 | 220 Ω resistors *(or 330 Ω to keep total IC current well under 70 mA)* | `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

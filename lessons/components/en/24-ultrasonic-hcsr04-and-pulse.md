@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `ultrasonic-hcsr04`, `pulse-sensor` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/ultrasonic-hcsr04.jpg" width="110" alt="ultrasonic-hcsr04" /> | <img src="../../../inventory/images/pulse-sensor.jpg" width="110" alt="pulse-sensor" /> |
+|:---:|:---:|
+| `ultrasonic-hcsr04` | `pulse-sensor` |
+
 ## Goal
 
 Measure exact non-contact distance (`2–400 cm`) with the `ultrasonic-hcsr04` time-of-flight sonar (always using a safe `30000 µs` `pulseIn` timeout so your code never freezes!) and visualize live fingertip PPG heartbeat waveforms with `pulse-sensor` on Arduino Uno + Serial Plotter.
@@ -18,13 +24,13 @@ Measure exact non-contact distance (`2–400 cm`) with the `ultrasonic-hcsr04` t
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Ultrasonic distance sensor (`VCC`, `TRIG`, `ECHO`, `GND`) | `ultrasonic-hcsr04` |
-| 1 | Optical heartbeat / PPG pulse sensor (`S`, `+`, `−`) | `pulse-sensor` |
-| 1 | 5 mm LED + 220 Ω resistor *(proximity / beat indicator)* | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/ultrasonic-hcsr04.jpg" width="48" alt="ultrasonic-hcsr04" /> | 1 | Ultrasonic distance sensor (`VCC`, `TRIG`, `ECHO`, `GND`) | `ultrasonic-hcsr04` |
+| <img src="../../../inventory/images/pulse-sensor.jpg" width="48" alt="pulse-sensor" /> | 1 | Optical heartbeat / PPG pulse sensor (`S`, `+`, `−`) | `pulse-sensor` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor *(proximity / beat indicator)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

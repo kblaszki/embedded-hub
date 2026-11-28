@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `water-sensor`, `soil-moisture`, `pir-motion` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/water-sensor.jpg" width="110" alt="water-sensor" /> | <img src="../../../inventory/images/soil-moisture.jpg" width="110" alt="soil-moisture" /> | <img src="../../../inventory/images/pir-motion.jpg" width="110" alt="pir-motion" /> |
+|:---:|:---:|:---:|
+| `water-sensor` | `soil-moisture` | `pir-motion` |
+
 ## Goal
 
 Learn the #1 longevity rule for resistive wet probes (`water-sensor`, `soil-moisture`) — **power-gating `VCC` through `D7`** so electrolysis doesn't destroy the copper traces in days — and master the **HC-SR501 `pir-motion`** passive infrared sensor (warm-up delay, sensitivity/time pots, trigger jumper) in one Arduino Uno circuit.
@@ -18,13 +24,13 @@ Learn the #1 longevity rule for resistive wet probes (`water-sensor`, `soil-mois
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Water level sensor **or** Soil moisture sensor | `water-sensor` or `soil-moisture` |
-| 1 | PIR motion sensor (HC-SR501 class, white dome) | `pir-motion` |
-| 1 | 5 mm LED + 220 Ω resistor *(alert indicator)* | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/water-sensor.jpg" width="48" alt="water-sensor" /> <img src="../../../inventory/images/soil-moisture.jpg" width="48" alt="soil-moisture" /> | 1 | Water level sensor **or** Soil moisture sensor | `water-sensor` or `soil-moisture` |
+| <img src="../../../inventory/images/pir-motion.jpg" width="48" alt="pir-motion" /> | 1 | PIR motion sensor (HC-SR501 class, white dome) | `pir-motion` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor *(alert indicator)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

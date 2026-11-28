@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `gyro-module` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/gyro-module.jpg" width="110" alt="gyro-module" /> |
+|:---:|
+| `gyro-module` |
+
 ## Goal
 
 Understand how a 6-axis MEMS IMU (`gyro-module`, GY-521 / MPU6050 class) measures both **3-axis linear acceleration** (`Ax, Ay, Az` — including Earth's 1 g gravity vector!) and **3-axis angular velocity** (`Gx, Gy, Gz` in °/s) over I2C (`0x68`), calculate live **pitch & roll tilt angles** in pure `Wire.h`, and light a tilt-alarm LED (`D8`) whenever the board tilts past ±25° on Arduino Uno.
@@ -18,12 +24,12 @@ Understand how a 6-axis MEMS IMU (`gyro-module`, GY-521 / MPU6050 class) measure
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | 6-axis gyro + accelerometer module (GY-521 / MPU6050 class) | `gyro-module` |
-| 1 | 5 mm LED + 220 Ω resistor *(tilt alert indicator)* | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/gyro-module.jpg" width="48" alt="gyro-module" /> | 1 | 6-axis gyro + accelerometer module (GY-521 / MPU6050 class) | `gyro-module` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor *(tilt alert indicator)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

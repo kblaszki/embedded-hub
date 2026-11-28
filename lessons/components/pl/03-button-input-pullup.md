@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `pushbutton-tactile`, `key-switch`, `INPUT_PULLUP`, wejście cyfrowe → wyjście LED |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="110" alt="pushbutton-tactile" /> | <img src="../../../inventory/images/key-switch.jpg" width="110" alt="key-switch" /> |
+|:---:|:---:|
+| `pushbutton-tactile` | `key-switch` |
+
 ## Cel
 
 Podłączyć przycisk taktowy do masy, odczytać go wewnętrznym pull-upem Uno i sterować LED stanem przycisku. Zrozumieć, dlaczego active-LOW jest częste i co znaczy „odbijanie styków” (bounce).
@@ -20,15 +26,15 @@ Podłączyć przycisk taktowy do masy, odczytać go wewnętrznym pull-upem Uno i
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Kabel USB | `usb-cable-uno` |
-| 1 | Płytka stykowa | `breadboard` |
-| 1 | Przycisk taktowy | `pushbutton-tactile` |
-| 1 | LED 5 mm | `led-5mm` (lub wariant koloru) |
-| 1 | Rezystor 220 Ω | `resistor-220` |
-| kilka | Przewody | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/usb-cable-uno.jpg" width="48" alt="usb-cable-uno" /> | 1 | Kabel USB | `usb-cable-uno` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Płytka stykowa | `breadboard` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Przycisk taktowy | `pushbutton-tactile` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> | 1 | LED 5 mm | `led-5mm` (lub wariant koloru) |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Rezystor 220 Ω | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | kilka | Przewody | `jumper-wires` |
 
 Opcjonalnie: `button-cap-yellow` dla wygody.
 

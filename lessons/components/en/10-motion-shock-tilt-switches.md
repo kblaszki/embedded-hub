@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `tilt-switch`, `magic-light-cup`, `vibration-switch`, `knock-sensor`, `impact-sensor` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/tilt-switch.jpg" width="110" alt="tilt-switch" /> | <img src="../../../inventory/images/magic-light-cup.jpg" width="110" alt="magic-light-cup" /> | <img src="../../../inventory/images/vibration-switch.jpg" width="110" alt="vibration-switch" /> | <img src="../../../inventory/images/knock-sensor.jpg" width="110" alt="knock-sensor" /> | <img src="../../../inventory/images/impact-sensor.jpg" width="110" alt="impact-sensor" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `tilt-switch` | `magic-light-cup` | `vibration-switch` | `knock-sensor` | `impact-sensor` |
+
 ## Goal
 
 Understand how five mechanical orientation/shock switch modules in your inventory work internally (rolling ball, coil spring, and shock contacts), catch ultra-short 1–5 ms shock pulses cleanly with an Arduino Uno interrupt on `D2`, and trigger a latched LED + buzzer alarm.
@@ -18,13 +24,13 @@ Understand how five mechanical orientation/shock switch modules in your inventor
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Any one of the 5 motion/shock modules | `tilt-switch`, `vibration-switch`, `knock-sensor`, `impact-sensor`, or `magic-light-cup` |
-| 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
-| 1 | Active buzzer module (optional) | `buzzer-active` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/tilt-switch.jpg" width="48" alt="tilt-switch" /> <img src="../../../inventory/images/vibration-switch.jpg" width="48" alt="vibration-switch" /> | 1 | Any one of the 5 motion/shock modules | `tilt-switch`, `vibration-switch`, `knock-sensor`, `impact-sensor`, or `magic-light-cup` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/buzzer-active.jpg" width="48" alt="buzzer-active" /> | 1 | Active buzzer module (optional) | `buzzer-active` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

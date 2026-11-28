@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `breadboard`, `led-5mm` (or color LEDs), `resistor-220`, `jumper-wires` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/breadboard.jpg" width="110" alt="breadboard" /> | <img src="../../../inventory/images/led-5mm.jpg" width="110" alt="led-5mm" /> | <img src="../../../inventory/images/resistor-220.jpg" width="110" alt="resistor-220" /> | <img src="../../../inventory/images/jumper-wires.jpg" width="110" alt="jumper-wires" /> |
+|:---:|:---:|:---:|:---:|
+| `breadboard` | `led-5mm` | `resistor-220` | `jumper-wires` |
+
 ## Goal
 
 Build a working LED circuit on a breadboard with a series resistor so you understand rows, power rails, LED polarity, and why the resistor is required — before writing any firmware.
@@ -19,14 +25,14 @@ Build a working LED circuit on a breadboard with a series resistor so you unders
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Solderless breadboard | `breadboard` |
-| 1 | 5 mm LED (any color) | `led-5mm` or `led-5mm-red` / `led-5mm-green` / … |
-| 1 | 220 Ω resistor | `resistor-220` |
-| several | Jumper wires | `jumper-wires` |
-| 1 | Arduino Uno R3 (as 5 V supply) | `arduino-uno-r3` |
-| 1 | USB cable | `usb-cable-uno` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Solderless breadboard | `breadboard` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 1 | 5 mm LED (any color) | `led-5mm` or `led-5mm-red` / `led-5mm-green` / … |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 220 Ω resistor | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | several | Jumper wires | `jumper-wires` |
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 (as 5 V supply) | `arduino-uno-r3` |
+| <img src="../../../inventory/images/usb-cable-uno.jpg" width="48" alt="usb-cable-uno" /> | 1 | USB cable | `usb-cable-uno` |
 
 Power the rails from the Uno’s **5V** and **GND** pins with USB plugged in. You do not need to upload a sketch for this lesson.
 

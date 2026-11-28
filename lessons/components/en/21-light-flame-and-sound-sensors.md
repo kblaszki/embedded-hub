@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `photoresistor`, `resistor-10k`, `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/photoresistor.jpg" width="110" alt="photoresistor" /> | <img src="../../../inventory/images/resistor-10k.jpg" width="110" alt="resistor-10k" /> | <img src="../../../inventory/images/flame-sensor.jpg" width="110" alt="flame-sensor" /> | <img src="../../../inventory/images/sound-sensor.jpg" width="110" alt="sound-sensor" /> | <img src="../../../inventory/images/sound-microphone.jpg" width="110" alt="sound-microphone" /> | <img src="../../../inventory/images/mic-sensitivity.jpg" width="110" alt="mic-sensitivity" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `photoresistor` | `resistor-10k` | `flame-sensor` | `sound-sensor` | `sound-microphone` | `mic-sensitivity` |
+
 ## Goal
 
 Understand how **voltage dividers** (bare `photoresistor` + `resistor-10k`) and **LM393 dual-output (`AO` + `DO`) sensor boards** (`flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity`) work, tune onboard threshold trimpots cleanly, and build a light / clap / flame alarm with LED (`D8`) and buzzer (`D9`) on Arduino Uno.
@@ -18,13 +24,13 @@ Understand how **voltage dividers** (bare `photoresistor` + `resistor-10k`) and 
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Photoresistor (LDR) + 10 kΩ resistor *(for divider demo)* | `photoresistor`, `resistor-10k` |
-| 1 | *(Or swap in)* Flame / sound / microphone sensor board | `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
-| 1 | 5 mm LED + 220 Ω resistor + active buzzer | `led-5mm`, `resistor-220`, `buzzer-active` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/photoresistor.jpg" width="48" alt="photoresistor" /> <img src="../../../inventory/images/resistor-10k.jpg" width="48" alt="resistor-10k" /> | 1 | Photoresistor (LDR) + 10 kΩ resistor *(for divider demo)* | `photoresistor`, `resistor-10k` |
+| <img src="../../../inventory/images/flame-sensor.jpg" width="48" alt="flame-sensor" /> <img src="../../../inventory/images/sound-sensor.jpg" width="48" alt="sound-sensor" /> | 1 | *(Or swap in)* Flame / sound / microphone sensor board | `flame-sensor`, `sound-sensor`, `sound-microphone`, `mic-sensitivity` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor + active buzzer | `led-5mm`, `resistor-220`, `buzzer-active` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `buzzer-module`, `buzzer-active`, `buzzer-passive-small` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/buzzer-module.jpg" width="110" alt="buzzer-module" /> | <img src="../../../inventory/images/buzzer-active.jpg" width="110" alt="buzzer-active" /> | <img src="../../../inventory/images/buzzer-passive-small.jpg" width="110" alt="buzzer-passive-small" /> |
+|:---:|:---:|:---:|
+| `buzzer-module` | `buzzer-active` | `buzzer-passive-small` |
+
 ## Cel
 
 Odróżnić w kilka sekund buzzer aktywny (`buzzer-active`) od pasywnego (`buzzer-passive-small`), zrozumieć różnicę między sterowaniem stałym `HIGH/LOW` a falą prostokątną `tone()` oraz zbudować prosty układ sygnalizacji / melodii wyzwalanej przyciskiem na Arduino Uno.
@@ -19,12 +25,12 @@ Odróżnić w kilka sekund buzzer aktywny (`buzzer-active`) od pasywnego (`buzze
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Buzzer aktywny lub pasywny | `buzzer-active`, `buzzer-passive-small` lub `buzzer-module` |
-| 1 | Przycisk taktowy | `pushbutton-tactile` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/buzzer-active.jpg" width="48" alt="buzzer-active" /> <img src="../../../inventory/images/buzzer-passive-small.jpg" width="48" alt="buzzer-passive-small" /> | 1 | Buzzer aktywny lub pasywny | `buzzer-active`, `buzzer-passive-small` lub `buzzer-module` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Przycisk taktowy | `pushbutton-tactile` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

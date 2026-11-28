@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `reed-switch-mini`, `reed-switch-large`, `hall-switch`, `hall-magnetic`, `hall-linear`, `hall-analog` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/reed-switch-mini.jpg" width="110" alt="reed-switch-mini" /> | <img src="../../../inventory/images/reed-switch-large.jpg" width="110" alt="reed-switch-large" /> | <img src="../../../inventory/images/hall-switch.jpg" width="110" alt="hall-switch" /> | <img src="../../../inventory/images/hall-magnetic.jpg" width="110" alt="hall-magnetic" /> | <img src="../../../inventory/images/hall-linear.jpg" width="110" alt="hall-linear" /> | <img src="../../../inventory/images/hall-analog.jpg" width="110" alt="hall-analog" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `reed-switch-mini` | `reed-switch-large` | `hall-switch` | `hall-magnetic` | `hall-linear` | `hall-analog` |
+
 ## Cel
 
 Poznać wszystkie sześć czujników magnetycznych z inwentarza — kruche szklane kontaktrony oraz półprzewodnikowe czujniki Halla (cyfrowe i liniowe) — i zbudować miernik bliskości oraz siły pola magnetycznego na Arduino Uno z płynnym rozjaśnianiem diody LED.
@@ -19,13 +25,13 @@ Poznać wszystkie sześć czujników magnetycznych z inwentarza — kruche szkla
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dowolny czujnik magnetyczny z Kit 02 | `reed-switch-mini`, `reed-switch-large`, `hall-switch`, `hall-magnetic`, `hall-linear` lub `hall-analog` |
-| 1 | Mały magnes (np. z lodówki / neodymowy) | *(z domu)* |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/reed-switch-mini.jpg" width="48" alt="reed-switch-mini" /> <img src="../../../inventory/images/reed-switch-large.jpg" width="48" alt="reed-switch-large" /> | 1 | Dowolny czujnik magnetyczny z Kit 02 | `reed-switch-mini`, `reed-switch-large`, `hall-switch`, `hall-magnetic`, `hall-linear` lub `hall-analog` |
+| — | 1 | Mały magnes (np. z lodówki / neodymowy) | *(z domu)* |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

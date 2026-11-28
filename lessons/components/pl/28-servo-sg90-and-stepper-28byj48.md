@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `servo-sg90`, `stepper-28byj-48`, `uln2003-stepper-driver` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/servo-sg90.jpg" width="110" alt="servo-sg90" /> | <img src="../../../inventory/images/stepper-28byj-48.jpg" width="110" alt="stepper-28byj-48" /> | <img src="../../../inventory/images/uln2003-stepper-driver.jpg" width="110" alt="uln2003-stepper-driver" /> |
+|:---:|:---:|:---:|
+| `servo-sg90` | `stepper-28byj-48` | `uln2003-stepper-driver` |
+
 ## Cel
 
 Zrozumieć zasadniczą różnicę między **serwomechanizmem z pętlą sprzężenia** (`servo-sg90`, `0–180°` impulsami 50 Hz) a **silnikiem krokowym z przekładnią** (`stepper-28byj-48` + `uln2003-stepper-driver`, ciągłe 360° w dokładnych `2048` krokach/obrót), uniknąć dwóch klasycznych pułapek Uno (`Servo.h` wyłączającego PWM na `D9`/`D10` oraz kolejności pinów `4, 6, 5, 7`!) i uruchomić oba napędy bezpiecznie z zewnętrznego 5 V na Arduino Uno.
@@ -19,13 +25,13 @@ Zrozumieć zasadniczą różnicę między **serwomechanizmem z pętlą sprzęże
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Mikroserwo 9 g (`0–180°`) | `servo-sg90` |
-| 1 | Silnik krokowy 5 V z przekładnią + sterownik ULN2003 | `stepper-28byj-48`, `uln2003-stepper-driver` |
-| 1 | Zewnętrzne zasilanie 5 V *(zalecane dla momentu i stabilności Uno)* | `breadboard-power` lub `buck-mp1584` + `battery-holder-4aa` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/servo-sg90.jpg" width="48" alt="servo-sg90" /> | 1 | Mikroserwo 9 g (`0–180°`) | `servo-sg90` |
+| <img src="../../../inventory/images/stepper-28byj-48.jpg" width="48" alt="stepper-28byj-48" /> <img src="../../../inventory/images/uln2003-stepper-driver.jpg" width="48" alt="uln2003-stepper-driver" /> | 1 | Silnik krokowy 5 V z przekładnią + sterownik ULN2003 | `stepper-28byj-48`, `uln2003-stepper-driver` |
+| <img src="../../../inventory/images/breadboard-power.jpg" width="48" alt="breadboard-power" /> <img src="../../../inventory/images/buck-mp1584.jpg" width="48" alt="buck-mp1584" /> | 1 | Zewnętrzne zasilanie 5 V *(zalecane dla momentu i stabilności Uno)* | `breadboard-power` lub `buck-mp1584` + `battery-holder-4aa` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

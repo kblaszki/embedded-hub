@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `breadboard`, `led-5mm` (lub LED kolorowe), `resistor-220`, `jumper-wires` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/breadboard.jpg" width="110" alt="breadboard" /> | <img src="../../../inventory/images/led-5mm.jpg" width="110" alt="led-5mm" /> | <img src="../../../inventory/images/resistor-220.jpg" width="110" alt="resistor-220" /> | <img src="../../../inventory/images/jumper-wires.jpg" width="110" alt="jumper-wires" /> |
+|:---:|:---:|:---:|:---:|
+| `breadboard` | `led-5mm` | `resistor-220` | `jumper-wires` |
+
 ## Cel
 
 Zbudować działający obwód LED na płytce stykowej z rezystorem szeregowym — zrozumieć rzędy, szyny zasilania, polaryzację LED i po co jest rezystor — zanim napiszesz jakikolwiek firmware.
@@ -20,14 +26,14 @@ Zbudować działający obwód LED na płytce stykowej z rezystorem szeregowym �
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Płytka stykowa (solderless) | `breadboard` |
-| 1 | LED 5 mm (dowolny kolor) | `led-5mm` lub `led-5mm-red` / `led-5mm-green` / … |
-| 1 | Rezystor 220 Ω | `resistor-220` |
-| kilka | Przewody połączeniowe | `jumper-wires` |
-| 1 | Arduino Uno R3 (jako zasilanie 5 V) | `arduino-uno-r3` |
-| 1 | Kabel USB | `usb-cable-uno` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Płytka stykowa (solderless) | `breadboard` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 1 | LED 5 mm (dowolny kolor) | `led-5mm` lub `led-5mm-red` / `led-5mm-green` / … |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Rezystor 220 Ω | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | kilka | Przewody połączeniowe | `jumper-wires` |
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 (jako zasilanie 5 V) | `arduino-uno-r3` |
+| <img src="../../../inventory/images/usb-cable-uno.jpg" width="48" alt="usb-cable-uno" /> | 1 | Kabel USB | `usb-cable-uno` |
 
 Zasil szyny z pinów Uno **5V** i **GND** przy podłączonym USB. W tej lekcji nie musisz wgrywać szkicu.
 

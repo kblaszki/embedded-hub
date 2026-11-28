@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `joystick-xy`, `ps2-joystick` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/joystick-xy.jpg" width="110" alt="joystick-xy" /> | <img src="../../../inventory/images/ps2-joystick.jpg" width="110" alt="ps2-joystick" /> |
+|:---:|:---:|
+| `joystick-xy` | `ps2-joystick` |
+
 ## Goal
 
 Understand how a 2-axis thumbstick (`joystick-xy`) combines two 10 kΩ potentiometers and a tactile click switch, read `VRx`, `VRy`, and `SW` on Arduino Uno with a clean center deadzone, and know the 3.3 V difference of `ps2-joystick`.
@@ -18,13 +24,13 @@ Understand how a 2-axis thumbstick (`joystick-xy`) combines two 10 kΩ potentiom
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | XY joystick module (2-axis + push) | `joystick-xy` |
-| 1 | (Reference) PS2 joystick pad module | `ps2-joystick` |
-| 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/joystick-xy.jpg" width="48" alt="joystick-xy" /> | 1 | XY joystick module (2-axis + push) | `joystick-xy` |
+| <img src="../../../inventory/images/ps2-joystick.jpg" width="48" alt="ps2-joystick" /> | 1 | (Reference) PS2 joystick pad module | `ps2-joystick` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

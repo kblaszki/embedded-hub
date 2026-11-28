@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `relay-1ch` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/relay-1ch.jpg" width="110" alt="relay-1ch" /> |
+|:---:|
+| `relay-1ch` |
+
 ## Cel
 
 Zrozumieć, jak przekaźnik elektromagnetyczny (`relay-1ch`) z cewką 5 V i transoptorem przełącza całkowicie odizolowany obwód styków (`COM`, `NO`, `NC`), opanować bezpieczny start dla sterowania active-LOW oraz przełączać przyciskiem bezpieczny obwód 5 V z diodą LED na Arduino Uno.
@@ -19,13 +25,13 @@ Zrozumieć, jak przekaźnik elektromagnetyczny (`relay-1ch`) z cewką 5 V i tran
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł przekaźnika 1-kanałowego (low-level trigger) | `relay-1ch` |
-| 1 | Przycisk taktowy | `pushbutton-tactile` |
-| 1 | LED 5 mm + rezystor 220 Ω *(bezpieczne obciążenie 5 V)* | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/relay-1ch.jpg" width="48" alt="relay-1ch" /> | 1 | Moduł przekaźnika 1-kanałowego (low-level trigger) | `relay-1ch` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Przycisk taktowy | `pushbutton-tactile` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω *(bezpieczne obciążenie 5 V)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

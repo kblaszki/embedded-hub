@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `keypad-4x4` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/keypad-4x4.jpg" width="110" alt="keypad-4x4" /> |
+|:---:|
+| `keypad-4x4` |
+
 ## Goal
 
 Understand how a passive 4×4 matrix keypad packs 16 buttons onto only 8 pins (4 rows + 4 columns), wire `keypad-4x4` directly to Arduino Uno, and build a 4-digit PIN lock demo with Green/Red status LEDs.
@@ -18,13 +24,13 @@ Understand how a passive 4×4 matrix keypad packs 16 buttons onto only 8 pins (4
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | 4×4 matrix membrane keypad | `keypad-4x4` |
-| 2 | 5 mm LEDs (green + red) | `led-5mm-green`, `led-5mm-red` |
-| 2 | 220 Ω resistors | `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/keypad-4x4.jpg" width="48" alt="keypad-4x4" /> | 1 | 4×4 matrix membrane keypad | `keypad-4x4` |
+| <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 2 | 5 mm LEDs (green + red) | `led-5mm-green`, `led-5mm-red` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 2 | 220 Ω resistors | `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

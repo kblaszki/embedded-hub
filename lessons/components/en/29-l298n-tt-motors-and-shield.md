@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `l298n-motor-driver`, `gear-motor-tt`, `tire-tt`, `encoder-disc-tt`, `sensor-shield-v5` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/l298n-motor-driver.jpg" width="110" alt="l298n-motor-driver" /> | <img src="../../../inventory/images/gear-motor-tt.jpg" width="110" alt="gear-motor-tt" /> | <img src="../../../inventory/images/tire-tt.jpg" width="110" alt="tire-tt" /> | <img src="../../../inventory/images/encoder-disc-tt.jpg" width="110" alt="encoder-disc-tt" /> | <img src="../../../inventory/images/sensor-shield-v5.jpg" width="110" alt="sensor-shield-v5" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `l298n-motor-driver` | `gear-motor-tt` | `tire-tt` | `encoder-disc-tt` | `sensor-shield-v5` |
+
 ## Goal
 
 Understand how the dual H-bridge **`l298n-motor-driver`** controls both **direction** (`IN1..IN4`) and **PWM speed** (`ENA`, `ENB`) of your yellow `gear-motor-tt` geared DC motors, learn how **`encoder-disc-tt`** pairs with `optical-break` (Lesson 12) for wheel odometry, see how **`sensor-shield-v5`** breaks out clean `S / V / G` 3-pin headers on top of Arduino Uno, and run a safe elevated bench test using our conflict-free Kit 03 pin map.
@@ -18,14 +24,14 @@ Understand how the dual H-bridge **`l298n-motor-driver`** controls both **direct
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | L298N dual H-bridge motor driver | `l298n-motor-driver` |
-| 2 | Yellow TT geared DC motors + wheels/tires + optional slotted encoder discs | `gear-motor-tt`, `tire-tt`, `encoder-disc-tt` |
-| 1 | 6–9 V motor battery pack *(4× AA or 2S Li-ion — never power TT motors from Uno USB!)* | `battery-holder-4aa` (or `battery-holder`) |
-| 1 | *(Optional breakout)* Sensor Shield V5 (plugs directly onto Uno) | `sensor-shield-v5` |
-| 1 | Jumper wires | `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/l298n-motor-driver.jpg" width="48" alt="l298n-motor-driver" /> | 1 | L298N dual H-bridge motor driver | `l298n-motor-driver` |
+| <img src="../../../inventory/images/gear-motor-tt.jpg" width="48" alt="gear-motor-tt" /> <img src="../../../inventory/images/tire-tt.jpg" width="48" alt="tire-tt" /> | 2 | Yellow TT geared DC motors + wheels/tires + optional slotted encoder discs | `gear-motor-tt`, `tire-tt`, `encoder-disc-tt` |
+| <img src="../../../inventory/images/battery-holder-4aa.jpg" width="48" alt="battery-holder-4aa" /> <img src="../../../inventory/images/battery-holder.jpg" width="48" alt="battery-holder" /> | 1 | 6–9 V motor battery pack *(4× AA or 2S Li-ion — never power TT motors from Uno USB!)* | `battery-holder-4aa` (or `battery-holder`) |
+| <img src="../../../inventory/images/sensor-shield-v5.jpg" width="48" alt="sensor-shield-v5" /> | 1 | *(Optional breakout)* Sensor Shield V5 (plugs directly onto Uno) | `sensor-shield-v5` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Jumper wires | `jumper-wires` |
 
 ## Prerequisites
 

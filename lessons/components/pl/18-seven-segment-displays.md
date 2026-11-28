@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `7seg-1digit`, `7seg-common-cathode`, `7seg-4digit` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/7seg-1digit.jpg" width="110" alt="7seg-1digit" /> | <img src="../../../inventory/images/7seg-common-cathode.jpg" width="110" alt="7seg-common-cathode" /> | <img src="../../../inventory/images/7seg-4digit.jpg" width="110" alt="7seg-4digit" /> |
+|:---:|:---:|:---:|
+| `7seg-1digit` | `7seg-common-cathode` | `7seg-4digit` |
+
 ## Cel
 
 Opanować budowę wyświetlaczy 7-segmentowych (`a`–`g` + kropka `DP`), zrozumieć, dlaczego **każdy segment** wymaga własnego rezystora 220 Ω (a nie jednego wspólnego na katodzie!), poznać zasadę **multipleksowania** wyświetlacza 4-cyfrowego (oraz wariant 2-przewodowy TM1637) i uruchomić licznik `0–9` na Arduino Uno.
@@ -19,13 +25,13 @@ Opanować budowę wyświetlaczy 7-segmentowych (`a`–`g` + kropka `DP`), zrozum
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Wyświetlacz 7-segmentowy 1-cyfrowy (wspólna katoda) | `7seg-1digit` lub `7seg-common-cathode` |
-| 8 | Rezystory 220 Ω *(po 1 na segment `a..g` + `DP`)* | `resistor-220` |
-| 1 | *(Dla porównania)* Wyświetlacz 4-cyfrowy | `7seg-4digit` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/7seg-1digit.jpg" width="48" alt="7seg-1digit" /> <img src="../../../inventory/images/7seg-common-cathode.jpg" width="48" alt="7seg-common-cathode" /> | 1 | Wyświetlacz 7-segmentowy 1-cyfrowy (wspólna katoda) | `7seg-1digit` lub `7seg-common-cathode` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 8 | Rezystory 220 Ω *(po 1 na segment `a..g` + `DP`)* | `resistor-220` |
+| <img src="../../../inventory/images/7seg-4digit.jpg" width="48" alt="7seg-4digit" /> | 1 | *(Dla porównania)* Wyświetlacz 4-cyfrowy | `7seg-4digit` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

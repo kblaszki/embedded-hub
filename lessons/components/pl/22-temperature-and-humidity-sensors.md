@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `thermistor-10k`, `lm35`, `temp-sensor-module`, `ds18b20`, `dht-temp-humidity` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/thermistor-10k.jpg" width="110" alt="thermistor-10k" /> | <img src="../../../inventory/images/lm35.jpg" width="110" alt="lm35" /> | <img src="../../../inventory/images/temp-sensor-module.jpg" width="110" alt="temp-sensor-module" /> | <img src="../../../inventory/images/ds18b20.jpg" width="110" alt="ds18b20" /> | <img src="../../../inventory/images/dht-temp-humidity.jpg" width="110" alt="dht-temp-humidity" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `thermistor-10k` | `lm35` | `temp-sensor-module` | `ds18b20` | `dht-temp-humidity` |
+
 ## Cel
 
 Porównać wszystkie **pięć** czujników temperatury i wilgotności z inwentarza na trzech różnych interfejsach — **analogowym** (`lm35`, `thermistor-10k`, `temp-sensor-module`), **cyfrowym 1-Wire** (`ds18b20`) oraz **protokole DHT** (`dht-temp-humidity`) — uniknąć klasycznego spalenia odwrotnie wpiętego LM35 i zbudować termometr z alarmem przegrzania na LED `D8` na Arduino Uno.
@@ -19,12 +25,12 @@ Porównać wszystkie **pięć** czujników temperatury i wilgotności z inwentar
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dowolny czujnik temperatury / wilgotności z zestawu | `lm35`, `thermistor-10k` (+ `resistor-10k`), `temp-sensor-module`, `ds18b20`, `dht-temp-humidity` |
-| 1 | Dioda LED 5 mm + rezystor 220 Ω *(alarm przegrzania)* | `led-5mm`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/lm35.jpg" width="48" alt="lm35" /> <img src="../../../inventory/images/thermistor-10k.jpg" width="48" alt="thermistor-10k" /> | 1 | Dowolny czujnik temperatury / wilgotności z zestawu | `lm35`, `thermistor-10k` (+ `resistor-10k`), `temp-sensor-module`, `ds18b20`, `dht-temp-humidity` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | Dioda LED 5 mm + rezystor 220 Ω *(alarm przegrzania)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `transistor-s8050`, `transistor-s8550`, `resistor-1k`, `dc-motor-130`, `fan-dc-small` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/transistor-s8050.jpg" width="110" alt="transistor-s8050" /> | <img src="../../../inventory/images/transistor-s8550.jpg" width="110" alt="transistor-s8550" /> | <img src="../../../inventory/images/resistor-1k.jpg" width="110" alt="resistor-1k" /> | <img src="../../../inventory/images/dc-motor-130.jpg" width="110" alt="dc-motor-130" /> | <img src="../../../inventory/images/fan-dc-small.jpg" width="110" alt="fan-dc-small" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `transistor-s8050` | `transistor-s8550` | `resistor-1k` | `dc-motor-130` | `fan-dc-small` |
+
 ## Cel
 
 Zrozumieć, jak tranzystor bipolarny (BJT) wzmacnia malutki sygnał ~4 mA z pinu Arduino, aby bezpiecznie załączać silnik DC lub wiatrak (200–600 mA), odróżnić NPN (`transistor-s8050`) od PNP (`transistor-s8550`) oraz zbudować regulator obrotów PWM na Arduino Uno.
@@ -19,16 +25,16 @@ Zrozumieć, jak tranzystor bipolarny (BJT) wzmacnia malutki sygnał ~4 mA z pinu
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Płytka stykowa + zewnętrzne 5 V | `breadboard`, `breadboard-power` |
-| 1 | Tranzystor NPN (S8050) | `transistor-s8050` |
-| 1 | Rezystor bazowy 1 kΩ | `resistor-1k` |
-| 1 | Silnik DC 130 lub mały wiatrak DC | `dc-motor-130` lub `fan-dc-small` |
-| 1 | (Dla porównania) Tranzystor PNP (S8550) | `transistor-s8550` |
-| 1 | (Opcjonalnie) Potencjometr do obrotów | `potentiometer` |
-| kilka | Przewody | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/breadboard-power.jpg" width="48" alt="breadboard-power" /> | 1 | Płytka stykowa + zewnętrzne 5 V | `breadboard`, `breadboard-power` |
+| <img src="../../../inventory/images/transistor-s8050.jpg" width="48" alt="transistor-s8050" /> | 1 | Tranzystor NPN (S8050) | `transistor-s8050` |
+| <img src="../../../inventory/images/resistor-1k.jpg" width="48" alt="resistor-1k" /> | 1 | Rezystor bazowy 1 kΩ | `resistor-1k` |
+| <img src="../../../inventory/images/dc-motor-130.jpg" width="48" alt="dc-motor-130" /> <img src="../../../inventory/images/fan-dc-small.jpg" width="48" alt="fan-dc-small" /> | 1 | Silnik DC 130 lub mały wiatrak DC | `dc-motor-130` lub `fan-dc-small` |
+| <img src="../../../inventory/images/transistor-s8550.jpg" width="48" alt="transistor-s8550" /> | 1 | (Dla porównania) Tranzystor PNP (S8550) | `transistor-s8550` |
+| <img src="../../../inventory/images/potentiometer.jpg" width="48" alt="potentiometer" /> | 1 | (Opcjonalnie) Potencjometr do obrotów | `potentiometer` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | kilka | Przewody | `jumper-wires` |
 
 ## Wymagania wstępne
 

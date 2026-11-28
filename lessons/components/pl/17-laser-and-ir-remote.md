@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `laser-module`, `ir-transmitter`, `ir-receiver`, `ir-remote` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/laser-module.jpg" width="110" alt="laser-module" /> | <img src="../../../inventory/images/ir-transmitter.jpg" width="110" alt="ir-transmitter" /> | <img src="../../../inventory/images/ir-receiver.jpg" width="110" alt="ir-receiver" /> | <img src="../../../inventory/images/ir-remote.jpg" width="110" alt="ir-remote" /> |
+|:---:|:---:|:---:|:---:|
+| `laser-module` | `ir-transmitter` | `ir-receiver` | `ir-remote` |
+
 ## Cel
 
 Odczytywać przyciski pilota podczerwieni 38 kHz (`ir-remote` → `ir-receiver`), zrozumieć zasadę działania nadajnika 940 nm (`ir-transmitter`), bezpiecznie sterować diodą laserową 650 nm (`laser-module`) oraz zbudować na Arduino Uno przełącznik lasera/LED sterowany pilotem.
@@ -19,14 +25,14 @@ Odczytywać przyciski pilota podczerwieni 38 kHz (`ir-remote` → `ir-receiver`)
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł odbiornika IR 38 kHz | `ir-receiver` |
-| 1 | Pilot podczerwieni *(wyciągnij folię spod baterii!)* | `ir-remote` |
-| 1 | Moduł lasera czerwonego 650 nm (`S`, środek, `−`) | `laser-module` |
-| 1 | *(Opcjonalnie)* Moduł nadajnika IR | `ir-transmitter` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/ir-receiver.jpg" width="48" alt="ir-receiver" /> | 1 | Moduł odbiornika IR 38 kHz | `ir-receiver` |
+| <img src="../../../inventory/images/ir-remote.jpg" width="48" alt="ir-remote" /> | 1 | Pilot podczerwieni *(wyciągnij folię spod baterii!)* | `ir-remote` |
+| <img src="../../../inventory/images/laser-module.jpg" width="48" alt="laser-module" /> | 1 | Moduł lasera czerwonego 650 nm (`S`, środek, `−`) | `laser-module` |
+| <img src="../../../inventory/images/ir-transmitter.jpg" width="48" alt="ir-transmitter" /> | 1 | *(Opcjonalnie)* Moduł nadajnika IR | `ir-transmitter` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

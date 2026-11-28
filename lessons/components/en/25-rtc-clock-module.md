@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rtc-module` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/rtc-module.jpg" width="110" alt="rtc-module" /> |
+|:---:|
+| `rtc-module` |
+
 ## Goal
 
 Identify which RTC chip is on your `rtc-module` (**DS1302** 3-wire vs **DS3231** I2C — they use completely different pins and libraries!), keep accurate calendar date & time across power cuts using the CR2032 coin battery, avoid the classic "reset clock on every reboot" mistake, and trigger a scheduled alarm LED (`D8`) on Arduino Uno.
@@ -18,12 +24,12 @@ Identify which RTC chip is on your `rtc-module` (**DS1302** 3-wire vs **DS3231**
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Real-Time Clock module (with CR2032 coin battery) | `rtc-module` |
-| 1 | 5 mm LED + 220 Ω resistor *(scheduled alarm indicator)* | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rtc-module.jpg" width="48" alt="rtc-module" /> | 1 | Real-Time Clock module (with CR2032 coin battery) | `rtc-module` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor *(scheduled alarm indicator)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `lcd1602-i2c`, `lcd128x32-i2c` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/lcd1602-i2c.jpg" width="110" alt="lcd1602-i2c" /> | <img src="../../../inventory/images/lcd128x32-i2c.jpg" width="110" alt="lcd128x32-i2c" /> |
+|:---:|:---:|
+| `lcd1602-i2c` | `lcd128x32-i2c` |
+
 ## Cel
 
 Poznać 2-przewodową magistralę **I2C** (`A4 = SDA`, `A5 = SCL`), wykrywać adresy urządzeń wbudowanym skanerem I2C, wyregulować kontrast niebieskim potencjometrem na `lcd1602-i2c`, poznać wymagania napięciowe `lcd128x32-i2c` (OLED SSD1306) i wyświetlać tekst / licznik czasu na Arduino Uno.
@@ -19,12 +25,12 @@ Poznać 2-przewodową magistralę **I2C** (`A4 = SDA`, `A5 = SCL`), wykrywać ad
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Wyświetlacz tekstowy LCD 1602 z konwerterem I2C (`0x27`/`0x3F`) | `lcd1602-i2c` |
-| 1 | *(Opcjonalnie / Zamiennie)* Wyświetlacz OLED 0,91" 128×32 I2C (`0x3C`) | `lcd128x32-i2c` |
-| 4 | Przewody połączeniowe | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/lcd1602-i2c.jpg" width="48" alt="lcd1602-i2c" /> | 1 | Wyświetlacz tekstowy LCD 1602 z konwerterem I2C (`0x27`/`0x3F`) | `lcd1602-i2c` |
+| <img src="../../../inventory/images/lcd128x32-i2c.jpg" width="48" alt="lcd128x32-i2c" /> | 1 | *(Opcjonalnie / Zamiennie)* Wyświetlacz OLED 0,91" 128×32 I2C (`0x3C`) | `lcd128x32-i2c` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 4 | Przewody połączeniowe | `jumper-wires` |
 
 ## Wymagania wstępne
 

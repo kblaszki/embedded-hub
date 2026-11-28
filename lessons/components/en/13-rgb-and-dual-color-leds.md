@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rgb-led-cc`, `rgb-led-module`, `rgb-led-smd`, `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/rgb-led-cc.jpg" width="110" alt="rgb-led-cc" /> | <img src="../../../inventory/images/rgb-led-module.jpg" width="110" alt="rgb-led-module" /> | <img src="../../../inventory/images/rgb-led-smd.jpg" width="110" alt="rgb-led-smd" /> | <img src="../../../inventory/images/led-dual-3mm-cc.jpg" width="110" alt="led-dual-3mm-cc" /> | <img src="../../../inventory/images/led-dual-color.jpg" width="110" alt="led-dual-color" /> | <img src="../../../inventory/images/led-blink-auto.jpg" width="110" alt="led-blink-auto" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `rgb-led-cc` | `rgb-led-module` | `rgb-led-smd` | `led-dual-3mm-cc` | `led-dual-color` | `led-blink-auto` |
+
 ## Goal
 
 Understand all six multi-color and special LED parts in your inventory — discrete common-cathode RGB, PCB RGB/SMD breakouts, dual-color LEDs, and the self-flashing LED — and mix smooth rainbow colors from Arduino Uno using three PWM pins (`D9`, `D10`, `D11`).
@@ -18,13 +24,13 @@ Understand all six multi-color and special LED parts in your inventory — discr
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | RGB LED (discrete or PCB module) | `rgb-led-cc`, `rgb-led-module`, or `rgb-led-smd` |
-| 3 | 220 Ω resistors *(for bare LEDs / modules without SMD R)* | `resistor-220` |
-| 1 | (Reference) Dual-color / auto-blink modules | `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rgb-led-cc.jpg" width="48" alt="rgb-led-cc" /> <img src="../../../inventory/images/rgb-led-module.jpg" width="48" alt="rgb-led-module" /> | 1 | RGB LED (discrete or PCB module) | `rgb-led-cc`, `rgb-led-module`, or `rgb-led-smd` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 3 | 220 Ω resistors *(for bare LEDs / modules without SMD R)* | `resistor-220` |
+| <img src="../../../inventory/images/led-dual-3mm-cc.jpg" width="48" alt="led-dual-3mm-cc" /> <img src="../../../inventory/images/led-dual-color.jpg" width="48" alt="led-dual-color" /> | 1 | (Reference) Dual-color / auto-blink modules | `led-dual-3mm-cc`, `led-dual-color`, `led-blink-auto` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

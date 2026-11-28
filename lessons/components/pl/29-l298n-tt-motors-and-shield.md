@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `l298n-motor-driver`, `gear-motor-tt`, `tire-tt`, `encoder-disc-tt`, `sensor-shield-v5` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/l298n-motor-driver.jpg" width="110" alt="l298n-motor-driver" /> | <img src="../../../inventory/images/gear-motor-tt.jpg" width="110" alt="gear-motor-tt" /> | <img src="../../../inventory/images/tire-tt.jpg" width="110" alt="tire-tt" /> | <img src="../../../inventory/images/encoder-disc-tt.jpg" width="110" alt="encoder-disc-tt" /> | <img src="../../../inventory/images/sensor-shield-v5.jpg" width="110" alt="sensor-shield-v5" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `l298n-motor-driver` | `gear-motor-tt` | `tire-tt` | `encoder-disc-tt` | `sensor-shield-v5` |
+
 ## Cel
 
 Zrozumieć, jak dwukanałowy mostek H **`l298n-motor-driver`** steruje zarówno **kierunkiem** (`IN1..IN4`), jak i **prędkością PWM** (`ENA`, `ENB`) żółtych silników z przekładnią `gear-motor-tt`, jak **`encoder-disc-tt`** współpracuje ze szczelinowym `optical-break` (Lekcja 12) do pomiaru drogi, jak nakładka **`sensor-shield-v5`** porządkuje okablowanie `S / V / G` na Arduino Uno oraz uruchomić bezpieczny test na podniesionych kołach według bezkonfliktowej mapy pinów Kit 03.
@@ -19,14 +25,14 @@ Zrozumieć, jak dwukanałowy mostek H **`l298n-motor-driver`** steruje zarówno 
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dwukanałowy sterownik silników L298N | `l298n-motor-driver` |
-| 2 | Żółte silniki z przekładnią TT + koła z oponami + opcjonalnie tarcze enkodera | `gear-motor-tt`, `tire-tt`, `encoder-disc-tt` |
-| 1 | Pakiet baterii 6–9 V *(4× AA lub 2S Li-ion — nigdy z USB Uno!)* | `battery-holder-4aa` (lub `battery-holder`) |
-| 1 | *(Opcjonalna nakładka)* Sensor Shield V5 (nakładana na Uno) | `sensor-shield-v5` |
-| 1 | Przewody połączeniowe | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/l298n-motor-driver.jpg" width="48" alt="l298n-motor-driver" /> | 1 | Dwukanałowy sterownik silników L298N | `l298n-motor-driver` |
+| <img src="../../../inventory/images/gear-motor-tt.jpg" width="48" alt="gear-motor-tt" /> <img src="../../../inventory/images/tire-tt.jpg" width="48" alt="tire-tt" /> | 2 | Żółte silniki z przekładnią TT + koła z oponami + opcjonalnie tarcze enkodera | `gear-motor-tt`, `tire-tt`, `encoder-disc-tt` |
+| <img src="../../../inventory/images/battery-holder-4aa.jpg" width="48" alt="battery-holder-4aa" /> <img src="../../../inventory/images/battery-holder.jpg" width="48" alt="battery-holder" /> | 1 | Pakiet baterii 6–9 V *(4× AA lub 2S Li-ion — nigdy z USB Uno!)* | `battery-holder-4aa` (lub `battery-holder`) |
+| <img src="../../../inventory/images/sensor-shield-v5.jpg" width="48" alt="sensor-shield-v5" /> | 1 | *(Opcjonalna nakładka)* Sensor Shield V5 (nakładana na Uno) | `sensor-shield-v5` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Przewody połączeniowe | `jumper-wires` |
 
 ## Wymagania wstępne
 

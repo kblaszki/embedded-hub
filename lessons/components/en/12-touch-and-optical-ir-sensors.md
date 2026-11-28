@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `touch-metal`, `optical-break`, `obstacle-ir`, `line-tracker-module` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/touch-metal.jpg" width="110" alt="touch-metal" /> | <img src="../../../inventory/images/optical-break.jpg" width="110" alt="optical-break" /> | <img src="../../../inventory/images/obstacle-ir.jpg" width="110" alt="obstacle-ir" /> | <img src="../../../inventory/images/line-tracker-module.jpg" width="110" alt="line-tracker-module" /> |
+|:---:|:---:|:---:|:---:|
+| `touch-metal` | `optical-break` | `obstacle-ir` | `line-tracker-module` |
+
 ## Goal
 
 Master four LM393-comparator digital/analog sensor modules — capacitive metal touch (`touch-metal`), U-slot optical interrupter (`optical-break`), IR obstacle detector (`obstacle-ir`), and IR line tracker (`line-tracker-module`) — and build an event counter + indicator LED on Arduino Uno.
@@ -18,12 +24,12 @@ Master four LM393-comparator digital/analog sensor modules — capacitive metal 
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Any of the 4 touch/optical/IR modules | `touch-metal`, `optical-break`, `obstacle-ir`, or `line-tracker-module` |
-| 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/touch-metal.jpg" width="48" alt="touch-metal" /> <img src="../../../inventory/images/optical-break.jpg" width="48" alt="optical-break" /> | 1 | Any of the 4 touch/optical/IR modules | `touch-metal`, `optical-break`, `obstacle-ir`, or `line-tracker-module` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `relay-1ch` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/relay-1ch.jpg" width="110" alt="relay-1ch" /> |
+|:---:|
+| `relay-1ch` |
+
 ## Goal
 
 Understand how an electromagnetic relay (`relay-1ch`) uses a 5 V coil and optocoupler to switch a completely isolated circuit (`COM`, `NO`, `NC`), master active-LOW startup safety so it never chatters on boot, and toggle a safe 5 V LED circuit via a pushbutton on Arduino Uno.
@@ -18,13 +24,13 @@ Understand how an electromagnetic relay (`relay-1ch`) uses a 5 V coil and optoco
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Relay module (1 channel, low-level trigger) | `relay-1ch` |
-| 1 | Tactile pushbutton | `pushbutton-tactile` |
-| 1 | 5 mm LED + 220 Ω resistor *(safe low-voltage demo load)* | `led-5mm`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/relay-1ch.jpg" width="48" alt="relay-1ch" /> | 1 | Relay module (1 channel, low-level trigger) | `relay-1ch` |
+| <img src="../../../inventory/images/pushbutton-tactile.jpg" width="48" alt="pushbutton-tactile" /> | 1 | Tactile pushbutton | `pushbutton-tactile` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 5 mm LED + 220 Ω resistor *(safe low-voltage demo load)* | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

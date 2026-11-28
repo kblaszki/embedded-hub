@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `potentiometer`, `analogRead()`, `analogWrite()` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/potentiometer.jpg" width="110" alt="potentiometer" /> |
+|:---:|
+| `potentiometer` |
+
 ## Goal
 
 Wire a 3-pin trimmer potentiometer as a variable voltage divider, read continuous analog values (`0`–`1023`) on Arduino Uno `A0`, and map them smoothly to LED brightness using hardware PWM on `D9`.
@@ -18,14 +24,14 @@ Wire a 3-pin trimmer potentiometer as a variable voltage divider, read continuou
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Breadboard | `breadboard` |
-| 1 | Potentiometer (10 kΩ trimmer) | `potentiometer` |
-| 1 | 5 mm LED | `led-5mm` |
-| 1 | 220 Ω resistor | `resistor-220` |
-| several | Jumper wires | `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Breadboard | `breadboard` |
+| <img src="../../../inventory/images/potentiometer.jpg" width="48" alt="potentiometer" /> | 1 | Potentiometer (10 kΩ trimmer) | `potentiometer` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> | 1 | 5 mm LED | `led-5mm` |
+| <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | 220 Ω resistor | `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | several | Jumper wires | `jumper-wires` |
 
 ## Prerequisites
 

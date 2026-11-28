@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `tilt-switch`, `magic-light-cup`, `vibration-switch`, `knock-sensor`, `impact-sensor` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/tilt-switch.jpg" width="110" alt="tilt-switch" /> | <img src="../../../inventory/images/magic-light-cup.jpg" width="110" alt="magic-light-cup" /> | <img src="../../../inventory/images/vibration-switch.jpg" width="110" alt="vibration-switch" /> | <img src="../../../inventory/images/knock-sensor.jpg" width="110" alt="knock-sensor" /> | <img src="../../../inventory/images/impact-sensor.jpg" width="110" alt="impact-sensor" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| `tilt-switch` | `magic-light-cup` | `vibration-switch` | `knock-sensor` | `impact-sensor` |
+
 ## Cel
 
 Poznać budowę pięciu mechanicznych czujników ruchu i wstrząsów z inwentarza (kulka toczna, sprężynka, krańcówka wstrząsowa), wyłapywać ultrakrótkie impulsy 1–5 ms przez przerwanie sprzętowe Arduino Uno na `D2` i uruchamiać zatrzaskiwany alarm LED + buzzer.
@@ -19,13 +25,13 @@ Poznać budowę pięciu mechanicznych czujników ruchu i wstrząsów z inwentarz
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Dowolny z 5 modułów ruchu/wstrząsów | `tilt-switch`, `vibration-switch`, `knock-sensor`, `impact-sensor` lub `magic-light-cup` |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| 1 | Aktywny buzzer (opcjonalnie) | `buzzer-active` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/tilt-switch.jpg" width="48" alt="tilt-switch" /> <img src="../../../inventory/images/vibration-switch.jpg" width="48" alt="vibration-switch" /> | 1 | Dowolny z 5 modułów ruchu/wstrząsów | `tilt-switch`, `vibration-switch`, `knock-sensor`, `impact-sensor` lub `magic-light-cup` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/buzzer-active.jpg" width="48" alt="buzzer-active" /> | 1 | Aktywny buzzer (opcjonalnie) | `buzzer-active` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 

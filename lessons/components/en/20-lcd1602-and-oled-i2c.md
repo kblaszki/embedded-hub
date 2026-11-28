@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `lcd1602-i2c`, `lcd128x32-i2c` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/lcd1602-i2c.jpg" width="110" alt="lcd1602-i2c" /> | <img src="../../../inventory/images/lcd128x32-i2c.jpg" width="110" alt="lcd128x32-i2c" /> |
+|:---:|:---:|
+| `lcd1602-i2c` | `lcd128x32-i2c` |
+
 ## Goal
 
 Understand the **I2C 2-wire shared bus** (`A4 = SDA`, `A5 = SCL`), discover device addresses with a quick I2C scanner, adjust the blue contrast pot on `lcd1602-i2c`, check voltage requirements for `lcd128x32-i2c` (SSD1306 OLED), and print live sensor / uptime telemetry on Arduino Uno.
@@ -18,12 +24,12 @@ Understand the **I2C 2-wire shared bus** (`A4 = SDA`, `A5 = SCL`), discover devi
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | LCD 1602 character display with I2C backpack (`0x27` or `0x3F`) | `lcd1602-i2c` |
-| 1 | *(Optional / Alternative)* 0.91" 128×32 I2C OLED display (`0x3C`) | `lcd128x32-i2c` |
-| 4 | Jumper wires | `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/lcd1602-i2c.jpg" width="48" alt="lcd1602-i2c" /> | 1 | LCD 1602 character display with I2C backpack (`0x27` or `0x3F`) | `lcd1602-i2c` |
+| <img src="../../../inventory/images/lcd128x32-i2c.jpg" width="48" alt="lcd128x32-i2c" /> | 1 | *(Optional / Alternative)* 0.91" 128×32 I2C OLED display (`0x3C`) | `lcd128x32-i2c` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 4 | Jumper wires | `jumper-wires` |
 
 ## Prerequisites
 

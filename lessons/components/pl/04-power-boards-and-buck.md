@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `arduino-uno-r3`, `breadboard-power`, `buck-mp1584`, `battery-holder`, `battery-holder-4aa`, `battery-snap-9v` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="110" alt="arduino-uno-r3" /> | <img src="../../../inventory/images/breadboard-power.jpg" width="110" alt="breadboard-power" /> | <img src="../../../inventory/images/buck-mp1584.jpg" width="110" alt="buck-mp1584" /> | <img src="../../../inventory/images/battery-holder.jpg" width="110" alt="battery-holder" /> | <img src="../../../inventory/images/battery-holder-4aa.jpg" width="110" alt="battery-holder-4aa" /> | <img src="../../../inventory/images/battery-snap-9v.jpg" width="110" alt="battery-snap-9v" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| `arduino-uno-r3` | `breadboard-power` | `buck-mp1584` | `battery-holder` | `battery-holder-4aa` | `battery-snap-9v` |
+
 ## Cel
 
 Poznać wszystkie źródła zasilania i stabilizatory z Twojego inwentarza — piny zasilania Arduino Uno (`USB`, `VIN`, `5V`, `3.3V`), zasilacz płytki stykowej oraz regulowaną przetwornicę impulsową MP1584EN — aby bezpiecznie zasilać każdy układ bez ryzyka spalenia elektroniki.
@@ -20,15 +26,15 @@ Poznać wszystkie źródła zasilania i stabilizatory z Twojego inwentarza — p
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Zasilacz płytki stykowej | `breadboard-power` |
-| 1 | Przetwornica step-down MP1584EN | `buck-mp1584` |
-| 1 | Koszyk 4×AA lub klips baterii 9 V | `battery-holder-4aa`, `battery-snap-9v`, `battery-holder` |
-| 1 | Płytka stykowa | `breadboard` |
-| 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
-| kilka | Przewody | `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/breadboard-power.jpg" width="48" alt="breadboard-power" /> | 1 | Zasilacz płytki stykowej | `breadboard-power` |
+| <img src="../../../inventory/images/buck-mp1584.jpg" width="48" alt="buck-mp1584" /> | 1 | Przetwornica step-down MP1584EN | `buck-mp1584` |
+| <img src="../../../inventory/images/battery-holder-4aa.jpg" width="48" alt="battery-holder-4aa" /> <img src="../../../inventory/images/battery-snap-9v.jpg" width="48" alt="battery-snap-9v" /> | 1 | Koszyk 4×AA lub klips baterii 9 V | `battery-holder-4aa`, `battery-snap-9v`, `battery-holder` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> | 1 | Płytka stykowa | `breadboard` |
+| <img src="../../../inventory/images/led-5mm.jpg" width="48" alt="led-5mm" /> <img src="../../../inventory/images/resistor-220.jpg" width="48" alt="resistor-220" /> | 1 | LED 5 mm + rezystor 220 Ω | `led-5mm`, `resistor-220` |
+| <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | kilka | Przewody | `jumper-wires` |
 
 ## Wymagania wstępne
 

@@ -6,6 +6,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rfid-rc522`, `rfid-card`, `rfid-key-fob`, `sd-card-module` |
 
+## Component visual preview
+
+| <img src="../../../inventory/images/rfid-rc522.jpg" width="110" alt="rfid-rc522" /> | <img src="../../../inventory/images/rfid-card.jpg" width="110" alt="rfid-card" /> | <img src="../../../inventory/images/rfid-key-fob.jpg" width="110" alt="rfid-key-fob" /> | <img src="../../../inventory/images/sd-card-module.jpg" width="110" alt="sd-card-module" /> |
+|:---:|:---:|:---:|:---:|
+| `rfid-rc522` | `rfid-card` | `rfid-key-fob` | `sd-card-module` |
+
 ## Goal
 
 Master the high-speed **SPI 4-wire bus** (`D13` SCK, `D11` MOSI, `D12` MISO + one dedicated **Chip Select `CS`** pin per device), protect the strictly **3.3 V** `rfid-rc522` reader from permanent 5 V damage, understand how `sd-card-module` shares the exact same SPI bus using `D4` CS, and build a 13.56 MHz RFID access-control gate with Green (`D7`) and Red (`D6`) LEDs on Arduino Uno.
@@ -18,14 +24,14 @@ Master the high-speed **SPI 4-wire bus** (`D13` SCK, `D11` MOSI, `D12` MISO + on
 
 ## Parts
 
-| Qty | Name | `parts.yaml` id |
-|-----|------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | RFID RC522 reader module (**3.3 V ONLY!**) | `rfid-rc522` |
-| 1 | White MIFARE card + blue RFID key fob | `rfid-card`, `rfid-key-fob` |
-| 1 | *(Reference / Shared-bus partner)* SD card SPI module | `sd-card-module` |
-| 2 | 5 mm LEDs (Green + Red) + 2× 220 Ω resistors | `led-5mm-green`, `led-5mm-red`, `resistor-220` |
-| 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
+| Preview | Qty | Name | `parts.yaml` id |
+|---------|-------|--------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rfid-rc522.jpg" width="48" alt="rfid-rc522" /> | 1 | RFID RC522 reader module (**3.3 V ONLY!**) | `rfid-rc522` |
+| <img src="../../../inventory/images/rfid-card.jpg" width="48" alt="rfid-card" /> <img src="../../../inventory/images/rfid-key-fob.jpg" width="48" alt="rfid-key-fob" /> | 1 | White MIFARE card + blue RFID key fob | `rfid-card`, `rfid-key-fob` |
+| <img src="../../../inventory/images/sd-card-module.jpg" width="48" alt="sd-card-module" /> | 1 | *(Reference / Shared-bus partner)* SD card SPI module | `sd-card-module` |
+| <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 2 | 5 mm LEDs (Green + Red) + 2× 220 Ω resistors | `led-5mm-green`, `led-5mm-red`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Breadboard + jumper wires | `breadboard`, `jumper-wires` |
 
 ## Prerequisites
 

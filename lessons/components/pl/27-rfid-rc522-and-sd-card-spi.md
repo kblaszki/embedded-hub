@@ -7,6 +7,12 @@
 | **Status** | Ready |
 | **Parts focus** | `rfid-rc522`, `rfid-card`, `rfid-key-fob`, `sd-card-module` |
 
+## Podgląd komponentów
+
+| <img src="../../../inventory/images/rfid-rc522.jpg" width="110" alt="rfid-rc522" /> | <img src="../../../inventory/images/rfid-card.jpg" width="110" alt="rfid-card" /> | <img src="../../../inventory/images/rfid-key-fob.jpg" width="110" alt="rfid-key-fob" /> | <img src="../../../inventory/images/sd-card-module.jpg" width="110" alt="sd-card-module" /> |
+|:---:|:---:|:---:|:---:|
+| `rfid-rc522` | `rfid-card` | `rfid-key-fob` | `sd-card-module` |
+
 ## Cel
 
 Opanować szybką 4-przewodową magistralę **SPI** (`D13` SCK, `D11` MOSI, `D12` MISO + osobny pin **Chip Select `CS`** dla każdego modułu), ochronić ściśle **3,3-woltowy** czytnik `rfid-rc522` przed trwałym spaleniem napięciem 5 V, zrozumieć współdzielenie SPI z `sd-card-module` (`D4`) oraz zbudować kontrolę dostępu RFID z diodą Zieloną (`D7`) i Czerwoną (`D6`) na Arduino Uno.
@@ -19,14 +25,14 @@ Opanować szybką 4-przewodową magistralę **SPI** (`D13` SCK, `D11` MOSI, `D12
 
 ## Części
 
-| Ilość | Nazwa | `parts.yaml` id |
-|-------|-------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` |
-| 1 | Moduł czytnika RFID RC522 (**TYLKO 3,3 V!**) | `rfid-rc522` |
-| 1 | Biała karta MIFARE + niebieski brelok RFID | `rfid-card`, `rfid-key-fob` |
-| 1 | *(Dla porównania / wspólna magistrala)* Moduł karty SD SPI | `sd-card-module` |
-| 2 | Diody LED 5 mm (Zielona + Czerwona) + 2× 220 Ω | `led-5mm-green`, `led-5mm-red`, `resistor-220` |
-| 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
+| Podgląd | Ilość | Nazwa | `parts.yaml` id |
+|---------|---------|---------|-------------------|
+| <img src="../../../inventory/images/arduino-uno-r3.jpg" width="48" alt="arduino-uno-r3" /> | 1 | Arduino Uno R3 | `arduino-uno-r3` |
+| <img src="../../../inventory/images/rfid-rc522.jpg" width="48" alt="rfid-rc522" /> | 1 | Moduł czytnika RFID RC522 (**TYLKO 3,3 V!**) | `rfid-rc522` |
+| <img src="../../../inventory/images/rfid-card.jpg" width="48" alt="rfid-card" /> <img src="../../../inventory/images/rfid-key-fob.jpg" width="48" alt="rfid-key-fob" /> | 1 | Biała karta MIFARE + niebieski brelok RFID | `rfid-card`, `rfid-key-fob` |
+| <img src="../../../inventory/images/sd-card-module.jpg" width="48" alt="sd-card-module" /> | 1 | *(Dla porównania / wspólna magistrala)* Moduł karty SD SPI | `sd-card-module` |
+| <img src="../../../inventory/images/led-5mm-green.jpg" width="48" alt="led-5mm-green" /> <img src="../../../inventory/images/led-5mm-red.jpg" width="48" alt="led-5mm-red" /> | 2 | Diody LED 5 mm (Zielona + Czerwona) + 2× 220 Ω | `led-5mm-green`, `led-5mm-red`, `resistor-220` |
+| <img src="../../../inventory/images/breadboard.jpg" width="48" alt="breadboard" /> <img src="../../../inventory/images/jumper-wires.jpg" width="48" alt="jumper-wires" /> | 1 | Płytka stykowa + przewody | `breadboard`, `jumper-wires` |
 
 ## Wymagania wstępne
 
