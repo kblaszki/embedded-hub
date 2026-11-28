@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 20px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #475569; }
+      .hdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .txt { font: 500 12px Inter, system-ui, sans-serif; fill: #334155; }
+      .mono { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.8; rx: 10; }
+      .warn { fill: #fef2f2; stroke: #dc2626; stroke-width: 1.8; rx: 8; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="948" height="548" rx="14" class="bg"/>
+  <text x="28" y="38" class="title">Lesson 06 — Micro Servo SG90: 50 Hz PWM Control &amp; Pan Geometry</text>
+  <text x="28" y="58" class="sub">Plug SG90 3-pin connector directly onto Sensor Shield V5 column D9: Brown=G, Red=V (5V), Orange=S.</text>
+
+  <!-- LEFT: PWM PULSE WIDTHS -->
+  <rect x="28" y="84" width="490" height="320" class="card"/>
+  <text x="48" y="110" class="hdr">50 Hz Servo Control Signal (Period = 20 ms)</text>
+  <text x="48" y="130" class="txt">Unlike motor PWM (duty cycle = speed), servo pulse WIDTH sets target ANGLE:</text>
+
+  <!-- 0 deg (1.0 ms) -->
+  <text x="48" y="172" class="mono" fill="#ea580c">0 deg (Right)</text>
+  <path d="M 162 180 L 180 180 L 180 152 L 210 152 L 210 180 L 440 180 L 440 152 L 470 152 L 470 180 L 496 180" stroke="#ea580c" stroke-width="2.6" fill="none"/>
+  <text x="218" y="168" class="mono" fill="#ea580c">~1.0 ms pulse</text>
+
+  <!-- 90 deg (1.5 ms) -->
+  <text x="48" y="236" class="mono" fill="#16a34a">90 deg (Center)</text>
+  <path d="M 162 244 L 180 244 L 180 216 L 230 216 L 230 244 L 440 244 L 440 216 L 490 216 L 490 244 L 496 244" stroke="#16a34a" stroke-width="2.6" fill="none"/>
+  <text x="238" y="232" class="mono" fill="#16a34a">~1.5 ms pulse</text>
+
+  <!-- 180 deg (2.0 ms) -->
+  <text x="48" y="300" class="mono" fill="#2563eb">180 deg (Left)</text>
+  <path d="M 162 308 L 180 308 L 180 280 L 250 280 L 250 308 L 440 308 L 440 280 L 496 280" stroke="#2563eb" stroke-width="2.6" fill="none"/>
+  <text x="258" y="296" class="mono" fill="#2563eb">~2.0 ms pulse</text>
+
+  <!-- 20 ms period marker -->
+  <line x1="180" y1="332" x2="440" y2="332" stroke="#475569" stroke-width="1.8"/>
+  <line x1="180" y1="324" x2="180" y2="340" stroke="#475569" stroke-width="1.8"/>
+  <line x1="440" y1="324" x2="440" y2="340" stroke="#475569" stroke-width="1.8"/>
+  <text x="260" y="352" class="mono">20 ms period (50 Hz)</text>
+
+  <!-- Wire color key -->
+  <rect x="48" y="364" width="450" height="28" fill="#f1f5f9" stroke="#cbd5e1" rx="5"/>
+  <text x="62" y="382" class="mono">Wires:  Brown = GND (G)  |  Red = 5V (V)  |  Orange = Signal (S on D9)</text>
+
+  <!-- RIGHT: PAN SWEEP ARC -->
+  <rect x="538" y="84" width="394" height="320" class="card"/>
+  <text x="556" y="110" class="hdr">Top-Down Pan Sweep Angles (Avoid 0/180 Hard Stops!)</text>
+
+  <!-- Semicircle guide -->
+  <path d="M 600 326 A 135 135 0 0 1 870 326" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Car nose -->
+  <rect x="665" y="326" width="140" height="62" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" rx="8"/>
+  <text x="700" y="362" class="mono">CAR FRONT</text>
+  <!-- Servo pivot -->
+  <circle cx="735" cy="326" r="14" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+
+  <!-- 3 scan rays: 150 (Left), 90 (Fwd), 30 (Right) -->
+  <line x1="735" y1="326" x2="735" y2="178" stroke="#16a34a" stroke-width="3"/>
+  <text x="698" y="168" class="mono" fill="#16a34a">90 deg (FWD)</text>
+
+  <line x1="735" y1="326" x2="622" y2="254" stroke="#2563eb" stroke-width="3"/>
+  <text x="556" y="246" class="mono" fill="#2563eb">150 deg (LEFT)</text>
+
+  <line x1="735" y1="326" x2="848" y2="254" stroke="#ea580c" stroke-width="3"/>
+  <text x="812" y="246" class="mono" fill="#ea580c">30 deg (RIGHT)</text>
+
+  <text x="558" y="136" class="txt">Step 1: Run pan.write(90) BEFORE screwing horn onto shaft!</text>
+  <text x="558" y="152" class="txt">Step 2: Use 30..150 deg so wires never twist or hit end-stops.</text>
+
+  <!-- BOTTOM: TIMER1 & CURRENT SPIKE WARNING -->
+  <rect x="28" y="424" width="904" height="112" class="warn"/>
+  <text x="48" y="450" class="hdr" fill="#991b1b">Two Crucial SG90 Rules on Arduino Uno</text>
+  <text x="48" y="474" class="txt">1. TIMER1 CONFLICT: Calling Servo.attach() disables analogWrite() PWM on Uno pins D9 and D10! That is WHY this course puts Servo on D9</text>
+  <text x="48" y="492" class="txt">   and keeps motor speed PWM (ENA/ENB) on D5 and D6 (Timer0) — zero conflict, motors + servo work together smoothly!</text>
+  <text x="48" y="514" class="txt">2. CURRENT SPIKES: SG90 draws ~100 mA idle but 500-750 mA when accelerating or hitting a mechanical stop! Weak USB or flat AA cells will reset Uno.</text>
+</svg>
