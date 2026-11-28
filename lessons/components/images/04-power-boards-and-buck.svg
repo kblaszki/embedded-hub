@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 19px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 12.5px Inter, system-ui, sans-serif; fill: #475569; }
+      .bhdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .bhdr-w { font: 700 14px Inter, system-ui, sans-serif; fill: #ffffff; }
+      .bsub { font: 500 11.5px Inter, system-ui, sans-serif; fill: #475569; }
+      .bsub-w { font: 500 11.5px Inter, system-ui, sans-serif; fill: #dbeafe; }
+      .pin { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .pin-w { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #fef08a; }
+      .wlbl { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .txt { font: 500 11.8px Inter, system-ui, sans-serif; fill: #334155; }
+      .warn-hdr { font: 700 13px Inter, system-ui, sans-serif; fill: #991b1b; }
+      .warn-txt { font: 500 11.8px Inter, system-ui, sans-serif; fill: #7f1d1d; }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="948" height="548" rx="14" class="bg"/>
+  <text x="26" y="36" class="title">Lesson 04 — Power Rails, Breadboard PSU &amp; MP1584 Buck Converter</text>
+  <text x="26" y="56" class="sub">Parts: arduino-uno-r3, breadboard-power, buck-mp1584, battery-holder-4aa, battery-snap-9v</text>
+
+  <rect x="26" y="78" width="200" height="332" rx="10" fill="#b91c1c" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="40" y="102" class="bhdr-w">Battery Sources</text>
+  <text x="40" y="120" class="bsub-w">9 V snap | 4xAA (~6 V) | USB 5 V</text>
+  <line x1="36" y1="130" x2="216" y2="130" stroke="#60a5fa" stroke-width="1"/>
+  <rect x="350" y="78" width="280" height="332" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="364" y="102" class="bhdr">Regulator / Buck Stage</text>
+  <text x="364" y="120" class="bsub">buck-mp1584 OR breadboard-power</text>
+  <line x1="360" y1="130" x2="620" y2="130" stroke="#dc2626" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="744" y="78" width="190" height="332" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="758" y="102" class="bhdr">Uno R3 + Load Rail</text>
+  <text x="758" y="120" class="bsub">Clean 5.0 V / 3.3 V + GND</text>
+  <line x1="754" y1="130" x2="924" y2="130" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="212" y="154" text-anchor="end" class="pin-w">Batt + (7-12V)</text>
+  <circle cx="226" cy="150" r="4.5" fill="#b91c1c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="350" cy="150" r="4.5" fill="#b91c1c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="362" y="154" class="pin">IN+ / DC Jack</text>
+  <line x1="230" y1="150" x2="346" y2="150" stroke="#b91c1c" stroke-width="2.8"/>
+  <rect x="246" y="140" width="84" height="16" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-width="1"/>
+  <text x="288" y="152" text-anchor="middle" class="wlbl" fill="#b91c1c">Raw DC</text>
+  <text x="212" y="188" text-anchor="end" class="pin-w">Batt -</text>
+  <circle cx="226" cy="184" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="350" cy="184" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="362" y="188" class="pin">IN- / GND</text>
+  <line x1="230" y1="184" x2="346" y2="184" stroke="#1e293b" stroke-width="2.8"/>
+  <rect x="246" y="174" width="84" height="16" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="1"/>
+  <text x="288" y="186" text-anchor="middle" class="wlbl" fill="#1e293b">Common 0V</text>
+  <text x="364" y="366" class="txt">MP1584: step-down 4.5-28 V -&gt; 0.8-20 V</text>
+  <text x="364" y="382" class="txt">Breadboard PSU: 5V / 3.3V jumpers</text>
+  <text x="364" y="398" class="txt">Uno VIN needs 7-12 V (&gt;=7 V!)</text>
+  <text x="618" y="158" text-anchor="end" class="pin">OUT+ (5.00V)</text>
+  <circle cx="630" cy="154" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="744" cy="154" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="756" y="158" class="pin">Breadboard +</text>
+  <line x1="634" y1="154" x2="740" y2="154" stroke="#dc2626" stroke-width="2.8"/>
+  <rect x="649" y="144" width="76" height="16" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1"/>
+  <text x="687" y="156" text-anchor="middle" class="wlbl" fill="#dc2626">Regulated</text>
+  <text x="618" y="194" text-anchor="end" class="pin">OUT- (GND)</text>
+  <circle cx="630" cy="190" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="744" cy="190" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="756" y="194" class="pin">Uno GND &amp; -</text>
+  <line x1="634" y1="190" x2="740" y2="190" stroke="#1e293b" stroke-width="2.8"/>
+  <rect x="649" y="180" width="76" height="16" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="1"/>
+  <text x="687" y="192" text-anchor="middle" class="wlbl" fill="#1e293b">Common 0V</text>
+  <text x="618" y="230" text-anchor="end" class="pin">3.3V Rail</text>
+  <circle cx="630" cy="226" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="744" cy="226" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="756" y="230" class="pin">3.3V Sensors</text>
+  <line x1="634" y1="226" x2="740" y2="226" stroke="#ea580c" stroke-width="2.8"/>
+  <rect x="649" y="216" width="76" height="16" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1"/>
+  <text x="687" y="228" text-anchor="middle" class="wlbl" fill="#ea580c">Max 3.3 V</text>
+  <text x="756" y="364" class="txt">Always tune MP1584</text>
+  <text x="756" y="380" class="txt">with multimeter FIRST!</text>
+  <text x="756" y="396" class="txt">Share GND across rails</text>
+  <rect x="26" y="428" width="908" height="116" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="42" y="452" class="warn-hdr">Electrical Limits, Specs &amp; Safety Checklist</text>
+  <text x="42" y="474" class="warn-txt">1. ALWAYS measure buck-mp1584 output with a multimeter and set it to 5.00 V BEFORE connecting Arduino or sensors!</text>
+  <text x="42" y="493" class="warn-txt">2. Never feed &gt;5.5 V directly into Arduino Uno&#x27;s 5V pin (use VIN or the DC barrel jack for 7-12 V).</text>
+  <text x="42" y="512" class="warn-txt">3. On breadboard-power, verify the 3.3 V / OFF / 5 V yellow rail jumpers match your circuit before powering on.</text>
+  <text x="42" y="531" class="warn-txt">4. Never mix two competing 5 V outputs on the same rail (e.g. USB 5 V shorted to an external 5 V supply).</text>
+</svg>

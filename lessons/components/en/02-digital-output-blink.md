@@ -42,6 +42,8 @@ Upload a sketch that toggles a digital pin HIGH/LOW so an LED blinks. Understand
 
 ## Wiring
 
+![Digital Output Blink Schematic (D8 -> 220 Ohm -> LED)](../images/02-digital-output-blink.svg)
+
 ### Part A — onboard only
 
 No breadboard required. Upload and watch the LED next to pin 13.

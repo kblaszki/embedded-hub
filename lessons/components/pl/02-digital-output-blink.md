@@ -43,6 +43,8 @@ Wgrać szkic, który przełącza pin cyfrowy HIGH/LOW, żeby LED migała. Zrozum
 
 ## Okablowanie
 
+![Schemat: miganie wyjścia cyfrowego (D8 -> 220 Ohm -> LED)](../images/02-digital-output-blink.svg)
+
 ### Część A — tylko dioda wbudowana
 
 Breadboard niepotrzebny. Wgraj i obserwuj LED przy pinie 13.

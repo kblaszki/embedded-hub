@@ -58,6 +58,8 @@ A **220 Ω** resistor (`resistor-220`) is a safe kit default. Without a resistor
 
 ## Wiring
 
+![Breadboard, 5 mm LED & 220 Ohm Series Resistor Schematic](../images/01-breadboard-led-resistor.svg)
+
 | Source | Part | Notes |
 |--------|------|-------|
 | Uno `5V` | Breadboard `+` rail | Red jumper |

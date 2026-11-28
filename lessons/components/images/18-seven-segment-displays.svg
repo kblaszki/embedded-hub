@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 19px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 12.5px Inter, system-ui, sans-serif; fill: #475569; }
+      .bhdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .bhdr-w { font: 700 14px Inter, system-ui, sans-serif; fill: #ffffff; }
+      .bsub { font: 500 11.5px Inter, system-ui, sans-serif; fill: #475569; }
+      .bsub-w { font: 500 11.5px Inter, system-ui, sans-serif; fill: #dbeafe; }
+      .pin { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .pin-w { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #fef08a; }
+      .wlbl { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .txt { font: 500 11.8px Inter, system-ui, sans-serif; fill: #334155; }
+      .warn-hdr { font: 700 13px Inter, system-ui, sans-serif; fill: #991b1b; }
+      .warn-txt { font: 500 11.8px Inter, system-ui, sans-serif; fill: #7f1d1d; }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="948" height="548" rx="14" class="bg"/>
+  <text x="26" y="36" class="title">Lesson 18 — 1-Digit &amp; 4-Digit 7-Segment Displays</text>
+  <text x="26" y="56" class="sub">Parts: 7seg-1digit, 7seg-common-cathode, 7seg-4digit, resistor-220 — multiplexing &amp; TM1637</text>
+
+  <rect x="26" y="78" width="200" height="332" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="40" y="102" class="bhdr-w">Arduino Uno R3</text>
+  <text x="40" y="120" class="bsub-w">5 V logic | 20 mA/pin safe</text>
+  <line x1="36" y1="130" x2="216" y2="130" stroke="#60a5fa" stroke-width="1"/>
+  <rect x="350" y="78" width="280" height="332" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2.2"/>
+  <text x="364" y="102" class="bhdr">7-Segment Display</text>
+  <text x="364" y="120" class="bsub">7 LEDs (a..g) + DP (Common Cathode)</text>
+  <line x1="360" y1="130" x2="620" y2="130" stroke="#db2777" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="744" y="78" width="190" height="332" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="758" y="102" class="bhdr">Segment Layout &amp; 4-Digit</text>
+  <text x="758" y="120" class="bsub">a=top, b/c=right, d=bot, e/f=left, g=mid</text>
+  <line x1="754" y1="130" x2="924" y2="130" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="212" y="154" text-anchor="end" class="pin-w">D2..D8</text>
+  <circle cx="226" cy="150" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="350" cy="150" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="362" y="154" class="pin">220R -&gt; a..g</text>
+  <line x1="230" y1="150" x2="346" y2="150" stroke="#2563eb" stroke-width="2.8"/>
+  <rect x="246" y="140" width="84" height="16" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="288" y="152" text-anchor="middle" class="wlbl" fill="#2563eb">7 Segments</text>
+  <text x="212" y="188" text-anchor="end" class="pin-w">D9</text>
+  <circle cx="226" cy="184" r="4.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="350" cy="184" r="4.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="362" y="188" class="pin">220R -&gt; DP</text>
+  <line x1="230" y1="184" x2="346" y2="184" stroke="#0284c7" stroke-width="2.8"/>
+  <rect x="246" y="174" width="84" height="16" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1"/>
+  <text x="288" y="186" text-anchor="middle" class="wlbl" fill="#0284c7">Dot</text>
+  <text x="212" y="222" text-anchor="end" class="pin-w">GND</text>
+  <circle cx="226" cy="218" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="350" cy="218" r="4.5" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="362" y="222" class="pin">Mid Pins 3 &amp; 8</text>
+  <line x1="230" y1="218" x2="346" y2="218" stroke="#1e293b" stroke-width="2.8"/>
+  <rect x="246" y="208" width="84" height="16" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="1"/>
+  <text x="288" y="220" text-anchor="middle" class="wlbl" fill="#1e293b">Common (-)</text>
+  <text x="364" y="366" class="txt">Bare 1-digit: 10 pins (3 &amp; 8 = COM)</text>
+  <text x="364" y="382" class="txt">Verify Common Cathode vs Anode!</text>
+  <text x="364" y="398" class="txt">Pair with 74HC595 to save pins</text>
+  <text x="618" y="158" text-anchor="end" class="pin">4-Digit Bare</text>
+  <circle cx="630" cy="154" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="744" cy="154" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="756" y="158" class="pin">D10..D13 DIG1-4</text>
+  <line x1="634" y1="154" x2="740" y2="154" stroke="#7c3aed" stroke-width="2.8"/>
+  <rect x="649" y="144" width="76" height="16" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="687" y="156" text-anchor="middle" class="wlbl" fill="#7c3aed">Multiplex</text>
+  <text x="618" y="194" text-anchor="end" class="pin">TM1637 Mod</text>
+  <circle cx="630" cy="190" r="4.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="744" cy="190" r="4.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="756" y="194" class="pin">CLK/DIO (2 pin)</text>
+  <line x1="634" y1="190" x2="740" y2="190" stroke="#16a34a" stroke-width="2.8"/>
+  <rect x="649" y="180" width="76" height="16" rx="4" fill="#ffffff" stroke="#16a34a" stroke-width="1"/>
+  <text x="687" y="192" text-anchor="middle" class="wlbl" fill="#16a34a">5V + GND</text>
+  <text x="756" y="364" class="txt">Bare 4-digit: scan</text>
+  <text x="756" y="380" class="txt">digits at &gt;200 Hz!</text>
+  <text x="756" y="396" class="txt">TM1637 needs only 2 pins</text>
+  <rect x="26" y="428" width="908" height="116" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="42" y="452" class="warn-hdr">Electrical Limits, Specs &amp; Safety Checklist</text>
+  <text x="42" y="474" class="warn-txt">1. ALWAYS put a 220 Ohm resistor on EVERY segment pin (a..g, DP) — never share one resistor on the common pin (brightness will shift with digit &#x27;1&#x27; vs &#x27;8&#x27;).</text>
+  <text x="42" y="493" class="warn-txt">2. Check your 7seg-4digit board: if it has 4 pins (VCC, GND, CLK, DIO), it is a TM1637 module (use TM1637Display library, no resistors needed!).</text>
+  <text x="42" y="512" class="warn-txt">3. Confirm Common Cathode (COM -&gt; GND, HIGH lights segment) vs Common Anode (COM -&gt; 5V, LOW lights segment) before writing code.</text>
+</svg>

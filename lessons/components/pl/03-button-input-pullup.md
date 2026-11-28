@@ -5,7 +5,7 @@
 | **Stage** | Inputs |
 | **Etap (PL)** | Wejścia |
 | **Status** | Ready |
-| **Parts focus** | `pushbutton-tactile`, `INPUT_PULLUP`, wejście cyfrowe → wyjście LED |
+| **Parts focus** | `pushbutton-tactile`, `key-switch`, `INPUT_PULLUP`, wejście cyfrowe → wyjście LED |
 
 ## Cel
 
@@ -53,6 +53,8 @@ Unikaj samego `INPUT` na pływającym pinie — odczyty to losowy szum.
 Styki mechaniczne „brzęczą” przez kilka milisekund przy wciśnięciu/puszczeniu. Jedno naciśnięcie może wyglądać jak wiele zboczy. Na tę lekcję wystarczy krótki `delay` po wykryciu zmiany. Porządny nieblokujący debounce — w późniejszej lekcji Wejść.
 
 ## Okablowanie
+
+![Schemat: przycisk taktowy i key-switch z INPUT_PULLUP](../images/03-button-input-pullup.svg)
 
 | MCU | Część | Uwagi |
 |-----|-------|-------|

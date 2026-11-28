@@ -4,7 +4,7 @@
 |-------|-------|
 | **Stage** | Inputs |
 | **Status** | Ready |
-| **Parts focus** | `pushbutton-tactile`, `INPUT_PULLUP`, digital input → LED output |
+| **Parts focus** | `pushbutton-tactile`, `key-switch`, `INPUT_PULLUP`, digital input → LED output |
 
 ## Goal
 
@@ -52,6 +52,8 @@ Avoid `INPUT` with a floating pin — readings become random noise.
 Mechanical contacts chatter for a few milliseconds when pressed/released. A single press can look like many edges. For this lesson, a short `delay` after detecting a change is enough to learn the idea. Proper non-blocking debounce belongs in a later Inputs lesson.
 
 ## Wiring
+
+![Tactile Button & Key Switch with INPUT_PULLUP Schematic](../images/03-button-input-pullup.svg)
 
 | MCU | Part | Notes |
 |-----|------|-------|
