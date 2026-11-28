@@ -1,0 +1,2103 @@
+[
+  {
+    "file": "01-breadboard-led-resistor.svg",
+    "title": "Lesson 01 — Breadboard, 5 mm LED & 220 Ohm Series Resistor",
+    "subtitle": "Parts: breadboard, led-5mm (red/green/blue/yellow), resistor-220, arduino-uno-r3 (as 5 V supply)",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Breadboard Circuit",
+    "mid_sub": "5-hole rows (a-e) + power rails",
+    "mid_notes": [
+      "R = (5V - Vf) / I",
+      "Red/Green Vf ~2.0 V -> ~14 mA",
+      "Blue/White Vf ~3.1 V -> ~9 mA"
+    ],
+    "right_title": "5 mm LED + 220 Ohm",
+    "right_sub": "Anode (+) long | Cathode (-) flat",
+    "right_notes": [
+      "Long leg = Anode (+)",
+      "Flat rim = Cathode (-)",
+      "Always use series R!"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "+ Rail",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "- Rail",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "+ Rail",
+        "to": "220 Ohm -> Anode",
+        "label": "~14 mA",
+        "color": "#dc2626"
+      },
+      {
+        "from": "- Rail",
+        "to": "Cathode (-)",
+        "label": "GND",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. NEVER connect a 5 mm LED directly to 5 V without a series resistor (220 Ohm) — excessive current burns the LED or supply.",
+      "2. Check breadboard split rails: some long breadboards have a gap in the middle of the +/- power buses.",
+      "3. Reversed LED simply stays dark at 5 V; flip its legs if it does not light."
+    ]
+  },
+  {
+    "file": "02-digital-output-blink.svg",
+    "title": "Lesson 02 — Digital Output Blink (GPIO HIGH / LOW)",
+    "subtitle": "Parts: arduino-uno-r3, breadboard, led-5mm, resistor-220 — pinMode(OUTPUT) & digitalWrite()",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Series Current Limiter",
+    "mid_sub": "resistor-220 (220 Ohm)",
+    "mid_notes": [
+      "HIGH = ~5.0 V -> LED ON",
+      "LOW  = ~0.0 V -> LED OFF",
+      "LED_BUILTIN = D13 onboard"
+    ],
+    "right_title": "External 5 mm LED",
+    "right_sub": "Blinks via D8 (or D13 built-in)",
+    "right_notes": [
+      "Safe pin load: <= 20 mA",
+      "Abs max pin: 40 mA",
+      "Total chip max: 200 mA"
+    ],
+    "left_wires": [
+      {
+        "from": "D8 (OUT)",
+        "to": "R1 Leg A",
+        "label": "5 V / 0 V",
+        "color": "#2563eb"
+      },
+      {
+        "from": "GND",
+        "to": "Common -",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "R1 Leg B",
+        "to": "LED Anode (+)",
+        "label": "~14 mA",
+        "color": "#dc2626"
+      },
+      {
+        "from": "Common -",
+        "to": "LED Cathode (-)",
+        "label": "GND",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Do NOT wire the LED to the 5V pin here — connect it to GPIO D8 so digitalWrite() controls ON/OFF.",
+      "2. Always keep a 220 Ohm resistor in series with every discrete 5 mm LED driven from an Uno pin.",
+      "3. delay() blocks the CPU completely; later lessons use millis() when reading sensors while blinking."
+    ]
+  },
+  {
+    "file": "03-button-input-pullup.svg",
+    "title": "Lesson 03 — Tactile Button & Key Switch with INPUT_PULLUP",
+    "subtitle": "Parts: pushbutton-tactile, key-switch, led-5mm, resistor-220 — active-LOW input + debounce",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Button / Key Switch",
+    "mid_sub": "pushbutton-tactile / key-switch",
+    "mid_notes": [
+      "Unpressed: internal pull-up -> HIGH",
+      "Pressed: shorted to GND -> LOW",
+      "3-pin key-switch: VCC/GND/S"
+    ],
+    "right_title": "Indicator LED",
+    "right_sub": "Lights when D2 == LOW",
+    "right_notes": [
+      "Debounce: 20-50 ms",
+      "Rotate 90 deg if stuck",
+      "Never float INPUT pin"
+    ],
+    "left_wires": [
+      {
+        "from": "D2 (PULLUP)",
+        "to": "Switch Side A",
+        "label": "Active-LOW",
+        "color": "#2563eb"
+      },
+      {
+        "from": "GND",
+        "to": "Switch Side B",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D8 (OUT)",
+        "to": "Pass -> LED",
+        "label": "Control",
+        "color": "#0284c7"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "~14 mA",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. With INPUT_PULLUP, pressed == LOW (0) and released == HIGH (1) — this is active-LOW logic.",
+      "2. Wire a bare tactile button between D2 and GND (never D2 and 5V with INPUT_PULLUP).",
+      "3. Mechanical contacts chatter for 2-10 ms (bounce); add debounce before counting clicks or toggling states."
+    ]
+  },
+  {
+    "file": "04-power-boards-and-buck.svg",
+    "title": "Lesson 04 — Power Rails, Breadboard PSU & MP1584 Buck Converter",
+    "subtitle": "Parts: arduino-uno-r3, breadboard-power, buck-mp1584, battery-holder-4aa, battery-snap-9v",
+    "board": "uno",
+    "board_name": "Battery Sources",
+    "board_sub": "9 V snap | 4xAA (~6 V) | USB 5 V",
+    "mid_title": "Regulator / Buck Stage",
+    "mid_sub": "buck-mp1584 OR breadboard-power",
+    "mid_notes": [
+      "MP1584: step-down 4.5-28 V -> 0.8-20 V",
+      "Breadboard PSU: 5V / 3.3V jumpers",
+      "Uno VIN needs 7-12 V (>=7 V!)"
+    ],
+    "right_title": "Uno R3 + Load Rail",
+    "right_sub": "Clean 5.0 V / 3.3 V + GND",
+    "right_notes": [
+      "Always tune MP1584",
+      "with multimeter FIRST!",
+      "Share GND across rails"
+    ],
+    "left_wires": [
+      {
+        "from": "Batt + (7-12V)",
+        "to": "IN+ / DC Jack",
+        "label": "Raw DC",
+        "color": "#b91c1c"
+      },
+      {
+        "from": "Batt -",
+        "to": "IN- / GND",
+        "label": "Common 0V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "OUT+ (5.00V)",
+        "to": "Breadboard +",
+        "label": "Regulated",
+        "color": "#dc2626"
+      },
+      {
+        "from": "OUT- (GND)",
+        "to": "Uno GND & -",
+        "label": "Common 0V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "3.3V Rail",
+        "to": "3.3V Sensors",
+        "label": "Max 3.3 V",
+        "color": "#ea580c"
+      }
+    ],
+    "warnings": [
+      "1. ALWAYS measure buck-mp1584 output with a multimeter and set it to 5.00 V BEFORE connecting Arduino or sensors!",
+      "2. Never feed >5.5 V directly into Arduino Uno's 5V pin (use VIN or the DC barrel jack for 7-12 V).",
+      "3. On breadboard-power, verify the 3.3 V / OFF / 5 V yellow rail jumpers match your circuit before powering on.",
+      "4. Never mix two competing 5 V outputs on the same rail (e.g. USB 5 V shorted to an external 5 V supply)."
+    ]
+  },
+  {
+    "file": "05-potentiometer-analog-input.svg",
+    "title": "Lesson 05 — Potentiometer Analog Input (ADC -> PWM Dimmer)",
+    "subtitle": "Parts: potentiometer (10 kOhm), arduino-uno-r3, led-5mm, resistor-220 — analogRead() & analogWrite()",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "10 kOhm Potentiometer",
+    "mid_sub": "potentiometer (3-pin divider)",
+    "mid_notes": [
+      "10-bit ADC: 0..1023 (4.88 mV/step)",
+      "Wiper voltage = 5 V * position",
+      "map(raw, 0, 1023, 0, 255)"
+    ],
+    "right_title": "PWM Dimmed LED",
+    "right_sub": "D9 (~PWM 0..255)",
+    "right_notes": [
+      "Uno PWM pins:",
+      "D3, D5, D6, D9, D10, D11",
+      "Swap outer pins to flip"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "Outer Pin 1",
+        "label": "+5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "Center Wiper",
+        "label": "0..5 V",
+        "color": "#d97706"
+      },
+      {
+        "from": "GND",
+        "to": "Outer Pin 3",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D9 (PWM)",
+        "to": "Pass -> LED",
+        "label": "0..255",
+        "color": "#7c3aed"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D9 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "PWM Dim",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Connect the CENTER pin (wiper) to A0 — wiring the wiper to 5 V or GND risks shorting 5 V to GND at one end of rotation!",
+      "2. Uno ADC reads 0..1023 (10-bit); analogWrite() takes 0..255 (8-bit) — divide by 4 or use map().",
+      "3. On 3.3 V boards (ESP32), power the potentiometer from 3.3 V, never 5 V!"
+    ]
+  },
+  {
+    "file": "06-transistors-and-dc-motors.svg",
+    "title": "Lesson 06 — NPN/PNP Transistors (S8050/S8550) & DC Motor / Fan",
+    "subtitle": "Parts: transistor-s8050, transistor-s8550, resistor-1k, dc-motor-130, fan-dc-small",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "S8050 NPN Low-Side Switch",
+    "mid_sub": "transistor-s8050 (TO-92: E-B-C)",
+    "mid_notes": [
+      "S8050 (NPN): HIGH on Base turns ON",
+      "S8550 (PNP): LOW on Base turns ON",
+      "Always check E-B-C pinout!"
+    ],
+    "right_title": "DC Motor 130 / Small Fan",
+    "right_sub": "dc-motor-130 / fan-dc-small",
+    "right_notes": [
+      "Stall current: 0.4-0.8 A",
+      "Add flyback diode across",
+      "motor if available!"
+    ],
+    "left_wires": [
+      {
+        "from": "D5 (PWM)",
+        "to": "1 kOhm -> Base (B)",
+        "label": "~4.3 mA",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GND",
+        "to": "Emitter (E)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "Ext 5V (+)",
+        "to": "Motor Supply",
+        "label": "High I",
+        "color": "#dc2626"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "Collector (C)",
+        "to": "Motor (-)",
+        "label": "Switched",
+        "color": "#0284c7"
+      },
+      {
+        "from": "Ext 5V (+)",
+        "to": "Motor (+)",
+        "label": "5 V DC",
+        "color": "#dc2626"
+      }
+    ],
+    "warnings": [
+      "1. NEVER drive dc-motor-130 or fan-dc-small directly from an Arduino GPIO pin (motors pull 200-800 mA vs 20 mA pin limit).",
+      "2. Always place a 1 kOhm base resistor (resistor-1k) between D5 and the transistor Base to protect the Uno pin.",
+      "3. Verify TO-92 flat-face orientation (typical S8050: E-B-C left-to-right facing flat side) — wrong pinout heats up fast.",
+      "4. Prefer an external 5 V supply (breadboard-power) for motors with shared GND so startup surges do not reset the Uno."
+    ]
+  },
+  {
+    "file": "07-joystick-xy-and-ps2-pad.svg",
+    "title": "Lesson 07 — 2-Axis XY Joystick & PS2 Controller Module",
+    "subtitle": "Parts: joystick-xy (2x pots + push SW), ps2-joystick, led-5mm, resistor-220",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "XY Joystick Module",
+    "mid_sub": "joystick-xy (5 V analog + SW)",
+    "mid_notes": [
+      "Center rest: X ~512, Y ~512",
+      "Add +-40 deadzone around center",
+      "ps2-joystick = 3.3 V SPI-like pad!"
+    ],
+    "right_title": "LED Indicator + Serial",
+    "right_sub": "D8 LED on SW press | X/Y Serial",
+    "right_notes": [
+      "Serial prints X, Y, SW",
+      "Great for servo / RC",
+      "speed + steering control"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "+5V",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "VRx",
+        "label": "0..1023",
+        "color": "#d97706"
+      },
+      {
+        "from": "A1 (ADC)",
+        "to": "VRy",
+        "label": "0..1023",
+        "color": "#d97706"
+      },
+      {
+        "from": "D2 (PULLUP)",
+        "to": "SW",
+        "label": "Active-LOW",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Click LED",
+        "color": "#0284c7"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Always enable INPUT_PULLUP on the SW pin (D2) — most joystick-xy modules have no onboard pull-up resistor on SW.",
+      "2. Center readings rarely equal exactly 512 (often 495-530); use a deadzone (e.g. +-40) so robots do not creep at rest.",
+      "3. WARNING for ps2-joystick (Kit 02): PlayStation-style pad modules typically require 3.3 V logic — do NOT feed 5 V blindly!"
+    ]
+  },
+  {
+    "file": "08-rotary-encoder.svg",
+    "title": "Lesson 08 — Incremental Rotary Encoder (CLK / DT / SW)",
+    "subtitle": "Parts: rotary-encoder, led-5mm, resistor-220 — quadrature CW/CCW direction & step counting",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Rotary Encoder Module",
+    "mid_sub": "rotary-encoder (KY-040 class)",
+    "mid_notes": [
+      "90 deg quadrature phase shift:",
+      "CLK changes -> DT != CLK => CW",
+      "CLK changes -> DT == CLK => CCW"
+    ],
+    "right_title": "PWM LED Brightness",
+    "right_sub": "D9 LED stepped 0..255 + SW reset",
+    "right_notes": [
+      "Infinite 360 deg turn!",
+      "20-30 detents / rev",
+      "Click knob resets to 0"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "+",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (INT0)",
+        "to": "CLK (A)",
+        "label": "Phase A",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D3 (INT1)",
+        "to": "DT (B)",
+        "label": "Phase B",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D4 (PULLUP)",
+        "to": "SW",
+        "label": "Push Reset",
+        "color": "#0284c7"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D9 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Step PWM",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Unlike a potentiometer, an incremental rotary encoder has NO absolute position memory after reset — it reports relative steps.",
+      "2. Mechanical encoders bounce on CLK/DT; read transitions cleanly on D2 (INT0) or poll fast without long delay() calls!",
+      "3. Keep ISR code tiny (update a volatile int counter only — never call Serial.print inside an interrupt)."
+    ]
+  },
+  {
+    "file": "09-keypad-4x4.svg",
+    "title": "Lesson 09 — 4x4 Matrix Membrane Keypad (8-Pin Row/Col Scan)",
+    "subtitle": "Parts: keypad-4x4, led-5mm-green, led-5mm-red, resistor-220 — Keypad library passcode demo",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "4x4 Matrix Keypad",
+    "mid_sub": "keypad-4x4 (16 keys, passive)",
+    "mid_notes": [
+      "No VCC or GND needed on keypad!",
+      "Passive matrix of 16 switches",
+      "Pin 1..4 = Rows, Pin 5..8 = Cols"
+    ],
+    "right_title": "Access Status LEDs",
+    "right_sub": "Green (D10) OK / Red (D11) Deny",
+    "right_notes": [
+      "Install Keypad library",
+      "(by Mark Stanley)",
+      "Default PIN: 1234"
+    ],
+    "left_wires": [
+      {
+        "from": "D2, D3, D4, D5",
+        "to": "R1..R4 (Left 4)",
+        "label": "Rows",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D6, D7, D8, D9",
+        "to": "C1..C4 (Right 4)",
+        "label": "Cols",
+        "color": "#0284c7"
+      },
+      {
+        "from": "GND",
+        "to": "Common -",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D10 -> 220R",
+        "to": "Green LED (+)",
+        "label": "Granted",
+        "color": "#16a34a"
+      },
+      {
+        "from": "D11 -> 220R",
+        "to": "Red LED (+)",
+        "label": "Denied",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathodes",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Do NOT connect keypad pins to 5 V or GND — the Keypad library scans rows and columns internally using INPUT_PULLUP.",
+      "2. If key labels print wrong (e.g. '1' prints 'D'), your 8-pin ribbon connector is reversed (flip pins 1..8).",
+      "3. Never fold the thin membrane ribbon cable sharply — the printed silver ink traces crack permanently."
+    ]
+  },
+  {
+    "file": "10-motion-shock-tilt-switches.svg",
+    "title": "Lesson 10 — Tilt, Vibration, Knock, Impact & Magic Light Cup",
+    "subtitle": "Parts: tilt-switch, magic-light-cup, vibration-switch, knock-sensor, impact-sensor, buzzer-active",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Mechanical / Shock Sensor",
+    "mid_sub": "tilt / vibration / knock / impact",
+    "mid_notes": [
+      "Tilt / Magic Cup: rolling ball switch",
+      "Vibration / Impact: spring contact",
+      "Knock: piezo/spring brief pulse!"
+    ],
+    "right_title": "Alarm Output (LED+Buzz)",
+    "right_sub": "D8 LED + D9 Active Buzzer",
+    "right_notes": [
+      "Brief pulses (<2 ms)!",
+      "Use interrupt or fast",
+      "loop + 2 s alarm latch"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (+)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (INPUT)",
+        "to": "DO / S",
+        "label": "Trigger",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Latch 2 s",
+        "color": "#0284c7"
+      },
+      {
+        "from": "D9 (OUT)",
+        "to": "Buzzer (+)",
+        "label": "Beep",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED / Buzz (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Knock, impact, and vibration switches close for only 1-5 milliseconds — a slow delay(200) loop WILL miss taps! Use an interrupt on D2.",
+      "2. Check module silkscreen: 3-pin KY boards use S / + / - (middle pin is often +5 V, NOT signal!).",
+      "3. magic-light-cup has a tilt switch AND an LED on the same board (4 pins: G, +, S, L) — tilt dims/brightens LED via PWM."
+    ]
+  },
+  {
+    "file": "11-magnetic-hall-and-reed-sensors.svg",
+    "title": "Lesson 11 — Magnetic Sensors: Reed Switches & Hall Effect Modules",
+    "subtitle": "Parts: reed-switch-mini, reed-switch-large, hall-switch, hall-magnetic, hall-linear, hall-analog",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Magnetic Sensor Module",
+    "mid_sub": "Digital (DO) OR Linear Analog (AO)",
+    "mid_notes": [
+      "Reed mini/large: glass metal contacts",
+      "Hall switch/magnetic: digital trigger",
+      "Hall linear/analog: ~2.5 V at 0 G"
+    ],
+    "right_title": "Magnet Proximity LED",
+    "right_sub": "D9 PWM brightness / Door alarm",
+    "right_notes": [
+      "North pole -> >512",
+      "South pole -> <512",
+      "Great door/RPM sensor"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (+)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (IN)",
+        "to": "DO (Digital)",
+        "label": "Magnet ON",
+        "color": "#2563eb"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "AO (Linear)",
+        "label": "~512 rest",
+        "color": "#d97706"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D9 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Field Str",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Glass reed switches (reed-switch-mini / large) are fragile — never bend the leads right next to the glass capsule!",
+      "2. Hall sensors are polarity-sensitive! If a magnet does not trigger it, flip the magnet over (North vs South face).",
+      "3. Linear Hall sensors rest around ~512 (2.5 V) with no magnet and swing up or down depending on magnetic pole orientation."
+    ]
+  },
+  {
+    "file": "12-touch-and-optical-ir-sensors.svg",
+    "title": "Lesson 12 — Metal Touch, Optical Slot & IR Proximity/Line Modules",
+    "subtitle": "Parts: touch-metal, optical-break, obstacle-ir, line-tracker-module, led-5mm",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Touch / Optical / IR Board",
+    "mid_sub": "LM393 comparator + blue trim pot",
+    "mid_notes": [
+      "touch-metal: finger capacitance/hum",
+      "optical-break: U-slot beam broken",
+      "obstacle-ir / line-tracker: IR bounce"
+    ],
+    "right_title": "Trigger LED + Counter",
+    "right_sub": "D8 LED + Serial event count",
+    "right_notes": [
+      "Tune blue trim pot!",
+      "optical-break pairs with",
+      "encoder-disc-tt (Kit 03)"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (+)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (INT0)",
+        "to": "DO / OUT",
+        "label": "Digital",
+        "color": "#2563eb"
+      },
+      {
+        "from": "A0 (opt)",
+        "to": "AO (if present)",
+        "label": "Analog",
+        "color": "#d97706"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Triggered",
+        "color": "#0284c7"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. All four modules have an onboard threshold or sensitivity pot — tune it while watching the module's trigger LED!",
+      "2. Direct sunlight contains strong 950 nm infrared and blinds obstacle-ir and line-tracker-module sensors.",
+      "3. Check DO polarity in Serial Monitor: obstacle-ir usually outputs LOW when an object is detected (active-LOW)."
+    ]
+  },
+  {
+    "file": "13-rgb-and-dual-color-leds.svg",
+    "title": "Lesson 13 — RGB LEDs (Discrete/Module/SMD), Dual-Color & Auto-Blink",
+    "subtitle": "Parts: rgb-led-cc, rgb-led-module, rgb-led-smd, led-dual-3mm-cc, led-dual-color, led-blink-auto",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "3x 220 Ohm Resistors",
+    "mid_sub": "Required for bare rgb-led-cc!",
+    "mid_notes": [
+      "Longest leg = Common Cathode (-)",
+      "PCB modules may have SMD resistors",
+      "led-blink-auto: 5V + GND only!"
+    ],
+    "right_title": "RGB / Dual-Color LED",
+    "right_sub": "Common Cathode -> GND",
+    "right_notes": [
+      "CC: 255=Bright, 0=Off",
+      "CA: invert (255 - val)",
+      "Dual LED uses 2 pins"
+    ],
+    "left_wires": [
+      {
+        "from": "D9 (PWM)",
+        "to": "R -> 220 Ohm",
+        "label": "Red 0-255",
+        "color": "#dc2626"
+      },
+      {
+        "from": "D10 (PWM)",
+        "to": "G -> 220 Ohm",
+        "label": "Grn 0-255",
+        "color": "#16a34a"
+      },
+      {
+        "from": "D11 (PWM)",
+        "to": "B -> 220 Ohm",
+        "label": "Blu 0-255",
+        "color": "#2563eb"
+      },
+      {
+        "from": "GND",
+        "to": "Common (-)",
+        "label": "Cathode",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "R / G / B",
+        "to": "LED R / G / B",
+        "label": "PWM Mix",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "Common (-)",
+        "to": "Longest Leg (-)",
+        "label": "GND",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Discrete rgb-led-cc MUST have THREE separate 220 Ohm resistors (one on R, G, B) — never share a single resistor on the common pin!",
+      "2. Verify Common Cathode (-) vs Common Anode (+) on PCB modules before wiring (check silkscreen '-' vs '+').",
+      "3. led-blink-auto flashes automatically from 5 V + GND alone — no MCU pin required (do not PWM it)."
+    ]
+  },
+  {
+    "file": "14-buzzers-active-and-passive.svg",
+    "title": "Lesson 14 — Active vs Passive Buzzer Modules (DC Beep vs tone())",
+    "subtitle": "Parts: buzzer-module, buzzer-active, buzzer-passive-small, pushbutton-tactile",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Buzzer Module",
+    "mid_sub": "Active (DC HIGH) | Passive (tone)",
+    "mid_notes": [
+      "Active: sealed back + sticker, 1 pitch",
+      "Passive: exposed green PCB underneath",
+      "Passive needs square wave tone()!"
+    ],
+    "right_title": "Trigger Button",
+    "right_sub": "D2 button plays alert / scale",
+    "right_notes": [
+      "Active: digitalWrite()",
+      "Passive: tone(8, freq)",
+      "noTone(8) stops sound"
+    ],
+    "left_wires": [
+      {
+        "from": "D8 (OUT)",
+        "to": "S / I/O (+)",
+        "label": "HIGH / tone()",
+        "color": "#2563eb"
+      },
+      {
+        "from": "5V (3-pin)",
+        "to": "VCC (if 3-pin)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (PULLUP)",
+        "to": "Pass -> Btn",
+        "label": "Play",
+        "color": "#0284c7"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D2",
+        "to": "Button Side A",
+        "label": "Press",
+        "color": "#2563eb"
+      },
+      {
+        "from": "GND",
+        "to": "Button Side B",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Spot the difference: active buzzers beep continuously when touched to 5 V + GND; passive buzzers only click once and need tone().",
+      "2. Some 3-pin buzzer modules are active-LOW (beep when S == LOW) — test both levels if it stays stuck ON!",
+      "3. Arduino tone() uses Timer2, which temporarily disables analogWrite() PWM on pins D3 and D11."
+    ]
+  },
+  {
+    "file": "15-relay-1ch-switching.svg",
+    "title": "Lesson 15 — 1-Channel Opto-Isolated Relay Module (5 V Coil)",
+    "subtitle": "Parts: relay-1ch, pushbutton-tactile, led-5mm, resistor-220 — Low-level trigger & COM/NO/NC",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "1-CH Relay Module",
+    "mid_sub": "relay-1ch (5 V coil ~70 mA)",
+    "mid_notes": [
+      "NO = Normally Open (closed when ON)",
+      "NC = Normally Closed (open when ON)",
+      "Audible mechanical CLICK!"
+    ],
+    "right_title": "Low-Voltage Demo Load",
+    "right_sub": "LED + 220R on NO/COM (5 V)",
+    "right_notes": [
+      "Control side isolated",
+      "from switched contacts!",
+      "Safe DC demo: 5-12 V"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC",
+        "label": "~70 mA coil",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D7 (OUT)",
+        "to": "IN (Active-LOW)",
+        "label": "LOW = ON!",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D2 (PULLUP)",
+        "to": "Button (Toggle)",
+        "label": "User Ctrl",
+        "color": "#0284c7"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "COM",
+        "to": "Load 5V (+)",
+        "label": "Common",
+        "color": "#dc2626"
+      },
+      {
+        "from": "NO",
+        "to": "220R -> LED -> -",
+        "label": "Closes ON",
+        "color": "#16a34a"
+      },
+      {
+        "from": "NC",
+        "to": "(Unused)",
+        "label": "Opens ON",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. DANGER — NEVER wire 230 V AC mains to an open breadboard/hobby relay! Practice strictly with safe 5 V-12 V DC loads.",
+      "2. Most relay-1ch modules are ACTIVE-LOW: set digitalWrite(IN, HIGH) in setup() BEFORE pinMode(OUTPUT) so it doesn't click at boot.",
+      "3. Each energized 5 V relay coil draws ~70-90 mA; power multiple relays from an external 5 V supply, not the Uno 5V pin."
+    ]
+  },
+  {
+    "file": "16-74hc595-shift-register.svg",
+    "title": "Lesson 16 — 74HC595 8-Bit Shift Register (3 Pins -> 8 Outputs)",
+    "subtitle": "Parts: 74hc595 (DIP-16), 8x led-5mm-* + resistor-220 — SIPO shiftOut() expansion",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "74HC595 DIP-16 IC",
+    "mid_sub": "Pin 16=VCC, Pin 8=GND, Pin 10=5V, Pin 13=GND",
+    "mid_notes": [
+      "Notch at top: Pin 1 top-left, 16 top-right",
+      "Pin 10 (MR/SRCLR) MUST tie to 5V!",
+      "Pin 13 (OE) MUST tie to GND!"
+    ],
+    "right_title": "8x Output LEDs (Q0..Q7)",
+    "right_sub": "Each via 220 Ohm to GND",
+    "right_notes": [
+      "Max ~70 mA TOTAL chip",
+      "Use 220-330R per LED",
+      "Chain 2 chips = 16 outs!"
+    ],
+    "left_wires": [
+      {
+        "from": "D11",
+        "to": "Pin 14 (DS/SER)",
+        "label": "Data",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D12",
+        "to": "Pin 11 (SHCP)",
+        "label": "Shift CLK",
+        "color": "#0d9488"
+      },
+      {
+        "from": "D8",
+        "to": "Pin 12 (STCP)",
+        "label": "Latch",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "5V",
+        "to": "Pin 16 & Pin 10",
+        "label": "VCC+SRCLR",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "Pin 8 & Pin 13",
+        "label": "GND + OE",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "Pin 15 (Q0)",
+        "to": "LED0 (+220R)",
+        "label": "Bit 0",
+        "color": "#0284c7"
+      },
+      {
+        "from": "Pins 1..7",
+        "to": "LED1..7 (+220R)",
+        "label": "Bits 1..7",
+        "color": "#0284c7"
+      },
+      {
+        "from": "Pin 9 (Q7')",
+        "to": "Next 74HC595",
+        "label": "Daisy-chain",
+        "color": "#0d9488"
+      }
+    ],
+    "warnings": [
+      "1. Forgetting Pin 10 (SRCLR -> 5V) or Pin 13 (OE -> GND) leaves all outputs stuck dark or flickering randomly!",
+      "2. Keep total 74HC595 current under 70 mA (~8 mA per LED when all 8 are lit — 220 Ohm to 470 Ohm resistors work well).",
+      "3. Pull Latch (STCP) LOW -> shiftOut(DATA, CLK, MSBFIRST, byte) -> pull Latch HIGH to update all 8 pins simultaneously."
+    ]
+  },
+  {
+    "file": "17-laser-and-ir-remote.svg",
+    "title": "Lesson 17 — IR Remote Receiver/Transmitter & Laser Module",
+    "subtitle": "Parts: ir-receiver (VS1838B), ir-remote, ir-transmitter, laser-module, led-5mm",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "IR Receiver (38 kHz)",
+    "mid_sub": "ir-receiver + ir-remote handset",
+    "mid_notes": [
+      "IRremote library (v4+)",
+      "Decodes NEC hex command codes",
+      "ir-transmitter sends 38 kHz bursts"
+    ],
+    "right_title": "Laser / IR TX / LED",
+    "right_sub": "D8 LED or D9 laser-module",
+    "right_notes": [
+      "Laser KY-008: ~25 mA",
+      "Point AWAY from eyes!",
+      "Test remote in Serial"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (+)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D2 (INT0)",
+        "to": "OUT / S",
+        "label": "38 kHz Demod",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D9 (OUT)",
+        "to": "Pass -> Laser",
+        "label": "Remote Ctrl",
+        "color": "#dc2626"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D9 (S)",
+        "to": "laser-module S",
+        "label": "~25 mA",
+        "color": "#dc2626"
+      },
+      {
+        "from": "D3 (opt)",
+        "to": "ir-transmitter",
+        "label": "38 kHz TX",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GND / 5V",
+        "to": "Module - / +",
+        "label": "Power",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. LASER SAFETY: NEVER point laser-module toward human or pet eyes or reflective mirrors!",
+      "2. Check VS1838B / breakout pin order (G, R/VCC, Y/S) carefully — reverse-powering an IR receiver heats it up instantly.",
+      "3. IRremote v4+ uses IrReceiver.decodedIRData.command (ignore old v2 tutorials using results.value)."
+    ]
+  },
+  {
+    "file": "18-seven-segment-displays.svg",
+    "title": "Lesson 18 — 1-Digit & 4-Digit 7-Segment Displays",
+    "subtitle": "Parts: 7seg-1digit, 7seg-common-cathode, 7seg-4digit, resistor-220 — multiplexing & TM1637",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "7-Segment Display",
+    "mid_sub": "7 LEDs (a..g) + DP (Common Cathode)",
+    "mid_notes": [
+      "Bare 1-digit: 10 pins (3 & 8 = COM)",
+      "Verify Common Cathode vs Anode!",
+      "Pair with 74HC595 to save pins"
+    ],
+    "right_title": "Segment Layout & 4-Digit",
+    "right_sub": "a=top, b/c=right, d=bot, e/f=left, g=mid",
+    "right_notes": [
+      "Bare 4-digit: scan",
+      "digits at >200 Hz!",
+      "TM1637 needs only 2 pins"
+    ],
+    "left_wires": [
+      {
+        "from": "D2..D8",
+        "to": "220R -> a..g",
+        "label": "7 Segments",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D9",
+        "to": "220R -> DP",
+        "label": "Dot",
+        "color": "#0284c7"
+      },
+      {
+        "from": "GND",
+        "to": "Mid Pins 3 & 8",
+        "label": "Common (-)",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "4-Digit Bare",
+        "to": "D10..D13 DIG1-4",
+        "label": "Multiplex",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "TM1637 Mod",
+        "to": "CLK/DIO (2 pin)",
+        "label": "5V + GND",
+        "color": "#16a34a"
+      }
+    ],
+    "warnings": [
+      "1. ALWAYS put a 220 Ohm resistor on EVERY segment pin (a..g, DP) — never share one resistor on the common pin (brightness will shift with digit '1' vs '8').",
+      "2. Check your 7seg-4digit board: if it has 4 pins (VCC, GND, CLK, DIO), it is a TM1637 module (use TM1637Display library, no resistors needed!).",
+      "3. Confirm Common Cathode (COM -> GND, HIGH lights segment) vs Common Anode (COM -> 5V, LOW lights segment) before writing code."
+    ]
+  },
+  {
+    "file": "19-led-matrix-8x8-max7219.svg",
+    "title": "Lesson 19 — 8x8 LED Matrix Module (MAX7219 SPI Driver)",
+    "subtitle": "Parts: led-matrix-8x8 — controls 64 LEDs with only 3 Arduino pins (DIN, CLK, CS)",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "MAX7219 8x8 Matrix",
+    "mid_sub": "led-matrix-8x8 (5 V SPI-like)",
+    "mid_notes": [
+      "Built-in current limit & multiplexing",
+      "16 brightness steps (0..15)",
+      "Keep intensity <= 4 on USB!"
+    ],
+    "right_title": "Daisy-Chain OUT Header",
+    "right_sub": "Chain 2nd matrix for 16x8!",
+    "right_notes": [
+      "Library: LedControl or",
+      "MD_MAX72XX / MD_Parola",
+      "Wire to IN side, not OUT!"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC",
+        "label": "Up to 160mA",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D11 (MOSI)",
+        "to": "DIN",
+        "label": "Serial Data",
+        "color": "#0d9488"
+      },
+      {
+        "from": "D10 (SS)",
+        "to": "CS (LOAD)",
+        "label": "Chip Select",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "D13 (SCK)",
+        "to": "CLK",
+        "label": "Clock",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "DOUT",
+        "to": "Next DIN",
+        "label": "Chain #2",
+        "color": "#0d9488"
+      },
+      {
+        "from": "CS / CLK",
+        "to": "Next CS/CLK",
+        "label": "Shared",
+        "color": "#2563eb"
+      },
+      {
+        "from": "VCC / GND",
+        "to": "Next 5V/GND",
+        "label": "Ext 5V if >2",
+        "color": "#dc2626"
+      }
+    ],
+    "warnings": [
+      "1. ALWAYS connect Arduino to the INPUT side (DIN), NEVER the DOUT side — connecting to DOUT gives a blank or garbled grid.",
+      "2. All 64 LEDs at full brightness draw ~160-300 mA per module; set intensity low (2-5) on USB or use external 5 V when chaining 2+ matrices.",
+      "3. If a module freezes with all LEDs lit, check loose CS/CLK jumper wires and call shutdown(0, false) + clearDisplay(0) in setup()."
+    ]
+  },
+  {
+    "file": "20-lcd1602-and-oled-i2c.svg",
+    "title": "Lesson 20 — I2C Displays: LCD 1602 (PCF8574) & OLED 128x32",
+    "subtitle": "Parts: lcd1602-i2c (5 V, 0x27/0x3F), lcd128x32-i2c (3.3 V SSD1306, 0x3C) — 2-wire I2C bus",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "I2C Bus (A4 SDA / A5 SCL)",
+    "mid_sub": "Shared 2-wire addressed bus",
+    "mid_notes": [
+      "Run I2C Scanner sketch first!",
+      "LCD 1602 has blue contrast pot on back",
+      "Can share A4/A5 with MPU6050!"
+    ],
+    "right_title": "LCD 1602 / OLED 128x32",
+    "right_sub": "16x2 Text  |  128x32 Graphics",
+    "right_notes": [
+      "Libs: LiquidCrystal_I2C",
+      "& Adafruit_SSD1306",
+      "*Check OLED reg before 5V"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "LCD VCC",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "3.3V",
+        "to": "OLED VCC*",
+        "label": "3.3 V safe",
+        "color": "#ea580c"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "A4 (SDA)",
+        "to": "SDA",
+        "label": "I2C Data",
+        "color": "#16a34a"
+      },
+      {
+        "from": "A5 (SCL)",
+        "to": "SCL",
+        "label": "I2C Clock",
+        "color": "#16a34a"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "0x27 / 0x3F",
+        "to": "lcd1602-i2c",
+        "label": "Text + pot",
+        "color": "#16a34a"
+      },
+      {
+        "from": "0x3C",
+        "to": "lcd128x32-i2c",
+        "label": "SSD1306",
+        "color": "#2563eb"
+      }
+    ],
+    "warnings": [
+      "1. Blank glowing LCD 1602? Turn the blue contrast potentiometer on the back PCF8574 backpack until crisp white letters appear!",
+      "2. Wrong I2C address (0x27 vs 0x3F for LCD; 0x3C for OLED) shows nothing — run the built-in 20-line I2C scanner to confirm.",
+      "3. lcd128x32-i2c is listed as 3.3 V in parts.yaml — verify whether your board has an onboard 3.3 V regulator before connecting to 5 V."
+    ]
+  },
+  {
+    "file": "21-light-flame-and-sound-sensors.svg",
+    "title": "Lesson 21 — Light (LDR), Flame & Sound / Microphone Sensors",
+    "subtitle": "Parts: photoresistor, resistor-10k, flame-sensor, sound-sensor, sound-microphone, mic-sensitivity",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Analog / Comparator Sensor",
+    "mid_sub": "LDR | IR Flame | Electret Mic",
+    "mid_notes": [
+      "Bare LDR needs 10 kOhm divider!",
+      "Flame detects 760-1100 nm IR",
+      "Mic boards detect loudness peaks"
+    ],
+    "right_title": "Auto Night-Light / Alarm",
+    "right_sub": "D8 LED + D9 Buzzer response",
+    "right_notes": [
+      "Tune blue pot on DO!",
+      "Claps are fast spikes:",
+      "poll A0/D2 without delay"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (+)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "AO (Analog)",
+        "label": "0..1023",
+        "color": "#d97706"
+      },
+      {
+        "from": "D2 (IN)",
+        "to": "DO (Digital)",
+        "label": "Pot Thresh",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Light/Clap",
+        "color": "#0284c7"
+      },
+      {
+        "from": "D9 (OUT)",
+        "to": "Buzzer (+)",
+        "label": "FlameBeep",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "Load (-)",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Bare photoresistors require a 10 kOhm series resistor (resistor-10k) to form a voltage divider: 5V -> LDR -> A0 -> 10k -> GND.",
+      "2. flame-sensor detects 760-1100 nm IR (lighters, candles, AND sunlight!) — never use a hobby sensor for real home fire safety.",
+      "3. Sound modules (KY-038 / mic-sensitivity) measure sound amplitude (claps/shouts), NOT speech recognition; tune pot just past LED-off."
+    ]
+  },
+  {
+    "file": "22-temperature-and-humidity-sensors.svg",
+    "title": "Lesson 22 — Temperature & Humidity: NTC, LM35, DS18B20 & DHT",
+    "subtitle": "Parts: thermistor-10k, lm35, temp-sensor-module, ds18b20, dht-temp-humidity",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "5 Temp/Humidity Families",
+    "mid_sub": "Analog (A0) | 1-Wire (D4) | DHT (D2)",
+    "mid_notes": [
+      "LM35: 10 mV/C -> C = raw*500/1024",
+      "NTC 10k: divider with resistor-10k",
+      "DS18B20: 1-Wire digital (+-0.5 C)"
+    ],
+    "right_title": "Serial + Overheat LED",
+    "right_sub": "Prints C / %RH + D8 Alert LED",
+    "right_notes": [
+      "DHT11: read max 1x/2 s",
+      "DS18B20: 4.7k pull-up",
+      "to 5V if bare TO-92!"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "LM35 / NTC Div",
+        "label": "Analog V",
+        "color": "#d97706"
+      },
+      {
+        "from": "D4 (1-Wire)",
+        "to": "DS18B20 DQ",
+        "label": "+4.7k PU",
+        "color": "#16a34a"
+      },
+      {
+        "from": "D2 (DHT)",
+        "to": "DHT DATA",
+        "label": "Single-wire",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "Alert LED (+)",
+        "label": "T > 28 C",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Check LM35 flat-face pinout (Left=VCC, Mid=VOUT, Right=GND) — wiring LM35 backwards makes it scorching hot in 2 seconds!",
+      "2. Bare DS18B20 probes need a 4.7 kOhm pull-up resistor between DQ and 5 V (breakout boards usually include one onboard).",
+      "3. DHT11/DHT22 sensors are slow — wait at least 2000 ms between reads or the library will return NaN."
+    ]
+  },
+  {
+    "file": "23-water-soil-and-pir-sensors.svg",
+    "title": "Lesson 23 — Water Level, Soil Moisture & PIR Motion (HC-SR501)",
+    "subtitle": "Parts: water-sensor, soil-moisture, pir-motion, led-5mm, resistor-220",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "Water / Soil / PIR Module",
+    "mid_sub": "Power-gated probes + 5 V PIR",
+    "mid_notes": [
+      "Power-gate resistive probes via D7!",
+      "(Only turn ON for 10 ms to read)",
+      "PIR detects warm moving IR bodies"
+    ],
+    "right_title": "Alert LED & Serial",
+    "right_sub": "D8 LED on water/dry/motion",
+    "right_notes": [
+      "PIR warm-up: 30-60 s",
+      "2 orange pots on PIR:",
+      "Sensitivity & Hold Time"
+    ],
+    "left_wires": [
+      {
+        "from": "D7 (Power)",
+        "to": "Water/Soil VCC",
+        "label": "Power-gate!",
+        "color": "#0284c7"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "Water/Soil AO",
+        "label": "0..1023",
+        "color": "#d97706"
+      },
+      {
+        "from": "5V",
+        "to": "PIR VCC",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "D2 (IN)",
+        "to": "PIR OUT",
+        "label": "3.3V HIGH",
+        "color": "#2563eb"
+      },
+      {
+        "from": "GND",
+        "to": "All GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Motion/Wet",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. CORROSION TRAP: Leaving 5 V continuously on bare resistive water-sensor or soil-moisture probes corrodes the copper in days! Power VCC from D7 only during each read.",
+      "2. Keep the PCB electronics at the top of water/soil probes completely DRY — immerse only the parallel probe traces.",
+      "3. PIR motion sensors need 30-60 seconds after power-on to calibrate to room infrared background before readings stabilize."
+    ]
+  },
+  {
+    "file": "24-ultrasonic-hcsr04-and-pulse.svg",
+    "title": "Lesson 24 — HC-SR04 Ultrasonic Distance & Optical Pulse Sensor",
+    "subtitle": "Parts: ultrasonic-hcsr04 (40 kHz sonar), pulse-sensor (PPG heartbeat), led-5mm, buzzer-active",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "HC-SR04 & Pulse Sensor",
+    "mid_sub": "Digital Sonar + Analog PPG",
+    "mid_notes": [
+      "HC-SR04: 2-400 cm, ~15 deg cone",
+      "Wait >= 60 ms between sonar pings",
+      "Pulse: green LED + light sensor"
+    ],
+    "right_title": "Proximity / Beat Output",
+    "right_sub": "D8 LED + Serial Plotter wave",
+    "right_notes": [
+      "Open Serial Plotter",
+      "for live heartbeat wave!",
+      "Gentle finger pressure"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC (both)",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND (both)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D10 (OUT)",
+        "to": "HC-SR04 TRIG",
+        "label": "10 us HIGH",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D11 (IN)",
+        "to": "HC-SR04 ECHO",
+        "label": "t / 58 cm",
+        "color": "#0284c7"
+      },
+      {
+        "from": "A0 (ADC)",
+        "to": "Pulse Signal",
+        "label": "PPG Wave",
+        "color": "#d97706"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "LED Anode (+)",
+        "label": "Near / Beat",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Always pass a timeout to pulseIn(ECHO, HIGH, 30000UL) so the Uno does not freeze for 1 second when no echo returns.",
+      "2. HC-SR04 ECHO outputs 5 V — safe on Uno, but requires a 1k/2k voltage divider before connecting to a 3.3 V ESP32!",
+      "3. For pulse-sensor, press your fingertip lightly (pressing hard cuts blood flow and flattens the PPG waveform); insulate exposed back traces."
+    ]
+  },
+  {
+    "file": "25-rtc-clock-module.svg",
+    "title": "Lesson 25 — Real-Time Clock Module (DS1302 3-Wire / DS3231 I2C)",
+    "subtitle": "Parts: rtc-module, led-5mm, buzzer-active — battery-backed clock & scheduled alarm",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "RTC Clock Module",
+    "mid_sub": "DS1302 (CLK/DAT/RST) or DS3231 (I2C)",
+    "mid_notes": [
+      "CR2032 coin cell keeps time OFF",
+      "Check chip silkscreen: DS1302 vs DS3231!",
+      "Set time once, then comment out set()"
+    ],
+    "right_title": "Scheduled Alarm Load",
+    "right_sub": "D8 LED + D9 Buzzer at HH:MM",
+    "right_notes": [
+      "DS1302: Rtc by Makuna",
+      "DS3231: RTClib (Adafruit)",
+      "Prints YYYY-MM-DD HH:MM"
+    ],
+    "left_wires": [
+      {
+        "from": "5V",
+        "to": "VCC",
+        "label": "5.0 V",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D6 (DS1302)",
+        "to": "CLK / SCLK",
+        "label": "Clock",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D7 (DS1302)",
+        "to": "DAT / I/O",
+        "label": "Data",
+        "color": "#0284c7"
+      },
+      {
+        "from": "D5 (DS1302)",
+        "to": "RST / CE",
+        "label": "Enable",
+        "color": "#7c3aed"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "DS3231 alt",
+        "to": "A4 SDA / A5 SCL",
+        "label": "I2C 0x68",
+        "color": "#16a34a"
+      },
+      {
+        "from": "D8 -> 220R",
+        "to": "Alarm LED (+)",
+        "label": "Match!",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Check the chip on your rtc-module first! DS1302 uses 3 digital pins (CLK/DAT/RST); DS3231 uses I2C (A4 SDA / A5 SCL) — they are NOT interchangeable!",
+      "2. Remove or disable the time-setting line after the first upload, otherwise every Uno reset jumps the clock back to compile time.",
+      "3. Insert the CR2032 coin cell with '+' facing up; if DS3231 ZS-042 has a charging diode + non-rechargeable CR2032, check module docs."
+    ]
+  },
+  {
+    "file": "26-gyro-mpu6050-i2c.svg",
+    "title": "Lesson 26 — 6-Axis Accelerometer & Gyroscope (MPU6050 I2C)",
+    "subtitle": "Parts: gyro-module (MPU6050 class), led-5mm, resistor-220 — I2C 0x68 tilt & yaw sensing",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "MPU6050 6-Axis IMU",
+    "mid_sub": "gyro-module (GY-521, I2C 0x68)",
+    "mid_notes": [
+      "3-axis Accel (g) + 3-axis Gyro (deg/s)",
+      "Address: 0x68 (AD0=LOW) / 0x69 (HIGH)",
+      "Keep flat 2 s on boot to calibrate"
+    ],
+    "right_title": "Tilt Level Indicator",
+    "right_sub": "D8 LED lights if |pitch| > 25 deg",
+    "right_notes": [
+      "Works with Wire.h",
+      "or Adafruit_MPU6050",
+      "Great for 4WD heading!"
+    ],
+    "left_wires": [
+      {
+        "from": "5V*",
+        "to": "VCC (onboard LDO)",
+        "label": "3.3-5 V*",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "A4 (SDA)",
+        "to": "SDA",
+        "label": "I2C Data",
+        "color": "#16a34a"
+      },
+      {
+        "from": "A5 (SCL)",
+        "to": "SCL",
+        "label": "I2C Clock",
+        "color": "#16a34a"
+      },
+      {
+        "from": "GND (opt)",
+        "to": "AD0 -> 0x68",
+        "label": "Addr Sel",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D8 -> 220R",
+        "to": "Tilt LED (+)",
+        "label": ">25 deg",
+        "color": "#0284c7"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathode",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. Check for a 5-pin 3.3 V regulator near VCC (standard on GY-521 boards) before wiring VCC to 5 V; bare 3.3 V chips must use 3.3 V!",
+      "2. Keep the sensor completely still during startup bias calibration — gyroscope yaw drifts slowly over time without offset subtraction.",
+      "3. Can share the exact same A4/A5 I2C pins as lcd1602-i2c (0x27 vs 0x68 — zero address collision!)."
+    ]
+  },
+  {
+    "file": "27-rfid-rc522-and-sd-card-spi.svg",
+    "title": "Lesson 27 — SPI Bus: RFID Reader (RC522) & MicroSD Card Module",
+    "subtitle": "Parts: rfid-rc522, rfid-card, rfid-key-fob, sd-card-module — 3.3 V SPI bus + CS multiplexing",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "SPI Devices (Shared Bus)",
+    "mid_sub": "rfid-rc522 (3.3V!) & sd-card-module",
+    "mid_notes": [
+      "RC522: MFRC522 lib (13.56 MHz tags)",
+      "SD card: FAT16/FAT32, SD.h library"
+    ],
+    "right_title": "Access / Log Status",
+    "right_sub": "Green D7 OK | Red D6 Denied",
+    "right_notes": [
+      "Each SPI device gets",
+      "its OWN CS pin!",
+      "Level-shift 5V->3.3V"
+    ],
+    "left_wires": [
+      {
+        "from": "3.3V !!",
+        "to": "RC522 3.3V ONLY",
+        "label": "NEVER 5V!",
+        "color": "#ea580c"
+      },
+      {
+        "from": "GND",
+        "to": "GND (all)",
+        "label": "0 V",
+        "color": "#1e293b"
+      },
+      {
+        "from": "D13 (SCK)",
+        "to": "SCK (shared)",
+        "label": "SPI Clock",
+        "color": "#0d9488"
+      },
+      {
+        "from": "D11 (MOSI)",
+        "to": "MOSI (shared)",
+        "label": "Out->Dev",
+        "color": "#0d9488"
+      },
+      {
+        "from": "D12 (MISO)",
+        "to": "MISO (shared)",
+        "label": "Dev->Uno",
+        "color": "#0d9488"
+      },
+      {
+        "from": "D10 / D4",
+        "to": "SDA(CS) / SD CS",
+        "label": "1 CS/dev",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "D9",
+        "to": "RC522 RST",
+        "label": "Reset",
+        "color": "#2563eb"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "D7 -> 220R",
+        "to": "Green LED (+)",
+        "label": "UID OK",
+        "color": "#16a34a"
+      },
+      {
+        "from": "D6 -> 220R",
+        "to": "Red LED (+)",
+        "label": "Unknown",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "LED Cathodes",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "warnings": [
+      "1. CRITICAL: Power rfid-rc522 STRICTLY from 3.3V — connecting RC522 VCC to 5 V permanently destroys the MFRC522 chip!",
+      "2. Both RC522 and bare 3.3 V SD cards use 3.3 V logic; use level shifters (or 1k/2k dividers on MOSI/SCK/CS) on 5 V Uno, or check if SD board has a 5V->3.3V buffer IC.",
+      "3. Never pull out an SD card while a file is open — always call file.close() so FAT32 data is flushed cleanly."
+    ]
+  },
+  {
+    "file": "28-servo-sg90-and-stepper-28byj48.svg",
+    "title": "Lesson 28 — Precision Motion: SG90 Micro Servo & 28BYJ-48 Stepper",
+    "subtitle": "Parts: servo-sg90, stepper-28byj-48, uln2003-stepper-driver — angle control vs stepped rotation",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "SG90 & ULN2003 Driver",
+    "mid_sub": "50 Hz PWM Servo | 4-Phase Stepper",
+    "mid_notes": [
+      "SG90: 1.0-2.0 ms pulse -> 0-180 deg",
+      "28BYJ-48: 2048 steps / full rev (full-step)",
+      "Note pin order: Stepper(2048,4,6,5,7)!"
+    ],
+    "right_title": "28BYJ-48 Stepper (5 V)",
+    "right_sub": "5-pin keyed plug -> ULN2003",
+    "right_notes": [
+      "SG90 stall: ~650 mA",
+      "Stepper: ~250 mA",
+      "External 5V recommended"
+    ],
+    "left_wires": [
+      {
+        "from": "D9 (Timer1)",
+        "to": "SG90 Orange (S)",
+        "label": "50 Hz PWM",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "D4,D5,D6,D7",
+        "to": "ULN2003 IN1..4",
+        "label": "4 Phases",
+        "color": "#2563eb"
+      },
+      {
+        "from": "Ext 5V (+)",
+        "to": "SG90 Red + ULN+",
+        "label": "High I!",
+        "color": "#dc2626"
+      },
+      {
+        "from": "GND",
+        "to": "SG90 Brn + ULN-",
+        "label": "Common 0V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "5-Pin Socket",
+        "to": "28BYJ-48 Plug",
+        "label": "2048 steps",
+        "color": "#0284c7"
+      },
+      {
+        "from": "4x PCB LEDs",
+        "to": "Phase A-B-C-D",
+        "label": "Visual step",
+        "color": "#d97706"
+      }
+    ],
+    "warnings": [
+      "1. Servo.h hijacks Timer1 on Uno — disabling analogWrite() PWM on pins D9 and D10!",
+      "2. Stepper.h on 28BYJ-48 needs swapped middle pins (IN1, IN3, IN2, IN4 -> e.g. 4, 6, 5, 7) or the motor just vibrates in place!",
+      "3. Never force an SG90 horn by hand, stay inside 20-160 deg to avoid hard stops, and use external 5 V (with common GND) for torque."
+    ]
+  },
+  {
+    "file": "29-l298n-tt-motors-and-shield.svg",
+    "title": "Lesson 29 — L298N Dual H-Bridge, TT Gear Motors & Sensor Shield V5",
+    "subtitle": "Parts: l298n-motor-driver, gear-motor-tt, tire-tt, encoder-disc-tt, sensor-shield-v5",
+    "board": "uno",
+    "board_name": "Arduino Uno R3",
+    "board_sub": "5 V logic | 20 mA/pin safe",
+    "mid_title": "L298N Dual H-Bridge",
+    "mid_sub": "l298n-motor-driver (~2 V drop)",
+    "mid_notes": [
+      "5V_EN jumper ON only if VMS <= 12 V",
+      "Remove ENA/ENB jumpers for PWM!",
+      "Full 4WD course in lessons/kit-03-4wd/"
+    ],
+    "right_title": "TT Gear Motors (3-6 V)",
+    "right_sub": "CH-A (OUT1/2) & CH-B (OUT3/4)",
+    "right_notes": [
+      "Stall: ~1-1.5 A EACH",
+      "Swap OUT wires if",
+      "side runs backward"
+    ],
+    "left_wires": [
+      {
+        "from": "D5* / D6*",
+        "to": "ENA / ENB (PWM)",
+        "label": "Speed 0-255",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "D4 / D7",
+        "to": "IN1 / IN2",
+        "label": "Left Dir",
+        "color": "#2563eb"
+      },
+      {
+        "from": "D8 / D12",
+        "to": "IN3 / IN4",
+        "label": "Right Dir",
+        "color": "#0284c7"
+      },
+      {
+        "from": "Batt + (6-12V)",
+        "to": "VMS (+12V)",
+        "label": "Motor Pwr",
+        "color": "#b91c1c"
+      },
+      {
+        "from": "GND (shared)",
+        "to": "GND",
+        "label": "Common 0V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "OUT1 / OUT2",
+        "to": "Left TT Pair",
+        "label": "Parallel",
+        "color": "#dc2626"
+      },
+      {
+        "from": "OUT3 / OUT4",
+        "to": "Right TT Pair",
+        "label": "Parallel",
+        "color": "#dc2626"
+      },
+      {
+        "from": "Shield V5",
+        "to": "G-V-S Columns",
+        "label": "SEL Rule!",
+        "color": "#16a34a"
+      }
+    ],
+    "warnings": [
+      "1. ALWAYS share GND between the motor battery, L298N GND, and Arduino Uno GND.",
+      "2. L298N drops ~2 V internally: 4xAA (~6 V) gives ~4 V at motors and is too low for L298N's onboard 78M05 +5V output (needs >=7 V).",
+      "3. On Sensor Shield V5, NEVER feed >5.5 V into the blue screw terminal while the SEL jumper is installed!"
+    ]
+  },
+  {
+    "file": "30-esp32-devkit-wireless.svg",
+    "title": "Lesson 30 — ESP32 DevKit (Wi-Fi / BLE & 3.3 V Logic Architecture)",
+    "subtitle": "Parts: esp32-devkit, led-5mm-blue, resistor-220, resistor-1k — 3.3 V rules & Wi-Fi web server",
+    "board": "esp32",
+    "board_name": "ESP32 DevKit",
+    "board_sub": "240 MHz Wi-Fi/BLE | 3.3 V ONLY!",
+    "mid_title": "3.3 V Output & Level Shift",
+    "mid_sub": "GPIO23 -> 220R | 5V Sensor -> Divider",
+    "mid_notes": [
+      "Strapping pins: avoid GPIO0,2,12,15!",
+      "Input-only pins: GPIO34, 35, 36, 39",
+      "Use ADC1 (32-39) when Wi-Fi is ON!"
+    ],
+    "right_title": "Wi-Fi Web LED + 5V Safe",
+    "right_sub": "Phone Browser -> HTTP /on /off",
+    "right_notes": [
+      "Micro-USB 5V power",
+      "Builtin Wi-Fi AP/STA",
+      "12-bit ADC (0..4095)"
+    ],
+    "left_wires": [
+      {
+        "from": "GPIO23 (3.3V)",
+        "to": "220 Ohm -> LED",
+        "label": "Web Ctrl",
+        "color": "#7c3aed"
+      },
+      {
+        "from": "GPIO21 / 22",
+        "to": "I2C SDA / SCL",
+        "label": "3.3 V I2C",
+        "color": "#16a34a"
+      },
+      {
+        "from": "GPIO34 (IN)",
+        "to": "ADC1 (0-3.3V)",
+        "label": "Wi-Fi safe",
+        "color": "#d97706"
+      },
+      {
+        "from": "3V3",
+        "to": "3.3 V Sensors",
+        "label": "Max 3.3 V",
+        "color": "#ea580c"
+      },
+      {
+        "from": "GND",
+        "to": "Common GND",
+        "label": "0 V",
+        "color": "#1e293b"
+      }
+    ],
+    "right_wires": [
+      {
+        "from": "LED (+)",
+        "to": "Blue LED -> GND",
+        "label": "~5 mA",
+        "color": "#2563eb"
+      },
+      {
+        "from": "5V Sensor Out",
+        "to": "1k + 2k Divider",
+        "label": "5V -> 3.3V",
+        "color": "#dc2626"
+      }
+    ],
+    "warnings": [
+      "1. CRITICAL 3.3 V RULE: ESP32 GPIOs are NOT 5 V tolerant! Always step down 5 V sensor outputs (like HC-SR04 ECHO or Uno TX) with a 1 kOhm + 2 kOhm divider!",
+      "2. When Wi-Fi is active, ADC2 pins cannot be used for analogRead() — always use ADC1 pins (GPIO32-39).",
+      "3. Avoid pulling strapping pins (GPIO0, GPIO2, GPIO12, GPIO15) at boot or the ESP32 may fail to start your sketch."
+    ]
+  }
+]
