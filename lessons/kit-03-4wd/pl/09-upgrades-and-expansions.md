@@ -123,6 +123,10 @@ Chcesz sterować pojazdem ze strony WWW na telefonie? Masz dwie czyste drogi z p
    - `esp32-devkit` steruje bezpośrednio `ENA/ENB/IN1–IN4` na L298N (L298N poprawnie odczytuje logikę 3,3 V jako `HIGH`!).
    - **KRYTYCZNA ZASADA 3,3 V:** wyjście `ECHO` czujnika HC-SR04 wystawia **5,0 V**! **KONIECZNIE** daj dzielnik napięcia (`1 kΩ` + `2 kΩ` do masy z Twojego zapasu `resistor-1k`) między `ECHO` a pinem ESP32, a moduły `line-tracker-module` zasil z `3.3V`!
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 09 — Rozbudowa i ulepszenia pojazdu (z części, które już masz!)](../images/schematics/09-esp32-upgrade-schematic.png)
+
 ## Co dalej w tym repozytorium?
 
 - Chcesz zgłębić pojedyncze komponenty (przyciski, przerwania, magistrale, wyświetlacze)? Kontynuuj w [lessons/components/pl/](../../components/pl/).

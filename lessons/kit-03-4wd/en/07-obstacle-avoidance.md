@@ -61,6 +61,10 @@ stateDiagram-v2
 | HC-SR04 (`TRIG`, `ECHO`) | `D10`, `D11` (`G–V–S`) |
 | Common GND | L298N `GND` ↔ 4×AA `−` ↔ Shield `G` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 07 — Autonomous Obstacle Avoidance](../images/schematics/07-obstacle-avoidance-schematic.png)
+
 ## Complete obstacle avoidance sketch
 
 First test on a **bench stand** (wave your hand in front of the HC-SR04 to watch the wheels stop, head scan left/right, and wheels pivot toward the clearer hand!). Then run on a clear floor with solid flat cardboard boxes.

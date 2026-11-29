@@ -111,6 +111,10 @@ flowchart LR
 | `IN3` | Uno **`D8`** | Kierunek prawej strony A |
 | `IN4` | Uno **`D12`** | Kierunek prawej strony B |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 02 — Silniki TT i sterownik L298N (podwójny mostek H)](../images/schematics/02-l298n-schematic.png)
+
 ## Szkic testowy na podstawce (koła w powietrzu!)
 
 Postaw podwozie na pudełku lub rolce taśmy, aby **wszystkie cztery opony swobodnie wisiały w powietrzu**. Wgraj szkic przez USB, otwórz **Serial Monitor (9600 baud)** i dopiero wtedy włącz koszyk 4×AA.

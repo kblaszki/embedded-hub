@@ -123,6 +123,10 @@ Ready to drive your 4WD car from a web page on your phone? You have two clean pa
    - Replace the Uno with `esp32-devkit` directly driving L298N `ENA/ENB/IN1–IN4` (L298N accepts 3.3 V logic `HIGH` cleanly!).
    - **CRITICAL 3.3 V RULE:** HC-SR04 `ECHO` outputs **5.0 V**! You **MUST** put a voltage divider (`1 kΩ` + `2 kΩ` to GND using your owned `resistor-1k` pack) on `ECHO` before connecting it to an ESP32 GPIO, and verify `line-tracker-module` runs cleanly on `3.3 V` `VCC`!
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 09 — Upgrades & Expansions (Using Your Owned Inventory)](../images/schematics/09-esp32-upgrade-schematic.png)
+
 ## Where to go next in this repository
 
 - Want to master individual modules in depth (debounce, interrupts, buses, displays)? Continue in [lessons/components/en/](../../components/en/).

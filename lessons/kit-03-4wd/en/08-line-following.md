@@ -69,6 +69,10 @@ flowchart LR
   L298 --> MOT["4x TT Motors (Differential Arcs)"]
 ```
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 08 — 3-Sensor IR Line Following](../images/schematics/08-line-following-schematic.png)
+
 ## Step 1: Calibration BEFORE turning on the motors!
 
 Never put an uncalibrated line follower on the floor — it will just spin wildly!

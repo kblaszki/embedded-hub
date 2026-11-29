@@ -134,6 +134,10 @@ Study this diagram carefully — understanding it solves 90% of all robot car fa
 ### Trap #4: Mandatory Common Ground (GND)
 Electricity only flows in a closed loop. A `HIGH` signal on `D4` means "+5 V **relative to Uno GND**." If the L298N does not share a direct wire between its `GND` terminal and the Uno/Shield `G` pin, the L298N cannot tell whether `IN1` is `HIGH` or `LOW`. Always connect **Battery `−` ↔ L298N `GND` ↔ Uno/Shield `GND`**.
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 00 — Kit Overview, Component Anatomy & Power Architecture](../images/schematics/00-power-schematic.png)
+
 ## Pre-build safety checklist
 
 - [ ] **Check every jumper before powering on:** L298N `5V_EN` ON (only while `VMS ≤ 12 V`), Sensor Shield `SEL` ON (and blue terminal empty!).

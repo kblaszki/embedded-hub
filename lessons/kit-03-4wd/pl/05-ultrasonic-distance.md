@@ -72,6 +72,10 @@ W tym teście zostaw koszyk 4×AA **wyłączony** — kabel USB w zupełności w
 | `TRIG` | **`D10`** | **`S`** | Wyjście z Uno |
 | `ECHO` | **`D11`** | **`S`** | Wejście do Uno |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 05 — Czujnik ultradźwiękowy HC-SR04](../images/schematics/05-ultrasonic-schematic.png)
+
 ## Szkic testowy z filtrem medianowym (mediana z 3 pomiarów)
 
 Dlaczego warto brać **medianę z 3 pomiarów** zamiast pojedynczego `pulseIn()`? Czujniki ultradźwiękowe od czasu do czasu łapią pojedynczy „strzał” (`0` lub `4 cm`) od drgań podwozia lub odbicia w pokoju. Wybór wartości środkowej z 3 pomiarów natychmiast usuwa takie zakłócenia!

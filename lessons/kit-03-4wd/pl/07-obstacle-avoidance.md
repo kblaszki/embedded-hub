@@ -61,6 +61,10 @@ stateDiagram-v2
 | HC-SR04 (`TRIG`, `ECHO`) | `D10`, `D11` (`G–V–S`) |
 | Wspólna masa | L298N `GND` ↔ 4×AA `−` ↔ Shield `G` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 07 — Autonomiczne omijanie przeszkód](../images/schematics/07-obstacle-avoidance-schematic.png)
+
 ## Kompletny szkic omijania przeszkód
 
 Najpierw przetestuj **na podstawce** (zbliż dłoń przed HC-SR04 i zobacz, jak koła hamują, głowica patrzy w lewo/prawo, a koła kręcą w stronę bardziej wolnej przestrzeni!). Dopiero potem przetestuj na podłodze ze zwykłymi kartonowymi pudełkami.

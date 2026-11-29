@@ -72,6 +72,10 @@ flowchart LR
 
 Czujnik HC-SR04 zostaje podłączony tak jak w Lekcji 05 (`TRIG` = `D10`, `ECHO` = `D11`, `VCC` = `V`, `GND` = `G`). Zostaw lekki luz na jego 4 przewodach, żeby głowica mogła obracać się o ±60° bez ciągnięcia za wtyczki!
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 06 — Serwo SG90 i głowica skanująca (pan)](../images/schematics/06-servo-pan-schematic.png)
+
 ## Krok 1 (KRYTYCZNY): Wycentruj serwo na 90° ZANIM przykręcisz orczyk!
 
 Jeśli przykręcisz uchwyt HC-SR04 na losowej pozycji wału, a program wyśle `90°`, serwo szarpnie w obudowę i może zerwać zębatki albo zablokować się! Zawsze rób to w tej kolejności:

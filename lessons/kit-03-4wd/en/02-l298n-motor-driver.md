@@ -111,6 +111,10 @@ flowchart LR
 | `IN3` | Uno **`D8`** | Right direction A |
 | `IN4` | Uno **`D12`** | Right direction B |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 02 — TT Motors & L298N Dual H-Bridge Motor Driver](../images/schematics/02-l298n-schematic.png)
+
 ## Bench test sketch (wheels OFF the ground!)
 
 Prop the car on a small box or roll of tape so **all four tires spin freely in the air**. Upload via USB, open **Serial Monitor at 9600 baud**, and then turn on the 4×AA battery pack.

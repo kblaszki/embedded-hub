@@ -89,6 +89,10 @@ flowchart LR
 
 5. **Close the chassis neatly (optional now):** since you verified all 4 motor spin directions in Lesson 02, you can now route the 5 jumper wires up through the middle deck slot and bolt the upper acrylic deck onto the brass standoffs!
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 03 — Arduino Sensor Shield V5.0](../images/schematics/03-sensor-shield-schematic.png)
+
 ## Sketch to run
 
 **No code changes required!** The shield passes every pin 1:1. Prop the wheels off the desk, plug in USB, turn on the 4×AA pack, and verify your Lesson 02 test sketch still spins Left Forward → Left Reverse → Right Forward → Right Reverse identically.

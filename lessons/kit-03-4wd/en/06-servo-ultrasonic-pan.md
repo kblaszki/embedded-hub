@@ -72,6 +72,10 @@ The SG90 3-pin plug slides straight onto **column `D9`** of the Sensor Shield V5
 
 Keep HC-SR04 wired as in Lesson 05 (`TRIG` = `D10`, `ECHO` = `D11`, `VCC` = `V`, `GND` = `G`), leaving enough slack in the 4 HC-SR04 jumper wires so the head can rotate ±60° without pulling tight!
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 06 — SG90 Micro Servo & Ultrasonic Pan Head](../images/schematics/06-servo-pan-schematic.png)
+
 ## Step 1 (CRITICAL): Mechanically center the servo at 90° BEFORE screwing on the horn!
 
 If you bolt the HC-SR04 bracket onto the SG90 shaft at a random angle and then command `90°`, the servo will whip violently into the chassis and strip its gears or stall! Follow this 3-step ritual **every time** you build with a servo:

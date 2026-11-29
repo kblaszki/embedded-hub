@@ -67,6 +67,10 @@ Arduino Uno ma 6 pinów PWM rozdzielonych na 3 timery sprzętowe:
 
 > **Uwaga na dwupinowe złącze `ENA`/`ENB`:** tylko JEDEN z dwóch pinów pod zworką to wejście `ENA`/`ENB` — drugi pin z tyłu jest połączony wprost z `+5V`! Omyłkowe wpięcie pinu Arduino `D5` w ten pin `+5V` zrobi zwarcie, gdy `D5` wystawi stan `LOW`! Na standardowych czerwonych płytkach L298N **rząd bliżej krawędzi (w jednej linii z `IN1–IN4`)** to właściwe piny `ENA` i `ENB`.
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 04 — Jazda 4WD i sterowanie prędkością PWM](../images/schematics/04-drive-pwm-schematic.png)
+
 ## Kompletny szkic jazdy 4WD z PWM
 
 Przetestuj **najpierw na podstawce (koła w powietrzu)** z USB, a potem postaw pojazd na wolnej podłodze z niezależnym zasilaniem logiki Uno (np. bateria 9 V przez `battery-snap-9v` do gniazda DC Uno + koszyk 4×AA na `VMS` L298N).

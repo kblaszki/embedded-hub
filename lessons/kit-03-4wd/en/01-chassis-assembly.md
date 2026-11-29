@@ -67,6 +67,10 @@ Assemble the two acrylic decks, four TT gear motors with mounting brackets and t
    - Mount `battery-holder-4aa` at the rear of the upper deck (or underside rear if your drawing shows it) with its power switch reachable. **Keep batteries OUT.**
    - Wait to bolt the upper deck permanently until you finish Lesson 02 motor-direction testing — working on the L298N screw terminals is 10× easier with the top lid off!
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 01 — Chassis Mechanical Assembly](../images/schematics/01-chassis-motors-schematic.png)
+
 ## Common mistakes
 
 - **One motor on the same side mounted flipped upside down:** causes Front-Left to spin forward while Rear-Left spins backward — wheels fight each other and stall!

@@ -134,6 +134,10 @@ Przeanalizuj uważnie poniższy schemat — zrozumienie go rozwiązuje 90% probl
 ### Pułapka #4: Obowiązkowa wspólna masa (`GND`)
 Prąd płynie wyłącznie w zamkniętym obwodzie. Stan `HIGH` na pinie `D4` oznacza „+5 V **względem masy GND Arduino**”. Jeśli zacisk `GND` na L298N nie ma bezpośredniego połączenia przewodem z `GND` Arduino / pinem `G` na shieldzie, L298N nie rozpozna stanów `HIGH`/`LOW` i silniki będą stać lub chaotycznie drgać. Zawsze łącz: **Bateria `−` ↔ L298N `GND` ↔ Uno/Shield `GND`**.
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 00 — Przegląd zestawu, anatomia części i architektura zasilania](../images/schematics/00-power-schematic.png)
+
 ## Checklista bezpieczeństwa przed budową
 
 - [ ] **Sprawdź zworki przed włączeniem zasilania:** na L298N `5V_EN` założona (tylko dopóki `VMS ≤ 12 V`), na Sensor Shield `SEL` założona (a niebieskie złącze śrubowe puste!).

@@ -67,6 +67,10 @@ Złożyć dwie akrylowe płyty podwozia, cztery silniki z przekładnią TT, uchw
    - Zamontuj `battery-holder-4aa` z tyłu górnego pokładu z dostępem do wyłącznika. **Baterie zostaw wyjęte.**
    - Z finalnym przykręceniem górnego pokładu wstrzymaj się aż sprawdzisz kierunek obrotów silników w Lekcji 02 — dostęp do zacisków śrubowych L298N jest 10× wygodniejszy przy zdjętej pokrywie!
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 01 — Montaż mechaniczny podwozia 4WD](../images/schematics/01-chassis-motors-schematic.png)
+
 ## Częste błędy
 
 - **Jeden z silników po tej samej stronie zamontowany „do góry nogami”:** Przód-Lewy kręci do przodu, a Tył-Lewy do tyłu — koła walczą ze sobą i blokują napęd!

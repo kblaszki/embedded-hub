@@ -72,6 +72,10 @@ Keep the 4×AA battery switch **OFF** for this sensor-only test (USB powers Uno 
 | `TRIG` | **`D10`** | **`S`** | Output from Uno |
 | `ECHO` | **`D11`** | **`S`** | Input to Uno |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 05 — HC-SR04 Ultrasonic Distance Sensor](../images/schematics/05-ultrasonic-schematic.png)
+
 ## Filtered distance test sketch (median of 3 pings)
 
 Why take the **median of 3 pings** instead of a single `pulseIn()`? Ultrasonic sensors occasionally produce a single stray spike (`0` or `4 cm`) from motor vibrations or room echoes. Picking the middle value of 3 quick readings eliminates single-sample glitches instantly!

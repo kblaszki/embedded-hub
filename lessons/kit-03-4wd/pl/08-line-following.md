@@ -69,6 +69,10 @@ flowchart LR
   L298 --> MOT["4x Silniki TT (Różnicowe łuki)"]
 ```
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 08 — Śledzenie linii (3× czujnik odbiciowy IR)](../images/schematics/08-line-following-schematic.png)
+
 ## Krok 1: Kalibracja PRZED włączeniem silników!
 
 Nigdy nie puszczaj nieskalibrowanego line-followera na podłogę — będzie się tylko kręcił w kółko!

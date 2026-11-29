@@ -89,6 +89,10 @@ flowchart LR
 
 5. **Zamknięcie górnego pokładu (teraz jest dobry moment!):** skoro w Lekcji 02 potwierdziłeś już kierunki obrotów wszystkich 4 silników, możesz przełożyć wiązkę przewodów przez środkowy otwór i przykręcić górną płytę akrylową do mosiężnych dystansów!
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 03 — Nakładka Arduino Sensor Shield V5.0](../images/schematics/03-sensor-shield-schematic.png)
+
 ## Szkic testowy
 
 **Kod pozostaje bez zmian!** Nakładka przekazuje numery pinów 1:1. Postaw auto na podstawce (koła w powietrzu), podłącz USB, włącz koszyk 4×AA i potwierdź, że szkic z Lekcji 02 nadal poprawnie kręci: Lewa Przód → Lewa Tył → Prawa Przód → Prawa Tył.

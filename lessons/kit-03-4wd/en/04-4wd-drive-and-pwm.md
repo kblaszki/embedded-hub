@@ -67,6 +67,10 @@ Arduino Uno has 6 PWM pins split across 3 hardware timers:
 
 > **Warning on `ENA`/`ENB` 2-pin header:** only ONE pin of the 2-pin `ENA` header is the actual `ENA` input — the other pin is connected directly to `+5V`! Connecting Arduino `D5` to the `+5V` pin by mistake creates a short circuit when `D5` writes `LOW`! Check the silkscreen carefully: on standard red L298N boards, the **row closest to the edge (in line with `IN1–IN4`)** is `ENA` and `ENB`; the back row is `+5V`.
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 04 — 4WD Differential Drive & PWM Speed Control](../images/schematics/04-drive-pwm-schematic.png)
+
 ## Complete 4WD PWM drive sketch
 
 Test **first on a stand (wheels in air)** via USB, then move to a clear floor using a standalone Uno logic power supply (e.g. `battery-snap-9v` into the Uno DC barrel jack + 4×AA on L298N `VMS`).
