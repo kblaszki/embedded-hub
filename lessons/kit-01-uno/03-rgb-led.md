@@ -26,6 +26,21 @@ Mix red, green, and blue with PWM to produce different colors on an RGB LED or R
 - Common cathode vs common anode wiring
 - Color mixing (R+G = yellow, etc.)
 
+## Wiring
+
+![Common-cathode RGB LED with PWM](images/wiring/03-rgb-led.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D3~ | Red anode via 220 Ω | PWM |
+| D5~ | Green anode via 220 Ω | PWM |
+| D6~ | Blue anode via 220 Ω | PWM |
+| GND | RGB common cathode | Longest pin / COM |
+
+## Electrical schematic
+
+![Electrical schematic — Common-cathode RGB LED with PWM](images/schematics/03-rgb-led.png)
+
 ## Libraries
 
 None.

@@ -28,6 +28,21 @@ Read RFID tags (card or key fob) with an RC522 module over SPI and move an SG90 
 - RC522 operates at 3.3 V logic — many modules are 3.3 V tolerant on Uno
 - Servo PWM pulse width 1–2 ms for 0–180°
 
+## Wiring
+
+![RFID-RC522 SPI reader with SG90 servo lock](images/wiring/20-rfid-servo.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 3.3V (not 5V!) | RC522 VCC | 5V destroys the module |
+| D10 / D13 / D11 / D12 / D8 | SS / SCK / MOSI / MISO / RST | SPI bus |
+| 5V / GND | SG90 servo power | External 5V recommended under load |
+| D9~ | Servo SIG (orange) | PWM |
+
+## Electrical schematic
+
+![Electrical schematic — RFID-RC522 SPI reader with SG90 servo lock](images/schematics/20-rfid-servo.png)
+
 ## Libraries
 
 - `MFRC522` (GithubCommunity fork in Library Manager)

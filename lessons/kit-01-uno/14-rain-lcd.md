@@ -26,6 +26,20 @@ Read a rain / water level sensor on an analog pin, convert the value to a moistu
 - LCD address 0x27 or 0x3F
 - Analog moisture 0–1023 → percentage
 
+## Wiring
+
+![Rain/water sensor with I2C LCD1602](images/wiring/14-rain-lcd.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | LCD + rain sensor power |  |
+| A4 / A5 | LCD SDA / SCL | I2C address 0x27 (or 0x3F) |
+| A0 | Rain AO | Moisture 0..1023 |
+
+## Electrical schematic
+
+![Electrical schematic — Rain/water sensor with I2C LCD1602](images/schematics/14-rain-lcd.png)
+
 ## Libraries
 
 - `LiquidCrystal_I2C` (Library Manager or vendor zip)

@@ -25,6 +25,19 @@ Generate musical notes with a passive buzzer using the `tone()` function and PWM
 - `noTone()` to stop
 - Note frequencies (Hz) for scales
 
+## Wiring
+
+![Passive piezo buzzer with tone()](images/wiring/05-passive-buzzer.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D12 | Piezo + / signal | `tone()` / `noTone()` |
+| GND | Piezo − |  |
+
+## Electrical schematic
+
+![Electrical schematic — Passive piezo buzzer with tone()](images/schematics/05-passive-buzzer.png)
+
 ## Libraries
 
 None.

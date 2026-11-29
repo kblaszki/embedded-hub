@@ -26,6 +26,21 @@ Measure distance with an HC-SR04 ultrasonic module and sound an active buzzer wh
 - Distance formula: cm ≈ pulse µs / 58
 - Presence alarm threshold
 
+## Wiring
+
+![HC-SR04 ultrasonic with active buzzer](images/wiring/11-ultrasonic.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | HC-SR04 power |  |
+| D7 | TRIG | 10 µs trigger pulse |
+| D6 | ECHO | `pulseIn()` |
+| D12 | Active buzzer | Proximity alarm |
+
+## Electrical schematic
+
+![Electrical schematic — HC-SR04 ultrasonic with active buzzer](images/schematics/11-ultrasonic.png)
+
 ## Libraries
 
 None (manual pulse timing) or NewPing (optional).

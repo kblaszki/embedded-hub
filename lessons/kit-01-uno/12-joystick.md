@@ -26,6 +26,20 @@ Read X and Y axes of a KY-023 style joystick with `analogRead()` and map values 
 - `map()` from 0–1023 to PWM 0–255
 - Center dead zone handling
 
+## Wiring
+
+![Analog XY joystick with PWM LED](images/wiring/12-joystick.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | Joystick power | KY-023 style |
+| A0 | VRx (horizontal) | Optional VRy / SW unused |
+| D9~ | LED via 220 Ω | PWM brightness |
+
+## Electrical schematic
+
+![Electrical schematic — Analog XY joystick with PWM LED](images/schematics/12-joystick.png)
+
 ## Libraries
 
 None.

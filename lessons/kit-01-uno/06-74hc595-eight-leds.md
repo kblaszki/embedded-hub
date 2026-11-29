@@ -27,6 +27,23 @@ Use a 74HC595 shift register to drive eight LEDs from three Arduino pins — ser
 - SIPO: serial in, parallel out (8 bits)
 - LED chase pattern with bit shifting
 
+## Wiring
+
+![74HC595 driving eight LEDs](images/wiring/06-74hc595-eight-leds.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D8 | 74HC595 DS (14) | Serial data |
+| D9 | 74HC595 STCP (12) | Latch |
+| D10 | 74HC595 SHCP (11) | Clock |
+| 5V | VCC + MR (16, 10) | Keep MR high |
+| GND | GND + OE (8, 13) | Keep OE low |
+| Q0..Q7 | 8× 220 Ω → 8× LED → GND | Limit IC current |
+
+## Electrical schematic
+
+![Electrical schematic — 74HC595 driving eight LEDs](images/schematics/06-74hc595-eight-leds.png)
+
 ## Libraries
 
 None.

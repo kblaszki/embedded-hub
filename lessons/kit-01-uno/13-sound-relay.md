@@ -27,6 +27,21 @@ Use a sound sensor (KY-037 class) to detect noise above a threshold and switch a
 - Sensitivity trim pot on KY-037
 - Relay as electrically isolated switch — do not drive heavy loads from Arduino 5 V pin
 
+## Wiring
+
+![Sound sensor with 1-channel relay](images/wiring/13-sound-relay.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | Sound + relay power | Shared rail |
+| A1 | Sound AO | Analog threshold |
+| D8 | Relay IN | Energize coil |
+| D13 | Status LED via 220 Ω | Mirrors relay |
+
+## Electrical schematic
+
+![Electrical schematic — Sound sensor with 1-channel relay](images/schematics/13-sound-relay.png)
+
 ## Libraries
 
 None.

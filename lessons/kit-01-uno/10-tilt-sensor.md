@@ -26,6 +26,20 @@ Detect inclination with a ball / tilt switch module and trigger an alarm output 
 - `digitalRead()` for orientation alarm
 - Debouncing optional for mechanical bounce
 
+## Wiring
+
+![Tilt switch module with active buzzer alarm](images/wiring/10-tilt-sensor.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | Tilt module power | SW-520D style |
+| D2 | Tilt DO / SIG | Digital level |
+| D12 | Active buzzer signal | Alarm output |
+
+## Electrical schematic
+
+![Electrical schematic — Tilt switch module with active buzzer alarm](images/schematics/10-tilt-sensor.png)
+
 ## Libraries
 
 None.

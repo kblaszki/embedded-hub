@@ -25,6 +25,20 @@ Drive an active buzzer that produces a fixed tone when power is applied — simp
 - Short beeps with `digitalWrite()` + `delay()`
 - No `tone()` required
 
+## Wiring
+
+![Active buzzer module](images/wiring/04-active-buzzer.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D12 | Buzzer S (signal) | digitalWrite HIGH/LOW |
+| 5V | Buzzer VCC | Module + |
+| GND | Buzzer GND | Module − |
+
+## Electrical schematic
+
+![Electrical schematic — Active buzzer module](images/schematics/04-active-buzzer.png)
+
 ## Libraries
 
 None.

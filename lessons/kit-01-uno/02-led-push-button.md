@@ -27,6 +27,21 @@ Control an external LED with a momentary push button — press to turn the LED o
 - `INPUT_PULLUP` for buttons (active LOW when pressed)
 - Reading `digitalRead()` in `loop()`
 
+## Wiring
+
+![LED with ON/OFF push buttons](images/wiring/02-led-push-button.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D9 | LED anode via 220 Ω | Cathode → GND |
+| D10 | ON button | Other leg → GND (`INPUT_PULLUP`) |
+| D11 | OFF button | Other leg → GND (`INPUT_PULLUP`) |
+| GND | Common ground | LED cathode + both buttons |
+
+## Electrical schematic
+
+![Electrical schematic — LED with ON/OFF push buttons](images/schematics/02-led-push-button.png)
+
 ## Libraries
 
 None.

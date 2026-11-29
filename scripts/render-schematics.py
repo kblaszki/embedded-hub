@@ -11,6 +11,7 @@ VCC rails, GND symbols, junction dots, notes box, auto-fitted title block) ident
 Outputs:
   - lessons/components/images/schematics/NN-*.png      (30 EN PNG schematics)
   - lessons/components/images/schematics/pl/NN-*.png   (30 PL PNG schematics)
+  - lessons/kit-01-uno/images/schematics/NN-*.png      (20 EN Kit 01 PNG schematics)
   - lessons/kit-03-4wd/images/schematics/NN-*.png      (10 EN Kit 03 PNG schematics)
   - lessons/kit-03-4wd/images/schematics/pl/NN-*.png   (10 PL Kit 03 PNG schematics)
 
@@ -34,6 +35,7 @@ from schematics_pl import PL_TRANSLATIONS
 ROOT = os.path.dirname(SCRIPT_DIR)
 COMP_PNG_EN = os.path.join(ROOT, "lessons", "components", "images", "schematics")
 COMP_PNG_PL = os.path.join(ROOT, "lessons", "components", "images", "schematics", "pl")
+KIT1_PNG_EN = os.path.join(ROOT, "lessons", "kit-01-uno", "images", "schematics")
 KIT3_PNG_EN = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics")
 KIT3_PNG_PL = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics", "pl")
 
@@ -413,6 +415,9 @@ class SchemCanvas:
         self.text(cx, y - 22, ref, font=self.f_ref, fill=LBL_REF, anchor="mb")
         self.text(cx, y + 11, val, font=self.f_val, fill=LBL_VAL, anchor="mt")
 
+    def pushbutton_h(self, x1: float, x2: float, y: float, ref: str = "SW1", val: str = "Pushbutton") -> None:
+        self.switch_h(x1, x2, y, ref, val)
+
     def switch_v(self, x: float, y1: float, y2: float, ref: str = "SW1", val: str = "BTN") -> None:
         cy = (y1 + y2) / 2
         self.wire(x, y1, x, cy - 14, color=INK)
@@ -460,6 +465,25 @@ class SchemCanvas:
         self.text(cx - 22, cy - 6, ref, font=self.f_ref, fill=LBL_REF, anchor="rm")
         self.text(cx - 22, cy + 8, val, font=self.f_val, fill=LBL_VAL, anchor="rm")
         return {"p1": (cx + r, cy - 10), "p2": (cx + r, cy + 10)}
+
+    def buzzer_v(self, x: float, y1: float, y2: float, ref: str = "BZ1", val: str = "Buzzer") -> None:
+        """Vertical buzzer between signal (y1) and GND (y2) at column x."""
+        S = self.S
+        cy = (y1 + y2) / 2
+        r = 16
+        self.wire(x, y1, x, cy - r, color=INK)
+        self.wire(x, cy + r, x, y2, color=INK)
+        self.d.pieslice(
+            [(x - r) * S, (cy - r) * S, (x + r) * S, (cy + r) * S],
+            0, 180, fill=(241, 245, 249), outline=INK, width=int(2.0 * S),
+        )
+        self.svg.append(
+            f'  <path d="M {x - r:.1f},{cy:.1f} A {r},{r} 0 0,1 {x + r:.1f},{cy:.1f} Z" '
+            f'fill="{rgb_hex((241, 245, 249))}" stroke="{rgb_hex(INK)}" stroke-width="2.0"/>'
+        )
+        self.wire(x - r, cy, x + r, cy, color=INK, width=2.2)
+        self.text(x + r + 8, cy - 6, ref, font=self.f_ref, fill=LBL_REF, anchor="lm")
+        self.text(x + r + 8, cy + 8, val, font=self.f_val, fill=LBL_VAL, anchor="lm")
 
     def cap_v(self, x: float, y1: float, y2: float, ref: str = "C1", val: str = "100 nF") -> None:
         cy = (y1 + y2) / 2
@@ -1464,13 +1488,541 @@ def build_kit03_schematics(lang: str = "en") -> None:
     c.save(os.path.join(KIT3_OUT, "09-esp32-upgrade-schematic.png"))
 
 
+# ============================================================================
+# 20 Kit 01 (Arduino Uno R3 Starter Kit) Electrical Schematics (EN)
+# ============================================================================
+def build_kit01_schematics() -> None:
+    global CURRENT_LANG
+    CURRENT_LANG = "en"
+    OUT = KIT1_PNG_EN
+    os.makedirs(OUT, exist_ok=True)
+
+    # 01 - Blinking LED (00-blink: built-in LED on D13 + optional external)
+    c = SchemCanvas("Kit 01-01 — Blinking Built-in LED", "Uno D13 (LED_BUILTIN) -> Onboard L LED (+ Optional External LED)", "K1-01")
+    u1 = c.ic_block(75, 125, 185, 200, "U1", "ARDUINO UNO R3", right_pins=["D13 (LED_BUILTIN)", "GND"])
+    x1, y1 = u1["R:D13 (LED_BUILTIN)"]
+    xg, yg = u1["R:GND"]
+    c.wire(x1, y1, 315, y1, WIRE_SIG)
+    c.dot(315, y1, WIRE_SIG)
+    # Branch 1: Onboard LED L
+    c.resistor_h(315, 445, y1, "R_ON", "1 kΩ (onboard)")
+    c.wire(445, y1, 490, y1, WIRE_SIG)
+    c.led_v(490, y1, yg, "L", "Onboard LED")
+    # Branch 2: Optional External LED
+    c.wire(315, y1, 315, 110, WIRE_SIG)
+    c.resistor_h(315, 580, 110, "R1 (opt.)", "220 Ω")
+    c.wire(580, 110, 650, 110, WIRE_SIG)
+    c.led_v(650, 110, yg, "D1 (opt.)", "External 5mm LED")
+    c.wire(xg, yg, 650, yg, WIRE_GND)
+    c.dot(490, yg, WIRE_GND)
+    c.gnd(490, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/00-blink — zero external wiring needed.",
+        "Uno drives built-in LED 'L' on D13 through an onboard op-amp buffer.",
+        "Optional external LED on D13 requires R1 = 220 Ω in series to GND.",
+    ])
+    c.save(os.path.join(OUT, "01-blinking-led.png"))
+
+    # 02 - LED + Push Buttons (01-led-buttons: D9 LED, D10 ON, D11 OFF)
+    c = SchemCanvas("Kit 01-02 — LED & Push Buttons", "D9 LED (220 Ω) + D10 (ON) / D11 (OFF) INPUT_PULLUP to GND", "K1-02")
+    u1 = c.ic_block(70, 100, 175, 255, "U1", "ARDUINO UNO R3", right_pins=["D9 (LED)", "D10 (ON)", "D11 (OFF)", "GND"])
+    x9, y9 = u1["R:D9 (LED)"]
+    x10, y10 = u1["R:D10 (ON)"]
+    x11, y11 = u1["R:D11 (OFF)"]
+    xg, yg = u1["R:GND"]
+    c.resistor_h(x9, 415, y9, "R1", "220 Ω")
+    c.wire(415, y9, 480, y9, WIRE_SIG)
+    c.led_v(480, y9, yg, "D1", "LED 5mm")
+    c.pushbutton_h(x10, 620, y10, "SW1", "ON (Active LOW)")
+    c.wire(620, y10, 620, yg, WIRE_GND)
+    c.pushbutton_h(x11, 745, y11, "SW2", "OFF (Active LOW)")
+    c.wire(745, y11, 745, yg, WIRE_GND)
+    c.wire(xg, yg, 745, yg, WIRE_GND)
+    for gx in (480, 620):
+        c.dot(gx, yg, WIRE_GND)
+    c.gnd(480, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/01-led-buttons (DemoButtons).",
+        "D10 and D11 enable internal pull-ups (~35 kΩ to 5V) via INPUT_PULLUP.",
+        "Pressed button pulls pin to GND -> digitalRead() returns LOW.",
+    ])
+    c.save(os.path.join(OUT, "02-led-push-button.png"))
+
+    # 03 - RGB LED (02-rgb-led: D3=R, D5=G, D6=B, Common Cathode -> GND)
+    c = SchemCanvas("Kit 01-03 — Common-Cathode RGB LED (PWM)", "Uno D3 (R), D5 (G), D6 (B) via 3x 220 Ω -> RGB Common Cathode", "K1-03")
+    u1 = c.ic_block(70, 100, 175, 255, "U1", "ARDUINO UNO R3", right_pins=["D3~ (RED)", "D5~ (GREEN)", "D6~ (BLUE)", "GND"])
+    u2 = c.ic_block(510, 100, 195, 255, "D1", "RGB LED (CC)", left_pins=["R (Anode)", "G (Anode)", "B (Anode)", "COM (Cathode)"])
+    for idx, (up, mp) in enumerate([("D3~ (RED)", "R (Anode)"), ("D5~ (GREEN)", "G (Anode)"), ("D6~ (BLUE)", "B (Anode)")]):
+        x1, y1 = u1[f"R:{up}"]
+        x2, _ = u2[f"L:{mp}"]
+        c.resistor_h(x1, x2, y1, f"R{idx+1}", "220 Ω")
+    xg, yg = u1["R:GND"]
+    xg2, _ = u2["L:COM (Cathode)"]
+    c.wire(xg, yg, xg2, yg, WIRE_GND)
+    c.dot((xg + xg2) / 2, yg, WIRE_GND)
+    c.gnd((xg + xg2) / 2, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/02-rgb-led — uses 8-bit PWM analogWrite(0..255).",
+        "Each color die requires its own 220 Ω resistor (different Vf: R~2.0V, G/B~3.2V).",
+        "Common-cathode longest leg connects to GND.",
+    ])
+    c.save(os.path.join(OUT, "03-rgb-led.png"))
+
+    # 04 - Active Buzzer (03-buzzer Active: D12, 5V, GND)
+    draw_standard_uno_module(
+        os.path.join(OUT, "04-active-buzzer.png"), "K1-04",
+        "Kit 01-04 — Active Buzzer Module (DC On/Off)",
+        "Uno D12 -> Active Buzzer Module S (Fixed Internal Oscillator)",
+        "BZ1", "ACTIVE BUZZER 5V",
+        [("5V", "VCC (+)", "pwr"), ("D12", "S (Signal)", "sig"), ("GND", "GND (-)", "gnd")],
+        notes=[
+            "Sketch: projects/03-buzzer (set BUZZER = Active).",
+            "Active buzzer has an internal oscillator: digitalWrite(12, HIGH) beeps.",
+            "Do not drive an active buzzer with tone() — use simple digital ON/OFF.",
+        ],
+    )
+
+    # 05 - Passive Buzzer (03-buzzer Passive: D12 -> BZ1 -> GND)
+    c = SchemCanvas("Kit 01-05 — Passive Piezo Buzzer (tone())", "Uno D12 (Square Wave Frequency) -> Passive Piezo -> GND", "K1-05")
+    u1 = c.ic_block(75, 120, 175, 210, "U1", "ARDUINO UNO R3", right_pins=["D12 (tone)", "GND"])
+    x1, y1 = u1["R:D12 (tone)"]
+    xg, yg = u1["R:GND"]
+    c.wire(x1, y1, 430, y1, WIRE_SIG)
+    c.buzzer_v(430, y1, yg, "BZ1", "Passive Piezo")
+    c.wire(xg, yg, 430, yg, WIRE_GND)
+    c.dot(340, yg, WIRE_GND)
+    c.gnd(340, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/03-buzzer (set BUZZER = Passive).",
+        "Passive piezo has no internal oscillator — needs AC/square wave via tone(12, Hz).",
+        "Call noTone(12) to silence; tone() works on any digital pin.",
+    ])
+    c.save(os.path.join(OUT, "05-passive-buzzer.png"))
+
+    # 06 - 74HC595 Eight LEDs (04-shift-register LedChase: D8=DS, D9=STCP, D10=SHCP)
+    c = SchemCanvas("Kit 01-06 — 74HC595 Driving Eight LEDs", "Uno D8 (DS), D9 (STCP), D10 (SHCP) -> 74HC595 -> 8x 220 Ω + 8x LED", "K1-06")
+    u1 = c.ic_block(55, 95, 165, 260, "U1", "ARDUINO UNO R3", right_pins=["D8 (DATA)", "D9 (LATCH)", "D10 (CLK)", "5V", "GND"])
+    u2 = c.ic_block(335, 95, 195, 260, "U2", "74HC595N (DIP-16)",
+                    left_pins=["DS (14)", "STCP (12)", "SHCP (11)", "VCC/MR (16,10)", "GND/OE (8,13)"],
+                    right_pins=["Q0..Q7 (15,1..7)"])
+    for (up, mp, col) in [
+        ("D8 (DATA)", "DS (14)", WIRE_SIG),
+        ("D9 (LATCH)", "STCP (12)", WIRE_SIG),
+        ("D10 (CLK)", "SHCP (11)", WIRE_SIG),
+        ("5V", "VCC/MR (16,10)", WIRE_PWR),
+        ("GND", "GND/OE (8,13)", WIRE_GND),
+    ]:
+        c.wire(*u1[f"R:{up}"], *u2[f"L:{mp}"], col)
+    xq, yq = u2["R:Q0..Q7 (15,1..7)"]
+    c.resistor_h(xq, 695, yq, "R1..R8", "8x 220 Ω")
+    c.wire(695, yq, 760, yq, WIRE_SIG)
+    c.led_v(760, yq, 360, "D1..D8", "8x 5mm LED")
+    c.gnd(760, 360)
+    c.dot(280, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(280, u1["R:5V"][1], "+5V")
+    c.dot(280, u1["R:GND"][1], WIRE_GND)
+    c.gnd(280, u1["R:GND"][1])
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/04-shift-register (set DEMO = LedChase, MSBFIRST).",
+        "Tie MR (pin 10) to +5V and OE (pin 13) to GND so outputs stay active.",
+        "Each output Q0..Q7 needs its own 220 Ω resistor to limit total IC current < 70 mA.",
+    ])
+    c.save(os.path.join(OUT, "06-74hc595-eight-leds.png"))
+
+    # 07 - Photoresistor + 74HC595 Light Bar (04-shift-register LightBar)
+    c = SchemCanvas("Kit 01-07 — Photoresistor (LDR) + 8-LED Light Bar", "A0 LDR Divider (5V -> LDR -> A0 -> 10 kΩ -> GND) + 74HC595 LEDs", "K1-07")
+    u1 = c.ic_block(55, 85, 165, 290, "U1", "ARDUINO UNO R3", right_pins=["A0 (LDR)", "D8 (DS)", "D9 (STCP)", "D10 (SHCP)", "5V", "GND"])
+    u2 = c.ic_block(505, 115, 225, 240, "U2", "74HC595 + 8x LED BAR",
+                    left_pins=["DS (14)", "STCP (12)", "SHCP (11)", "VCC/MR (+5V)", "GND/OE"])
+    # LDR voltage divider between U1 and U2
+    xa, ya = u1["R:A0 (LDR)"]
+    div_x = 345
+    c.vcc(div_x, 82, "+5V")
+    c.resistor_v(div_x, 82, ya, "LDR1", "Photoresistor")
+    c.dot(div_x, ya, WIRE_SIG)
+    c.wire(xa, ya, div_x, ya, WIRE_SIG)
+    c.resistor_v(div_x, ya, 355, "R_PD", "10 kΩ")
+    c.gnd(div_x, 355)
+    # 74HC595 bus lines routed cleanly under divider
+    for up, mp, col, jy in [
+        ("D8 (DS)", "DS (14)", WIRE_SIG, 395),
+        ("D9 (STCP)", "STCP (12)", WIRE_SIG, 405),
+        ("D10 (SHCP)", "SHCP (11)", WIRE_SIG, 415),
+    ]:
+        x1, y1 = u1[f"R:{up}"]
+        x2, y2 = u2[f"L:{mp}"]
+        c.polywire([(x1, y1), (425, y1), (425, y2), (x2, y2)], col)
+    c.polywire([u1["R:5V"], (445, u1["R:5V"][1]), (445, u2["L:VCC/MR (+5V)"][1]), u2["L:VCC/MR (+5V)"]], WIRE_PWR)
+    c.polywire([u1["R:GND"], (465, u1["R:GND"][1]), (465, u2["L:GND/OE"][1]), u2["L:GND/OE"]], WIRE_GND)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/04-shift-register (set DEMO = LightBar, LSBFIRST).",
+        "LDR resistance drops in bright light -> voltage divider updates A0 (0..1023).",
+        "Q0..Q7 drive eight 5mm LEDs via eight 220 Ω resistors as a light meter.",
+    ])
+    c.save(os.path.join(OUT, "07-photoresistor.png"))
+
+    # 08 - 74HC595 + 1-Digit 7-Segment (04-shift-register SevenSegment)
+    c = SchemCanvas("Kit 01-08 — 74HC595 + 1-Digit 7-Segment Display", "Uno D8/D9/D10 -> 74HC595 (Q0..Q7) -> 1-Digit Common-Cathode 7-Seg", "K1-08")
+    u1 = c.ic_block(55, 95, 160, 260, "U1", "ARDUINO UNO R3", right_pins=["D8 (DS)", "D9 (STCP)", "D10 (SHCP)", "5V", "GND"])
+    u2 = c.ic_block(290, 95, 165, 260, "U2", "74HC595N",
+                    left_pins=["DS (14)", "STCP (12)", "SHCP (11)", "VCC/MR", "GND/OE"],
+                    right_pins=["Q7..Q1 (A..G)", "Q0 (DP)"])
+    u3 = c.ic_block(600, 110, 175, 230, "DS1", "1-DIGIT 7-SEG (CC)",
+                    left_pins=["SEG A..G", "SEG DP", "COM (Cathode)"])
+    for up, mp, col in [("D8 (DS)", "DS (14)", WIRE_SIG), ("D9 (STCP)", "STCP (12)", WIRE_SIG),
+                        ("D10 (SHCP)", "SHCP (11)", WIRE_SIG), ("5V", "VCC/MR", WIRE_PWR), ("GND", "GND/OE", WIRE_GND)]:
+        c.wire(*u1[f"R:{up}"], *u2[f"L:{mp}"], col)
+    c.resistor_h(u2["R:Q7..Q1 (A..G)"][0], u3["L:SEG A..G"][0], u2["R:Q7..Q1 (A..G)"][1], "R1..R7", "220 Ω")
+    c.polywire([u2["R:Q0 (DP)"], (525, u2["R:Q0 (DP)"][1]), (525, u3["L:SEG DP"][1]), u3["L:SEG DP"]], WIRE_SIG)
+    xc, yc = u3["L:COM (Cathode)"]
+    c.wire(xc - 45, yc, xc, yc, WIRE_GND)
+    c.gnd(xc - 45, yc)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/04-shift-register (set DEMO = SevenSegment, LSBFIRST).",
+        "Bit order 0bABCDEFGX: Q7=A, Q6=B, Q5=C, Q4=D, Q3=E, Q2=F, Q1=G, Q0=DP.",
+        "Common-cathode (COM -> GND); per-segment 220 Ω resistors keep brightness even.",
+    ])
+    c.save(os.path.join(OUT, "08-74hc595-7seg.png"))
+
+    # 09 - 74HC595 + 4-Digit 7-Segment (05-four-digit-7seg)
+    c = SchemCanvas("Kit 01-09 — 74HC595 + 4-Digit 7-Segment Multiplex", "D8..D10 -> 74HC595 (Segments A..G, DP) | D2..D5 -> 4x 220 Ω -> DIG1..4", "K1-09")
+    u1 = c.ic_block(45, 75, 165, 315, "U1", "ARDUINO UNO R3",
+                    right_pins=["D8 (DS)", "D9 (STCP)", "D10 (SHCP)", "D2 (DIG1)", "D3 (DIG2)", "D4 (DIG3)", "D5 (DIG4)"])
+    u2 = c.ic_block(300, 75, 165, 155, "U2", "74HC595N",
+                    left_pins=["DS (14)", "STCP (12)", "SHCP (11)"],
+                    right_pins=["Q0..Q7 (DP..A)"])
+    u3 = c.ic_block(595, 85, 195, 305, "DS1", "4-DIGIT 7-SEG (CC)",
+                    left_pins=["SEG A..G, DP", "DIG1 (Cathode)", "DIG2 (Cathode)", "DIG3 (Cathode)", "DIG4 (Cathode)"])
+    for up, mp in [("D8 (DS)", "DS (14)"), ("D9 (STCP)", "STCP (12)"), ("D10 (SHCP)", "SHCP (11)")]:
+        c.polywire([u1[f"R:{up}"], (255, u1[f"R:{up}"][1]), (255, u2[f"L:{mp}"][1]), u2[f"L:{mp}"]], WIRE_SIG)
+    c.polywire([u2["R:Q0..Q7 (DP..A)"], (530, u2["R:Q0..Q7 (DP..A)"][1]), (530, u3["L:SEG A..G, DP"][1]), u3["L:SEG A..G, DP"]], WIRE_SIG)
+    for idx, (up, dp) in enumerate([("D2 (DIG1)", "DIG1 (Cathode)"), ("D3 (DIG2)", "DIG2 (Cathode)"),
+                                     ("D4 (DIG3)", "DIG3 (Cathode)"), ("D5 (DIG4)", "DIG4 (Cathode)")]):
+        x1, y1 = u1[f"R:{up}"]
+        x2, y2 = u3[f"L:{dp}"]
+        c.polywire([(x1, y1), (320, y1), (320, y2), (400, y2)], WIRE_SIG)
+        c.resistor_h(400, x2, y2, f"R{idx+1}", "220 Ω")
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/05-four-digit-7seg (595 VCC/MR->5V, GND/OE->GND).",
+        "Drive only ONE digit pin (D2..D5) LOW at a time while others stay HIGH.",
+        "Rapid multiplexing cycles DIG1..DIG4 faster than human eye flicker (~60+ Hz).",
+    ])
+    c.save(os.path.join(OUT, "09-74hc595-4digit-7seg.png"))
+
+    # 10 - Tilt Sensor Alarm (06-proximity-alarms Tilt: D2 Tilt, D12 Buzzer)
+    c = SchemCanvas("Kit 01-10 — Tilt Switch Alarm", "SW-520D Tilt Module (D2) -> Active Buzzer (D12) Alarm Output", "K1-10")
+    u1 = c.ic_block(55, 95, 175, 255, "U1", "ARDUINO UNO R3", right_pins=["5V", "D2 (TILT)", "D12 (ALARM)", "GND"])
+    u2 = c.ic_block(455, 85, 210, 145, "SW1", "TILT MODULE (SW-520D)", left_pins=["VCC", "DO / SIG", "GND"])
+    x5, y5 = u1["R:5V"]
+    x2, y2 = u1["R:D2 (TILT)"]
+    x12, y12 = u1["R:D12 (ALARM)"]
+    xg, yg = u1["R:GND"]
+    c.polywire([(x5, y5), (340, y5), (340, u2["L:VCC"][1]), u2["L:VCC"]], WIRE_PWR)
+    c.dot(340, y5, WIRE_PWR)
+    c.vcc(340, y5, "+5V")
+    c.polywire([(x2, y2), (360, y2), (360, u2["L:DO / SIG"][1]), u2["L:DO / SIG"]], WIRE_SIG)
+    c.polywire([(385, u2["L:GND"][1]), u2["L:GND"]], WIRE_GND)
+    c.wire(385, u2["L:GND"][1], 385, yg, WIRE_GND)
+    c.dot(385, yg, WIRE_GND)
+    c.wire(x12, y12, 540, y12, WIRE_SIG)
+    c.buzzer_v(540, y12, yg, "BZ1", "Active Buzzer")
+    c.wire(xg, yg, 540, yg, WIRE_GND)
+    c.gnd(385, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/06-proximity-alarms (set MODE = Tilt).",
+        "Rolling metal ball closes/opens SW-520D contact -> digital level on D2.",
+        "D12 drives active buzzer (or optional LED + 220 Ω) when tilted.",
+    ])
+    c.save(os.path.join(OUT, "10-tilt-sensor.png"))
+
+    # 11 - HC-SR04 Ultrasonic + Active Buzzer (06-proximity-alarms Ultrasonic)
+    c = SchemCanvas("Kit 01-11 — HC-SR04 Ultrasonic Proximity Alarm", "D7 (TRIG), D6 (ECHO) -> HC-SR04 | D12 -> Active Buzzer Alarm", "K1-11")
+    u1 = c.ic_block(55, 85, 175, 290, "U1", "ARDUINO UNO R3", right_pins=["5V", "D7 (TRIG)", "D6 (ECHO)", "D12 (BUZZER)", "GND"])
+    u2 = c.ic_block(455, 80, 210, 175, "U2", "HC-SR04 ULTRASONIC", left_pins=["VCC (+5V)", "TRIG", "ECHO", "GND"])
+    c.polywire([u1["R:5V"], (320, u1["R:5V"][1]), (320, u2["L:VCC (+5V)"][1]), u2["L:VCC (+5V)"]], WIRE_PWR)
+    c.dot(320, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(320, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:D7 (TRIG)"], (345, u1["R:D7 (TRIG)"][1]), (345, u2["L:TRIG"][1]), u2["L:TRIG"]], WIRE_SIG)
+    c.polywire([u1["R:D6 (ECHO)"], (365, u1["R:D6 (ECHO)"][1]), (365, u2["L:ECHO"][1]), u2["L:ECHO"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (390, u2["L:GND"][1]), (390, yg)], WIRE_GND)
+    c.dot(390, yg, WIRE_GND)
+    x12, y12 = u1["R:D12 (BUZZER)"]
+    c.wire(x12, y12, 540, y12, WIRE_SIG)
+    c.buzzer_v(540, y12, yg, "BZ1", "Active Buzzer")
+    c.wire(xg, yg, 540, yg, WIRE_GND)
+    c.gnd(390, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/06-proximity-alarms (set MODE = Ultrasonic).",
+        "10 µs HIGH pulse on D7 triggers 40 kHz burst; D6 measures echo pulseIn().",
+        "Distance (cm) = pulse_us / 58. Active buzzer on D12 sounds below threshold.",
+    ])
+    c.save(os.path.join(OUT, "11-ultrasonic.png"))
+
+    # 12 - Analog Joystick + PWM LED (07-joystick-sound-relay Joystick)
+    c = SchemCanvas("Kit 01-12 — Analog XY Joystick & PWM LED", "KY-023 VRx -> Uno A0 | Uno D9~ -> 220 Ω -> LED -> GND", "K1-12")
+    u1 = c.ic_block(55, 85, 175, 285, "U1", "ARDUINO UNO R3", right_pins=["5V", "A0 (VRx)", "D9~ (LED)", "GND"])
+    u2 = c.ic_block(455, 85, 200, 145, "J1", "KY-023 XY JOYSTICK", left_pins=["+5V", "VRx (HORZ)", "GND"])
+    c.polywire([u1["R:5V"], (320, u1["R:5V"][1]), (320, u2["L:+5V"][1]), u2["L:+5V"]], WIRE_PWR)
+    c.dot(320, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(320, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A0 (VRx)"], (345, u1["R:A0 (VRx)"][1]), (345, u2["L:VRx (HORZ)"][1]), u2["L:VRx (HORZ)"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (375, u2["L:GND"][1]), (375, yg)], WIRE_GND)
+    c.dot(375, yg, WIRE_GND)
+    x9, y9 = u1["R:D9~ (LED)"]
+    c.resistor_h(x9, 540, y9, "R1", "220 Ω")
+    c.wire(540, y9, 600, y9, WIRE_SIG)
+    c.led_v(600, y9, yg, "D1", "PWM LED")
+    c.wire(xg, yg, 600, yg, WIRE_GND)
+    c.gnd(375, yg)
+    c.note_box(40, 415, 502, 140, [
+        "Sketch: projects/07-joystick-sound-relay (set MODE = Joystick).",
+        "VRx outputs ~2.5V centered (ADC ~512); map(0..1023 -> 0..255) sets D9 PWM.",
+        "VRy and SW button pins are optional for 2-axis / click extensions.",
+    ])
+    c.save(os.path.join(OUT, "12-joystick.png"))
+
+    # 13 - Sound Sensor + 5V Relay (07-joystick-sound-relay SoundRelay)
+    c = SchemCanvas("Kit 01-13 — Sound Sensor & 5V Relay Module", "KY-037 AO -> A1 | D8 -> 1-Ch Relay IN | D13 -> Status LED", "K1-13")
+    u1 = c.ic_block(45, 75, 170, 315, "U1", "ARDUINO UNO R3", right_pins=["5V", "A1 (SOUND)", "D8 (RELAY)", "D13 (LED)", "GND"])
+    u2 = c.ic_block(445, 75, 195, 120, "U2", "KY-037 SOUND", left_pins=["VCC", "AO (Analog)", "GND"])
+    u3 = c.ic_block(445, 220, 195, 120, "K1", "5V RELAY (1-CH)", left_pins=["VCC", "IN", "GND"], right_pins=["COM", "NO"])
+    c.polywire([u1["R:5V"], (295, u1["R:5V"][1]), (295, u2["L:VCC"][1]), u2["L:VCC"]], WIRE_PWR)
+    c.polywire([(295, u1["R:5V"][1]), (295, u3["L:VCC"][1]), u3["L:VCC"]], WIRE_PWR)
+    c.dot(295, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(295, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A1 (SOUND)"], (330, u1["R:A1 (SOUND)"][1]), (330, u2["L:AO (Analog)"][1]), u2["L:AO (Analog)"]], WIRE_SIG)
+    c.polywire([u1["R:D8 (RELAY)"], (355, u1["R:D8 (RELAY)"][1]), (355, u3["L:IN"][1]), u3["L:IN"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (385, u2["L:GND"][1]), (385, yg)], WIRE_GND)
+    c.polywire([u3["L:GND"], (385, u3["L:GND"][1])], WIRE_GND)
+    c.dot(385, u3["L:GND"][1], WIRE_GND)
+    c.dot(385, yg, WIRE_GND)
+    x13, y13 = u1["R:D13 (LED)"]
+    c.resistor_h(x13, 690, y13, "R1", "220 Ω")
+    c.wire(690, y13, 745, y13, WIRE_SIG)
+    c.led_v(745, y13, yg, "D1", "Status LED")
+    c.wire(xg, yg, 745, yg, WIRE_GND)
+    c.gnd(385, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/07-joystick-sound-relay (set MODE = SoundRelay).",
+        "Sound peaks on A1 (> 512) energize relay K1 on D8 and mirror on D13 LED.",
+        "Relay contacts (COM/NO) are galvanically isolated from Arduino 5V logic.",
+    ])
+    c.save(os.path.join(OUT, "13-sound-relay.png"))
+
+    # 14 - Rain Sensor + I2C LCD1602 (08-lcd-sensors Rain)
+    c = SchemCanvas("Kit 01-14 — Rain Sensor & I2C LCD1602", "A0 <- Water/Rain Sensor AO | A4 (SDA) & A5 (SCL) -> I2C LCD (0x27)", "K1-14")
+    u1 = c.ic_block(45, 80, 170, 300, "U1", "ARDUINO UNO R3", right_pins=["5V", "A4 (SDA)", "A5 (SCL)", "A0 (RAIN)", "GND"])
+    u2 = c.ic_block(475, 75, 225, 145, "LCD1", "LCD1602 I2C (0x27)", left_pins=["VCC", "SDA", "SCL", "GND"])
+    u3 = c.ic_block(475, 245, 225, 125, "U2", "RAIN / WATER SENSOR", left_pins=["VCC", "AO / S", "GND"])
+    c.polywire([u1["R:5V"], (295, u1["R:5V"][1]), (295, u2["L:VCC"][1]), u2["L:VCC"]], WIRE_PWR)
+    c.polywire([(295, u1["R:5V"][1]), (295, u3["L:VCC"][1]), u3["L:VCC"]], WIRE_PWR)
+    c.dot(295, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(295, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A4 (SDA)"], (330, u1["R:A4 (SDA)"][1]), (330, u2["L:SDA"][1]), u2["L:SDA"]], WIRE_SIG)
+    c.polywire([u1["R:A5 (SCL)"], (355, u1["R:A5 (SCL)"][1]), (355, u2["L:SCL"][1]), u2["L:SCL"]], WIRE_SIG)
+    c.polywire([u1["R:A0 (RAIN)"], (380, u1["R:A0 (RAIN)"][1]), (380, u3["L:AO / S"][1]), u3["L:AO / S"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (410, u2["L:GND"][1]), (410, yg)], WIRE_GND)
+    c.polywire([u3["L:GND"], (410, u3["L:GND"][1])], WIRE_GND)
+    c.wire(xg, yg, 410, yg, WIRE_GND)
+    c.dot(410, u3["L:GND"][1], WIRE_GND)
+    c.dot(410, yg, WIRE_GND)
+    c.gnd(410, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/08-lcd-sensors (set MODE = Rain).",
+        "I2C bus on Uno uses A4 (SDA) and A5 (SCL); try 0x3F if 0x27 stays blank.",
+        "Moisture ADC (0..1023) is mapped to 0..100% and printed on the 16x2 LCD.",
+    ])
+    c.save(os.path.join(OUT, "14-rain-lcd.png"))
+
+    # 15 - DS18B20 + I2C LCD + Alarm LED (08-lcd-sensors Ds18b20)
+    c = SchemCanvas("Kit 01-15 — DS18B20 1-Wire Temp + I2C LCD + LED", "D2 (DQ + 4.7 kΩ Pull-Up) | A4/A5 I2C LCD | D13 Alarm LED (>30 °C)", "K1-15")
+    u1 = c.ic_block(45, 75, 165, 315, "U1", "ARDUINO UNO R3", right_pins=["5V", "A4 (SDA)", "A5 (SCL)", "D2 (1-WIRE)", "D13 (LED)", "GND"])
+    u2 = c.ic_block(495, 75, 225, 135, "LCD1", "LCD1602 I2C (0x27)", left_pins=["VCC", "SDA", "SCL", "GND"])
+    u3 = c.ic_block(495, 230, 225, 115, "U2", "DS18B20 (TO-92)", left_pins=["VDD (+5V)", "DQ (Data)", "GND"])
+    c.polywire([u1["R:5V"], (275, u1["R:5V"][1]), (275, u2["L:VCC"][1]), u2["L:VCC"]], WIRE_PWR)
+    c.polywire([(275, u1["R:5V"][1]), (275, u3["L:VDD (+5V)"][1]), u3["L:VDD (+5V)"]], WIRE_PWR)
+    c.dot(275, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(275, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A4 (SDA)"], (305, u1["R:A4 (SDA)"][1]), (305, u2["L:SDA"][1]), u2["L:SDA"]], WIRE_SIG)
+    c.polywire([u1["R:A5 (SCL)"], (325, u1["R:A5 (SCL)"][1]), (325, u2["L:SCL"][1]), u2["L:SCL"]], WIRE_SIG)
+    xd2, yd2 = u1["R:D2 (1-WIRE)"]
+    c.polywire([(xd2, yd2), (355, yd2), (355, u3["L:DQ (Data)"][1]), u3["L:DQ (Data)"]], WIRE_SIG)
+    # Required 4.7k pull-up resistor between DQ and +5V
+    c.vcc(425, 212, "+5V")
+    c.resistor_v(425, 212, u3["L:DQ (Data)"][1], "R_PU", "4.7 kΩ")
+    c.dot(425, u3["L:DQ (Data)"][1], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (385, u2["L:GND"][1]), (385, yg)], WIRE_GND)
+    c.polywire([u3["L:GND"], (385, u3["L:GND"][1])], WIRE_GND)
+    c.dot(385, u3["L:GND"][1], WIRE_GND)
+    # Alarm LED on D13
+    x13, y13 = u1["R:D13 (LED)"]
+    c.resistor_h(x13, 620, y13, "R1", "220 Ω")
+    c.wire(620, y13, 760, y13, WIRE_SIG)
+    c.led_v(760, y13, yg, "D1", "Alarm LED")
+    c.wire(xg, yg, 760, yg, WIRE_GND)
+    c.dot(385, yg, WIRE_GND)
+    c.gnd(385, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/08-lcd-sensors (set MODE = Ds18b20).",
+        "REQUIRED: R_PU = 4.7 kΩ pull-up between DS18B20 DQ and +5V for 1-Wire bus.",
+        "Alarm LED on D13 lights when measured temperature exceeds 30 °C.",
+    ])
+    c.save(os.path.join(OUT, "15-ds18b20-lcd.png"))
+
+    # 16 - DHT11 + I2C LCD (08-lcd-sensors Dht11)
+    c = SchemCanvas("Kit 01-16 — DHT11 Humidity/Temp + I2C LCD", "D3 <- DHT11 DATA | A4 (SDA) & A5 (SCL) -> I2C LCD1602 (0x27)", "K1-16")
+    u1 = c.ic_block(45, 80, 170, 300, "U1", "ARDUINO UNO R3", right_pins=["5V", "A4 (SDA)", "A5 (SCL)", "D3 (DHT11)", "GND"])
+    u2 = c.ic_block(475, 75, 225, 145, "LCD1", "LCD1602 I2C (0x27)", left_pins=["VCC", "SDA", "SCL", "GND"])
+    u3 = c.ic_block(475, 245, 225, 125, "U2", "DHT11 MODULE", left_pins=["VCC (+5V)", "DATA", "GND"])
+    c.polywire([u1["R:5V"], (295, u1["R:5V"][1]), (295, u2["L:VCC"][1]), u2["L:VCC"]], WIRE_PWR)
+    c.polywire([(295, u1["R:5V"][1]), (295, u3["L:VCC (+5V)"][1]), u3["L:VCC (+5V)"]], WIRE_PWR)
+    c.dot(295, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(295, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A4 (SDA)"], (330, u1["R:A4 (SDA)"][1]), (330, u2["L:SDA"][1]), u2["L:SDA"]], WIRE_SIG)
+    c.polywire([u1["R:A5 (SCL)"], (355, u1["R:A5 (SCL)"][1]), (355, u2["L:SCL"][1]), u2["L:SCL"]], WIRE_SIG)
+    c.polywire([u1["R:D3 (DHT11)"], (380, u1["R:D3 (DHT11)"][1]), (380, u3["L:DATA"][1]), u3["L:DATA"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (410, u2["L:GND"][1]), (410, yg)], WIRE_GND)
+    c.polywire([u3["L:GND"], (410, u3["L:GND"][1])], WIRE_GND)
+    c.wire(xg, yg, 410, yg, WIRE_GND)
+    c.dot(410, u3["L:GND"][1], WIRE_GND)
+    c.dot(410, yg, WIRE_GND)
+    c.gnd(410, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/08-lcd-sensors (set MODE = Dht11).",
+        "DHT11 breakout PCB already includes its pull-up resistor on DATA.",
+        "Wait at least 2 s between reads (DHT11 max sampling rate ~0.5–1 Hz).",
+    ])
+    c.save(os.path.join(OUT, "16-dht11-lcd.png"))
+
+    # 17 - 4x4 Keypad + RGB Door Lock (09-keypad-door)
+    c = SchemCanvas("Kit 01-17 — 4x4 Keypad & RGB Door Lock", "R1..R4 -> D4..D7 | C1..C4 -> D2,D3,D8,D12 | RGB -> D9,D10,D11", "K1-17")
+    u1 = c.ic_block(45, 70, 175, 325, "U1", "ARDUINO UNO R3",
+                    right_pins=["D4..D7 (R1..R4)", "D2,D3,D8,D12 (C1..4)", "D9~ (RED)", "D10~ (GREEN)", "D11~ (BLUE)", "GND"])
+    u2 = c.ic_block(495, 70, 225, 115, "KB1", "4x4 MATRIX KEYPAD", left_pins=["ROWS R1..R4", "COLS C1..C4"])
+    u3 = c.ic_block(495, 205, 225, 185, "D1", "RGB LED (CC)", left_pins=["R (Anode)", "G (Anode)", "B (Anode)", "COM (Cathode)"])
+    c.polywire([u1["R:D4..D7 (R1..R4)"], (330, u1["R:D4..D7 (R1..R4)"][1]), (330, u2["L:ROWS R1..R4"][1]), u2["L:ROWS R1..R4"]], WIRE_SIG)
+    c.polywire([u1["R:D2,D3,D8,D12 (C1..4)"], (355, u1["R:D2,D3,D8,D12 (C1..4)"][1]), (355, u2["L:COLS C1..C4"][1]), u2["L:COLS C1..C4"]], WIRE_SIG)
+    for idx, (up, mp) in enumerate([("D9~ (RED)", "R (Anode)"), ("D10~ (GREEN)", "G (Anode)"), ("D11~ (BLUE)", "B (Anode)")]):
+        x1, y1 = u1[f"R:{up}"]
+        x2, y2 = u3[f"L:{mp}"]
+        c.polywire([(x1, y1), (285, y1), (285, y2), (345, y2)], WIRE_SIG)
+        c.resistor_h(345, x2, y2, f"R{idx+1}", "220 Ω")
+    xg, yg = u1["R:GND"]
+    c.polywire([(xg, yg), (370, yg), (370, u3["L:COM (Cathode)"][1]), u3["L:COM (Cathode)"]], WIRE_GND)
+    c.dot(370, yg, WIRE_GND)
+    c.gnd(370, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/09-keypad-door (Keypad library, 8 pins for 16 keys).",
+        "Rows R1..R4 = D4..D7; Cols C1..C4 = D2, D3, D8, D12; '*' clears, '#' submits.",
+        "Common-cathode RGB shows Green (unlocked) or Red (denied) via 3x 220 Ω.",
+    ])
+    c.save(os.path.join(OUT, "17-keypad-rgb.png"))
+
+    # 18 - RTC Alarm + LED (10-rtc-alarm: DS1307 I2C sketch + DS1302 kit note)
+    c = SchemCanvas("Kit 01-18 — Real-Time Clock Alarm & LED", "A4 (SDA) & A5 (SCL) -> RTC Module (DS1307 Sketch) | D13 -> Alarm LED", "K1-18")
+    u1 = c.ic_block(55, 85, 175, 290, "U1", "ARDUINO UNO R3", right_pins=["5V", "A4 (SDA)", "A5 (SCL)", "D13 (ALARM)", "GND"])
+    u2 = c.ic_block(455, 80, 225, 175, "U2", "RTC MODULE (CR2032)", left_pins=["VCC (+5V)", "SDA (or DAT)", "SCL (or CLK)", "GND"])
+    c.polywire([u1["R:5V"], (320, u1["R:5V"][1]), (320, u2["L:VCC (+5V)"][1]), u2["L:VCC (+5V)"]], WIRE_PWR)
+    c.dot(320, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(320, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:A4 (SDA)"], (345, u1["R:A4 (SDA)"][1]), (345, u2["L:SDA (or DAT)"][1]), u2["L:SDA (or DAT)"]], WIRE_SIG)
+    c.polywire([u1["R:A5 (SCL)"], (370, u1["R:A5 (SCL)"][1]), (370, u2["L:SCL (or CLK)"][1]), u2["L:SCL (or CLK)"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (395, u2["L:GND"][1]), (395, yg)], WIRE_GND)
+    c.dot(395, yg, WIRE_GND)
+    x13, y13 = u1["R:D13 (ALARM)"]
+    c.resistor_h(x13, 550, y13, "R1", "220 Ω")
+    c.wire(550, y13, 620, y13, WIRE_SIG)
+    c.led_v(620, y13, yg, "D1", "Alarm LED")
+    c.wire(xg, yg, 620, yg, WIRE_GND)
+    c.gnd(395, yg)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/10-rtc-alarm uses I2C DS1307 (A4=SDA, A5=SCL).",
+        "Kit DS1302 hardware uses 3-wire SPI-like bus (CLK, DAT, RST) — needs DS1302 lib.",
+        "Fit CR2032 coin battery so clock keeps time across power resets.",
+    ])
+    c.save(os.path.join(OUT, "18-rtc-alarm.png"))
+
+    # 19 - IR Remote + ULN2003 28BYJ-48 Stepper (11-ir-stepper)
+    c = SchemCanvas("Kit 01-19 — IR Receiver & 28BYJ-48 Stepper Motor", "D3 <- VS1838B IR OUT | D4..D7 -> ULN2003 IN1..IN4 -> 28BYJ-48", "K1-19")
+    u1 = c.ic_block(45, 75, 165, 315, "U1", "ARDUINO UNO R3", right_pins=["5V", "D3 (IR_PIN)", "D4..D7 (IN1..4)", "GND"])
+    u2 = c.ic_block(390, 75, 195, 120, "IR1", "VS1838B IR RX", left_pins=["VCC (+5V)", "OUT (38 kHz)", "GND"])
+    u3 = c.ic_block(390, 225, 195, 145, "U2", "ULN2003 DRIVER", left_pins=["5V / Vm", "IN1..IN4", "GND"], right_pins=["5-PIN JST"])
+    m1 = c.ic_block(665, 240, 145, 110, "M1", "28BYJ-48 STEP", left_pins=["5V + 4 COILS"])
+    c.polywire([u1["R:5V"], (275, u1["R:5V"][1]), (275, u2["L:VCC (+5V)"][1]), u2["L:VCC (+5V)"]], WIRE_PWR)
+    c.polywire([(275, u1["R:5V"][1]), (275, u3["L:5V / Vm"][1]), u3["L:5V / Vm"]], WIRE_PWR)
+    c.dot(275, u1["R:5V"][1], WIRE_PWR)
+    c.vcc(275, u1["R:5V"][1], "+5V")
+    c.polywire([u1["R:D3 (IR_PIN)"], (305, u1["R:D3 (IR_PIN)"][1]), (305, u2["L:OUT (38 kHz)"][1]), u2["L:OUT (38 kHz)"]], WIRE_SIG)
+    c.polywire([u1["R:D4..D7 (IN1..4)"], (330, u1["R:D4..D7 (IN1..4)"][1]), (330, u3["L:IN1..IN4"][1]), u3["L:IN1..IN4"]], WIRE_SIG)
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (355, u2["L:GND"][1]), (355, yg)], WIRE_GND)
+    c.polywire([u3["L:GND"], (355, u3["L:GND"][1])], WIRE_GND)
+    c.wire(xg, yg, 355, yg, WIRE_GND)
+    c.dot(355, u3["L:GND"][1], WIRE_GND)
+    c.dot(355, yg, WIRE_GND)
+    c.gnd(355, yg)
+    c.wire(*u3["R:5-PIN JST"], *m1["L:5V + 4 COILS"], WIRE_SIG)
+    c.note_box(40, 420, 502, 135, [
+        "Sketch: projects/11-ir-stepper (IRremote + built-in Stepper library).",
+        "IN1..IN4 connect to D4..D7; keyed 5-pin JST plug joins ULN2003 to 28BYJ-48.",
+        "Share common GND across Uno, VS1838B receiver, and ULN2003 driver.",
+    ])
+    c.save(os.path.join(OUT, "19-ir-stepper.png"))
+
+    # 20 - RFID RC522 + SG90 Servo (12-rfid-servo)
+    c = SchemCanvas("Kit 01-20 — RFID-RC522 (SPI) & SG90 Servo Lock", "3.3V RC522 (D10..D13, D8) | 5V SG90 Servo Signal on D9", "K1-20")
+    u1 = c.ic_block(45, 65, 175, 340, "U1", "ARDUINO UNO R3",
+                    right_pins=["3.3V", "D10 (SS)", "D13 (SCK)", "D11 (MOSI)", "D12 (MISO)", "D8 (RST)", "5V", "D9~ (SERVO)", "GND"])
+    u2 = c.ic_block(475, 65, 235, 225, "U2", "RFID-RC522 (3.3V!)",
+                    left_pins=["3.3V (NOT 5V!)", "SDA / SS", "SCK", "MOSI", "MISO", "RST", "GND"])
+    u3 = c.ic_block(475, 305, 235, 100, "M1", "SG90 MICRO SERVO",
+                    left_pins=["V+ (+5V Red)", "SIG (Orange)", "GND (Brown)"])
+    for up, mp, col, bx in [
+        ("3.3V", "3.3V (NOT 5V!)", WIRE_PWR, 285),
+        ("D10 (SS)", "SDA / SS", WIRE_SIG, 305),
+        ("D13 (SCK)", "SCK", WIRE_SIG, 320),
+        ("D11 (MOSI)", "MOSI", WIRE_SIG, 335),
+        ("D12 (MISO)", "MISO", WIRE_SIG, 350),
+        ("D8 (RST)", "RST", WIRE_SIG, 365),
+        ("5V", "V+ (+5V Red)", WIRE_PWR, 385),
+        ("D9~ (SERVO)", "SIG (Orange)", WIRE_SIG, 405),
+    ]:
+        x1, y1 = u1[f"R:{up}"]
+        x2, y2 = u2[f"L:{mp}"] if mp in [k[2:] for k in u2 if k.startswith("L:")] else u3[f"L:{mp}"]
+        c.polywire([(x1, y1), (bx, y1), (bx, y2), (x2, y2)], col)
+    c.dot(285, u1["R:3.3V"][1], WIRE_PWR)
+    c.vcc(285, u1["R:3.3V"][1], "+3.3V")
+    xg, yg = u1["R:GND"]
+    c.polywire([u2["L:GND"], (430, u2["L:GND"][1]), (430, yg)], WIRE_GND)
+    c.polywire([u3["L:GND (Brown)"], (430, u3["L:GND (Brown)"][1])], WIRE_GND)
+    c.wire(xg, yg, 430, yg, WIRE_GND)
+    c.dot(430, u3["L:GND (Brown)"][1], WIRE_GND)
+    c.dot(430, yg, WIRE_GND)
+    c.gnd(430, yg)
+    c.note_box(40, 425, 502, 130, [
+        "Sketch: projects/12-rfid-servo (MFRC522 + Servo libraries).",
+        "CRITICAL: Power RC522 ONLY from 3.3V — 5V on VCC permanently damages it!",
+        "SG90 servo uses 5V rail (external 5V recommended under load) and PWM on D9.",
+    ])
+    c.save(os.path.join(OUT, "20-rfid-servo.png"))
+
+
 def main() -> None:
     for lang in ("en", "pl"):
         build_component_schematics(lang)
         build_kit03_schematics(lang)
+    build_kit01_schematics()
 
     print(f"Component EN PNG: {len([f for f in os.listdir(COMP_PNG_EN) if f.endswith('.png')])} -> {COMP_PNG_EN}/")
     print(f"Component PL PNG: {len([f for f in os.listdir(COMP_PNG_PL) if f.endswith('.png')])} -> {COMP_PNG_PL}/")
+    print(f"Kit 01 EN PNG:    {len([f for f in os.listdir(KIT1_PNG_EN) if f.endswith('.png')])} -> {KIT1_PNG_EN}/")
     print(f"Kit 03 EN PNG:    {len([f for f in os.listdir(KIT3_PNG_EN) if f.endswith('.png')])} -> {KIT3_PNG_EN}/")
     print(f"Kit 03 PL PNG:    {len([f for f in os.listdir(KIT3_PNG_PL) if f.endswith('.png')])} -> {KIT3_PNG_PL}/")
 

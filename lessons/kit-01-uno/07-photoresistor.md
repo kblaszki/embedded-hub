@@ -27,6 +27,20 @@ Read ambient light with a photoresistor (LDR) module and use the value to contro
 - LDR voltage divider on module PCB
 - Mapping sensor value to number of lit LEDs
 
+## Wiring
+
+![Photoresistor LDR with 74HC595 light bar](images/wiring/07-photoresistor.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V → LDR → A0 → 10 kΩ → GND | Voltage divider | Bright → lower ADC |
+| D8 / D9 / D10 | 74HC595 DS / STCP / SHCP | Same as lesson 06 |
+| Q0..Q7 | 8× LED bar | Light meter display |
+
+## Electrical schematic
+
+![Electrical schematic — Photoresistor LDR with 74HC595 light bar](images/schematics/07-photoresistor.png)
+
 ## Libraries
 
 None.

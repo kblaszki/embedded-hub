@@ -27,6 +27,22 @@ Drive a 4-digit common-cathode 7-segment display through the 74HC595 to show and
 - Digit select via 595 outputs or direct pins
 - Segment patterns for numbers and limited letters
 
+## Wiring
+
+![74HC595 with 4-digit multiplexed 7-segment](images/wiring/09-74hc595-4digit-7seg.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D8 / D9 / D10 | 74HC595 DS / STCP / SHCP | Segments A..G, DP |
+| D2 | DIG1 cathode via 220 Ω | Active LOW multiplex |
+| D3 | DIG2 cathode via 220 Ω |  |
+| D4 | DIG3 cathode via 220 Ω |  |
+| D5 | DIG4 cathode via 220 Ω |  |
+
+## Electrical schematic
+
+![Electrical schematic — 74HC595 with 4-digit multiplexed 7-segment](images/schematics/09-74hc595-4digit-7seg.png)
+
 ## Libraries
 
 None.

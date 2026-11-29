@@ -26,6 +26,20 @@ Read temperature and relative humidity from a DHT11 module and display both valu
 - Humidity % and temperature °C
 - Minimum interval between reads (~2 s)
 
+## Wiring
+
+![DHT11 humidity/temp with I2C LCD](images/wiring/16-dht11-lcd.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | LCD + DHT11 power |  |
+| A4 / A5 | LCD SDA / SCL | I2C 0x27 |
+| D3 | DHT11 DATA | Module includes pull-up |
+
+## Electrical schematic
+
+![Electrical schematic — DHT11 humidity/temp with I2C LCD](images/schematics/16-dht11-lcd.png)
+
 ## Libraries
 
 - `DHT sensor library` (Adafruit or Rob Tillaart)

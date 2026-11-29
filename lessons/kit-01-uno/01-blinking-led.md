@@ -24,6 +24,19 @@ None — first lesson.
 - Built-in LED on pin 13 (`LED_BUILTIN`)
 - `delay()` for timing (blocking)
 
+## Wiring
+
+![Blinking built-in LED on Arduino Uno](images/wiring/01-blinking-led.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D13 (`LED_BUILTIN`) | Onboard L LED | No external wiring required |
+| (optional) D13 → 220 Ω → LED anode | External 5 mm LED | Cathode → GND |
+
+## Electrical schematic
+
+![Electrical schematic — Blinking built-in LED on Arduino Uno](images/schematics/01-blinking-led.png)
+
 ## Libraries
 
 None (Arduino core only).

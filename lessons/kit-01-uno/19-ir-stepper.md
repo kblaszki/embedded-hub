@@ -28,6 +28,20 @@ Decode IR remote button presses with a VS1838B receiver and control a 28BYJ-48 s
 - `IRremote` decode in `loop()`
 - `Stepper` library — steps per revolution, direction
 
+## Wiring
+
+![IR receiver with ULN2003 and 28BYJ-48 stepper](images/wiring/19-ir-stepper.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | IR RX + ULN2003 power | Common GND |
+| D3 | VS1838B IR OUT | 38 kHz receiver |
+| D4..D7 | ULN2003 IN1..IN4 | To 28BYJ-48 via 5-pin JST |
+
+## Electrical schematic
+
+![Electrical schematic — IR receiver with ULN2003 and 28BYJ-48 stepper](images/schematics/19-ir-stepper.png)
+
 ## Libraries
 
 - `IRremote` (use a pin-compatible fork for your Arduino core version)

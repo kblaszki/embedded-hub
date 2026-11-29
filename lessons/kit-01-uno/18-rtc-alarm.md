@@ -26,6 +26,20 @@ Set a time-based alarm with a DS1302 RTC module; turn on an LED when the program
 - DS1302 3-wire interface (CLK, DAT, RST)
 - Compare `hour:minute:second` to alarm target
 
+## Wiring
+
+![RTC module with alarm LED](images/wiring/18-rtc-alarm.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| 5V / GND | RTC module power | Fit CR2032 coin cell |
+| A4 / A5 | SDA / SCL (DS1307 sketch) | Kit DS1302 uses CLK/DAT/RST |
+| D13 | Alarm LED via 220 Ω |  |
+
+## Electrical schematic
+
+![Electrical schematic — RTC module with alarm LED](images/schematics/18-rtc-alarm.png)
+
 ## Libraries
 
 - DS1302 library (e.g. `Ds1302`, `virtuabotixRTC`, or `RTClib` depending on wiring)

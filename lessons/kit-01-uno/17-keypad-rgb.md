@@ -26,6 +26,20 @@ Build a simple door-lock UI: enter a passcode on a 4×4 membrane keypad; show su
 - Storing entered digits vs secret PIN
 - RGB feedback colors
 
+## Wiring
+
+![4x4 keypad with RGB door-lock indicator](images/wiring/17-keypad-rgb.jpg)
+
+| MCU / rail | Part | Notes |
+|------------|------|-------|
+| D4..D7 | Keypad rows R1..R4 |  |
+| D2, D3, D8, D12 | Keypad cols C1..C4 |  |
+| D9~ / D10~ / D11~ | RGB R/G/B via 220 Ω | Common cathode → GND |
+
+## Electrical schematic
+
+![Electrical schematic — 4x4 keypad with RGB door-lock indicator](images/schematics/17-keypad-rgb.png)
+
 ## Libraries
 
 - `Keypad` (Mark Stanley / Chris Young)
