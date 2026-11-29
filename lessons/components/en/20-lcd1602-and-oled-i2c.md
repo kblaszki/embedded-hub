@@ -61,6 +61,10 @@ Understand the **I2C 2-wire shared bus** (`A4 = SDA`, `A5 = SCL`), discover devi
 | `A4` (or `SDA`) | `SDA` | `SDA` | I2C Data |
 | `A5` (or `SCL`) | `SCL` | `SCL` | I2C Clock |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 20 — I2C Displays: LCD 1602 & OLED 128×32 (SSD1306)](../images/schematics/20-lcd1602-and-oled-i2c.png)
+
 ## Minimal sketch (auto-scans I2C + drives `lcd1602-i2c`)
 
 ```cpp

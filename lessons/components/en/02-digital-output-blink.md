@@ -64,6 +64,10 @@ No breadboard required. Upload and watch the LED next to pin 13.
 
 Do **not** drive the LED from `5V` in this lesson — the GPIO must be the source so the sketch controls on/off.
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 02 — Digital output blink](../images/schematics/02-digital-output-blink.png)
+
 ## Minimal sketch
 
 ```cpp

@@ -62,6 +62,10 @@ Zrozumieć działanie **dzielnika napięcia** (goły `photoresistor` + `resistor
 | `D8` | `220 Ω` → anoda LED → `GND` | Alarm wizualny |
 | `D9` | `buzzer-active` `+` → `GND` | Alarm dźwiękowy |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 21 — Czujniki światła (LDR), płomienia i dźwięku](../images/schematics/21-light-flame-and-sound-sensors.png)
+
 ## Minimalny szkic (obsługuje LDR, płomień ORAZ czujniki dźwięku!)
 
 ```cpp

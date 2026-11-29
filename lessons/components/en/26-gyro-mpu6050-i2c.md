@@ -59,6 +59,10 @@ Understand how a 6-axis MEMS IMU (`gyro-module`, GY-521 / MPU6050 class) measure
 | `GND` *(optional)* | `AD0` | Forces address `0x68` (default pull-down) |
 | `D8` | `220 Ω` → LED anode → `GND` | Lights when `|pitch| > 25°` or `|roll| > 25°` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 26 — 6-Axis IMU: MPU6050 Gyroscope & Accelerometer (I2C)](../images/schematics/26-gyro-mpu6050-i2c.png)
+
 ## Minimal sketch (zero external libraries — raw `Wire.h` MPU6050 tilt gauge)
 
 ```cpp

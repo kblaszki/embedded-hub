@@ -59,6 +59,10 @@ Tell active buzzers (`buzzer-active`) apart from passive buzzers (`buzzer-passiv
 | `GND` | Buzzer `GND` (`−`) | Shared ground |
 | `D2` (`INPUT_PULLUP`) | `pushbutton-tactile` → `GND` | Triggers beep / melody |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 14 — Active & Passive Buzzer Modules](../images/schematics/14-buzzers-active-and-passive.png)
+
 ## Minimal sketch (supports BOTH active and passive buzzers)
 
 ```cpp

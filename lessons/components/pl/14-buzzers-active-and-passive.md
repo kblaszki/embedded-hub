@@ -60,6 +60,10 @@ Odróżnić w kilka sekund buzzer aktywny (`buzzer-active`) od pasywnego (`buzze
 | `GND` | Buzzer `GND` (`−`) | Wspólna masa |
 | `D2` (`INPUT_PULLUP`) | `pushbutton-tactile` → `GND` | Wyzwala pisk / melodię |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 14 — Buzzery aktywne i pasywne](../images/schematics/14-buzzers-active-and-passive.png)
+
 ## Minimalny szkic (dla buzzera aktywnego i pasywnego)
 
 ```cpp

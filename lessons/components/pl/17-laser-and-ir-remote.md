@@ -63,6 +63,10 @@ Odczytywać przyciski pilota podczerwieni 38 kHz (`ir-remote` → `ir-receiver`)
 | `D9` | `laser-module` `S` | Włączanie lasera (możesz najpierw sprawdzić na zwykłej LED + 220 Ω!) |
 | `D3` *(opcja)* | `ir-transmitter` `S` | Opcjonalne nadawanie 38 kHz |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 17 — Moduł lasera 650 nm i zdalne sterowanie podczerwienią (IR)](../images/schematics/17-laser-and-ir-remote.png)
+
 ## Minimalny szkic (pilot IR dekoduje kody i przełącza laser)
 
 ```cpp

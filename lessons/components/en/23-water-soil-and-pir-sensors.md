@@ -64,6 +64,10 @@ Detects moving warm bodies (humans/pets) via infrared heat change across its Fre
 | `GND` | All sensors `GND` + LED cathode | Shared ground |
 | `D8` | `220 Ω` → LED anode → `GND` | Alert LED |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 23 — Water Level, Soil Moisture & PIR Motion Sensors](../images/schematics/23-water-soil-and-pir-sensors.png)
+
 ## Minimal sketch (anti-corrosion probe polling + PIR monitor)
 
 ```cpp

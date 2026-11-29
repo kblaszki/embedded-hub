@@ -67,6 +67,10 @@ Shines an IR/green LED into your fingertip and measures tiny blood-volume absorp
 | `A0` (`ADC`) | `pulse-sensor` `S` | Analog PPG heartbeat waveform |
 | `D8` (`OUTPUT`) | `220 Ω` → LED anode → `GND` | Lights when `< 20 cm` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 24 — Ultrasonic Distance (HC-SR04) & Optical Pulse Sensor](../images/schematics/24-ultrasonic-hcsr04-and-pulse.png)
+
 ## Minimal sketch (HC-SR04 distance + proximity LED + optional PPG pulse read)
 
 ```cpp

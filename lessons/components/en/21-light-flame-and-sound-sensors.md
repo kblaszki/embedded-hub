@@ -61,6 +61,10 @@ Understand how **voltage dividers** (bare `photoresistor` + `resistor-10k`) and 
 | `D8` | `220 Ω` → LED anode → `GND` | Visual alert |
 | `D9` | `buzzer-active` `+` → `GND` | Audible alert |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 21 — Light (LDR), Flame & Sound Sensors](../images/schematics/21-light-flame-and-sound-sensors.png)
+
 ## Minimal sketch (works for LDR divider, flame, AND clap/sound modules!)
 
 ```cpp

@@ -65,6 +65,10 @@ Zrozumieć, jak 2-osiowy joystick (`joystick-xy`) łączy dwa potencjometry 10 k
 | `D2` | `joystick-xy` `SW` | `INPUT_PULLUP` (active-LOW) |
 | `D8` | `220 Ω` → anoda LED (`+`) → `GND` | Świeci przy kliknięciu drążka |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 07 — Joystick 2-osiowy XY i moduł PS2](../images/schematics/07-joystick-xy-and-ps2-pad.png)
+
 ## Minimalny szkic
 
 ```cpp

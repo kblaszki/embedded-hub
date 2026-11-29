@@ -63,6 +63,10 @@ Wewnątrz niebieskiej kostki jest **cewka elektromagnesu (5 V, ~70–90 mA)**, k
 | Zasilanie `5V` *(bezpieczne demo)* | `relay-1ch` **`COM`** | Wejście pętli obciążenia |
 | `relay-1ch` **`NO`** | `220 Ω` → anoda LED (`+`) → `GND` | Świeci, gdy przekaźnik kliknie ON |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 15 — Przekaźnik 1-kanałowy z optoizolacją (5 V)](../images/schematics/15-relay-1ch-switching.png)
+
 ## Minimalny szkic (przełączanie przekaźnika przyciskiem)
 
 ```cpp

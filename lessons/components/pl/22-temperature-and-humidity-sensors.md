@@ -60,6 +60,10 @@ Porównać wszystkie **pięć** czujników temperatury i wilgotności z inwentar
 | `dht-temp-humidity` | `5V` | `GND` | `DATA` / `S` → **`D2`** | Pull-up na płytce 3-pin |
 | LED alarmowa (`led-5mm`) | — | Katoda → `GND` | **`D8`** → `220 Ω` → Anoda | Świeci, gdy `T > 28 °C` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 22 — Czujniki temperatury i wilgotności (NTC, LM35, DS18B20, DHT)](../images/schematics/22-temperature-and-humidity-sensors.png)
+
 ## Minimalny szkic (bez bibliotek: `lm35` na `A0` + LED przegrzania na `D8`)
 
 ```cpp

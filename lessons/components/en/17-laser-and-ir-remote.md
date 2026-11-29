@@ -62,6 +62,10 @@ Decode 38 kHz infrared remote control buttons (`ir-remote` → `ir-receiver`), u
 | `D9` | `laser-module` `S` | Laser ON/OFF (or test with LED + 220 Ω first!) |
 | `D3` *(optional)* | `ir-transmitter` `S` | Optional 38 kHz TX pin |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 17 — Laser Diode Module & IR Remote Control (TX / RX)](../images/schematics/17-laser-and-ir-remote.png)
+
 ## Minimal sketch (IR remote decodes & toggles laser)
 
 ```cpp

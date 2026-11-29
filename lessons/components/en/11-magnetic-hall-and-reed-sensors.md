@@ -61,6 +61,10 @@ Understand all six magnetic sensor modules in your inventory — fragile glass r
 | `A0` | Module `AO` (or `S` on 3-pin `hall-analog` board) | Analog field strength (`~512` at rest) |
 | `D9` (`~PWM`) | `220 Ω` → LED anode (`+`) → `GND` | Brightens with magnet strength / trigger |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 11 — Magnetic Sensors: Reed Switches & Hall Effect Modules](../images/schematics/11-magnetic-hall-and-reed-sensors.png)
+
 ## Minimal sketch (supports BOTH digital and linear Hall / reed modules)
 
 ```cpp

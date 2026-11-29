@@ -65,6 +65,10 @@ Wykrywa ruch ciepłych obiektów (ludzi/zwierząt) poprzez zmianę promieniowani
 | `GND` | `GND` wszystkich czujników + katoda LED | Wspólna masa |
 | `D8` | `220 Ω` → anoda LED → `GND` | Dioda alarmowa |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 23 — Czujniki poziomu wody, wilgotności gleby i ruchu PIR](../images/schematics/23-water-soil-and-pir-sensors.png)
+
 ## Minimalny szkic (odczyt antykorozyjny sondy + czujnik PIR)
 
 ```cpp

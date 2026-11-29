@@ -68,6 +68,10 @@ Understand every critical electrical and architectural difference between your 5
 | `GPIO34` *(input only)* | ADC1 analog input (`0–3.3 V` max) | Safe while Wi-Fi is active! |
 | *(5 V sensor output)* | `1 kΩ` → ESP32 GPIO → `2 kΩ` → `GND` | Steps 5 V signal safely to 3.3 V |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 30 — ESP32 DevKit (Wi-Fi / BLE & Strict 3.3 V Architecture)](../images/schematics/30-esp32-devkit-wireless.png)
+
 ## Minimal sketch (ESP32 standalone Wi-Fi AP Web Server → LED on `GPIO23`)
 
 > **Arduino IDE setup (once):** open *Preferences → Additional Boards Manager URLs*, add `https://espressif.github.io/arduino-esp32/package_esp32_index.json`, install **esp32 by Espressif Systems** in Boards Manager, and pick **ESP32 Dev Module**. *(If upload hangs at `Connecting...`, hold the `BOOT` button on the ESP32 for 1 second!)*

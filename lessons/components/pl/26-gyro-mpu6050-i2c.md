@@ -60,6 +60,10 @@ Zrozumieć, jak 6-osiowy czujnik MEMS IMU (`gyro-module`, klasa GY-521 / MPU6050
 | `GND` *(opcja)* | `AD0` | Wymusza adres `0x68` |
 | `D8` | `220 Ω` → anoda LED → `GND` | Świeci przy `|pitch| > 25°` lub `|roll| > 25°` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 26 — 6-osiowy żyroskop i akcelerometr MPU6050 (I2C)](../images/schematics/26-gyro-mpu6050-i2c.png)
+
 ## Minimalny szkic (bez bibliotek zewnętrznych — czyste `Wire.h`)
 
 ```cpp

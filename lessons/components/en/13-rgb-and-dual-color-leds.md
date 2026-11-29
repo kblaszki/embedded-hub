@@ -61,6 +61,10 @@ Understand all six multi-color and special LED parts in your inventory — discr
 | `D11` (`~PWM`) | `220 Ω` → **`B`** | Blue channel (`0–255`) |
 | `GND` | **Longest leg / `−`** | Common cathode (`5V` if Common Anode!) |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 13 — RGB LEDs, Dual-Color LEDs & Auto-Blinking LED](../images/schematics/13-rgb-and-dual-color-leds.png)
+
 ## Minimal sketch (color palette + smooth fade)
 
 ```cpp

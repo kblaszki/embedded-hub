@@ -68,6 +68,10 @@ W przeciwieństwie do 2-przewodowego I2C (adresowego), **SPI** używa 3 wspólny
 
 *(Pin `IRQ` w `rfid-rc522` zostaw niepodłączony. Dla pełnej ochrony logiki 3,3 V na 5 V Uno możesz wstawić dzielniki 1 kΩ/2 kΩ na `MOSI`/`SCK`/`CS`/`RST`.)*
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 27 — Czytnik RFID RC522 i moduł karty SD na magistrali SPI](../images/schematics/27-rfid-rc522-and-sd-card-spi.png)
+
 ## Minimalny szkic (czytnik UID RFID + kontrola dostępu)
 
 ```cpp

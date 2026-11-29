@@ -69,6 +69,10 @@ Poznać wszystkie kluczowe różnice elektryczne i architektoniczne między 5-wo
 | `GPIO34` *(tylko IN)* | Wejście analogowe ADC1 (maks. `3,3 V`) | Działa nawet przy włączonym Wi-Fi! |
 | *(Wyjście czujnika 5 V)* | `1 kΩ` → GPIO ESP32 → `2 kΩ` → `GND` | Bezpiecznie obniża 5 V do 3,3 V |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 30 — ESP32 DevKit (Wi-Fi / BLE i ścisłe zasady logiki 3,3 V)](../images/schematics/30-esp32-devkit-wireless.png)
+
 ## Minimalny szkic (serwer WWW na ESP32 Wi-Fi AP → LED na `GPIO23`)
 
 > **Konfiguracja Arduino IDE (raz):** w *Preferencje → Dodatkowe adresy URL menedżera płytek* dodaj `https://espressif.github.io/arduino-esp32/package_esp32_index.json`, zainstaluj **esp32 by Espressif Systems** w Boards Manager i wybierz **ESP32 Dev Module**. *(Jeśli wgrywanie stoi na `Connecting...`, przytrzymaj przycisk `BOOT` na ESP32 przez 1 sekundę!)*

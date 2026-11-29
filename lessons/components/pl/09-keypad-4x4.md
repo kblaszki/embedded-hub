@@ -55,6 +55,10 @@ Zrozumieć, jak pasywna klawiatura matrycowa 4×4 mieści 16 klawiszy na zaledwi
 | `D10` | `220 Ω` → zielona LED → `GND` | Dostęp przyznany |
 | `D11` | `220 Ω` → czerwona LED → `GND` | Błędny PIN |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 09 — Klawiatura matrycowa membranowa 4×4](../images/schematics/09-keypad-4x4.png)
+
 ## Minimalny szkic (zamek na 4-cyfrowy PIN)
 
 Zainstaluj bibliotekę **`Keypad`** (Mark Stanley, Alexander Brevig) w Menedżerze Bibliotek Arduino IDE.

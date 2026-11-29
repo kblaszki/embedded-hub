@@ -72,6 +72,10 @@ Wewnątrz układu są **dwa** 8-bitowe rejestry:
 | `GND` | Pin 8 (`GND`) **oraz** Pin 13 (`OE`) | Masa + włączenie wyjść |
 | *(Wyjścia)* | Pin 15 (`Q0`), Piny 1–7 (`Q1`–`Q7`) | Każde → `220 Ω` → anoda LED → `GND` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 16 — Rejestr przesuwny 74HC595 (3 piny → 8 wyjść)](../images/schematics/16-74hc595-shift-register.png)
+
 ## Minimalny szkic (wąż LED + licznik binarny 8-bit)
 
 ```cpp

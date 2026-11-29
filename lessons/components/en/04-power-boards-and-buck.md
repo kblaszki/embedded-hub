@@ -75,6 +75,10 @@ Example safe test circuit: power a breadboard LED from `breadboard-power` (or tu
 | `buck-mp1584` `OUT−` | Breadboard `−` rail **and** Uno `GND` | Mandatory common GND |
 | Breadboard `+` rail | `10 kΩ` → Uno `A0` → `10 kΩ` → `GND` | Safe 2:1 voltage monitor (reads up to 10 V safely!) |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 04 — Power Boards, Battery Packs & MP1584 Buck Converter](../images/schematics/04-power-boards-and-buck.png)
+
 ## Minimal sketch (Arduino Uno rail voltage monitor)
 
 ```cpp

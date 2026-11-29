@@ -64,6 +64,10 @@ Wewnątrz niebieskiej obudowy znajduje się silnik DC, przekładnia, potencjomet
 | `GND` | **Brązowy** (`GND`) | `−` (`GND`) | **Zewnętrzne `GND`** *(WSZYSTKO razem!)* |
 | *(Nie przeciążaj `5V` Uno!)* | **Czerwony** (`+5V`) | `+` (`5V`) | **Zewnętrzne `+5V`** |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 28 — Mikroserwo (SG90) i silnik krokowy (28BYJ-48 + ULN2003)](../images/schematics/28-servo-sg90-and-stepper-28byj48.png)
+
 ## Minimalny szkic (ruch `servo-sg90` + pół obrotu `28BYJ-48` w obie strony)
 
 ```cpp

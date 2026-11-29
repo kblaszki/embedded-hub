@@ -63,6 +63,10 @@ Rozpoznać układ na swoim `rtc-module` (**DS1302** 3-przewodowy vs **DS3231** I
 | `A4` / `A5` | *(nieużywane)* | `SDA` / `SCL` (I2C `0x68`) |
 | `D8` | `220 Ω` → LED alarmowa → `GND` | `220 Ω` → LED alarmowa → `GND` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 25 — Moduł zegara czasu rzeczywistego RTC (DS1302 / DS3231)](../images/schematics/25-rtc-clock-module.png)
+
 ## Minimalny szkic (DS1302 z `Rtc by Makuna` + LED co minutę)
 
 ```cpp

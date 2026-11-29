@@ -68,6 +68,10 @@ Mierzyć bezdotykowo odległość (`2–400 cm`) sonarem `ultrasonic-hcsr04` (za
 | `A0` (`ADC`) | `pulse-sensor` `S` | Analogowa fala tętna PPG |
 | `D8` (`OUTPUT`) | `220 Ω` → anoda LED → `GND` | Świeci, gdy `< 20 cm` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 24 — Czujnik ultradźwiękowy HC-SR04 i optyczny czujnik tętna](../images/schematics/24-ultrasonic-hcsr04-and-pulse.png)
+
 ## Minimalny szkic (odległość HC-SR04 + LED zbliżeniowa + odczyt PPG)
 
 ```cpp

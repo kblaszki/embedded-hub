@@ -63,6 +63,10 @@ A 5 V unipolar 4-coil stepper with a ~1:64 internal gearbox (~**2048 full steps 
 | `GND` | **Brown** (`GND`) | `−` (`GND`) | **External 5 V `GND`** *(ALL tied together!)* |
 | *(Do NOT overload Uno `5V`!)* | **Red** (`+5V`) | `+` (`5V`) | **External `+5V`** |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 28 — Micro Servo (SG90) & Stepper Motor (28BYJ-48 + ULN2003)](../images/schematics/28-servo-sg90-and-stepper-28byj48.png)
+
 ## Minimal sketch (sweeps `servo-sg90` + spins `28BYJ-48` half-turn CW/CCW)
 
 ```cpp

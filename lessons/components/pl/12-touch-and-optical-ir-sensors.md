@@ -59,6 +59,10 @@ Opanować cztery moduły z komparatorem LM393 — metalowy czujnik dotyku (`touc
 | `A0` *(opcjonalnie)* | Moduł `AO` (jeśli jest) | Surowy poziom analogowy (`0..1023`) |
 | `D8` | `220 Ω` → anoda LED (`+`) → `GND` | Świeci podczas wyzwolenia |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 12 — Czujnik dotyku, transoptor szczelinowy i czujniki odbiciowe IR](../images/schematics/12-touch-and-optical-ir-sensors.png)
+
 ## Minimalny szkic (wskaźnik wyzwolenia + licznik impulsów)
 
 ```cpp

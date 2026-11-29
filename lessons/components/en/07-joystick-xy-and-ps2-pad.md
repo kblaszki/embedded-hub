@@ -64,6 +64,10 @@ Understand how a 2-axis thumbstick (`joystick-xy`) combines two 10 kΩ potentiom
 | `D2` | `joystick-xy` `SW` | Use `INPUT_PULLUP` (active-LOW) |
 | `D8` | `220 Ω` → LED anode (`+`) → `GND` | Lights when stick is clicked |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 07 — 2-Axis XY Joystick & PS2 Controller Module](../images/schematics/07-joystick-xy-and-ps2-pad.png)
+
 ## Minimal sketch
 
 ```cpp

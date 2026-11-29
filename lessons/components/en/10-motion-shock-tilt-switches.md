@@ -62,6 +62,10 @@ Understand how five mechanical orientation/shock switch modules in your inventor
 | `D8` | `220 Ω` → LED anode (`+`) → `GND` | Latches ON for 2 s on trigger |
 | `D9` | `buzzer-active` `+` (and `−` → `GND`) | Optional 200 ms alert beep |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 10 — Tilt, Vibration, Knock, Impact & Magic Light Cup Sensors](../images/schematics/10-motion-shock-tilt-switches.png)
+
 ## Minimal sketch (interrupt-latched shock / tilt alarm)
 
 ```cpp

@@ -71,6 +71,10 @@ Styki mechaniczne „brzęczą” przez kilka milisekund przy wciśnięciu/puszc
 
 Przyciski taktowe często „przeskakują” przez rów breadboardu; sprawdź ciągłość metrem albo Serialem, jeśli coś nie gra.
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 03 — Przycisk z INPUT_PULLUP](../images/schematics/03-button-input-pullup.png)
+
 ## Minimalny szkic
 
 ```cpp

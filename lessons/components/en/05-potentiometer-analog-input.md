@@ -62,6 +62,10 @@ Inside a `potentiometer` is a curved resistive track (typically **10 kΩ**) betw
 | `D9` (`~PWM`) | `220 Ω` → LED anode (`+`) | Hardware PWM dimmer |
 | `GND` | LED cathode (`−`) | Common ground |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 05 — Potentiometer Analog Input (ADC & PWM Dimmer)](../images/schematics/05-potentiometer-analog-input.png)
+
 ## Minimal sketch
 
 ```cpp

@@ -62,6 +62,10 @@ Inside the blue plastic cube is an **electromagnet coil (5 V, ~70–90 mA)** tha
 | Load `5V` *(safe low-V demo)* | `relay-1ch` **`COM`** | Isolated switch feed |
 | `relay-1ch` **`NO`** | `220 Ω` → LED anode (`+`) → `GND` | Lights when relay clicks ON |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 15 — 1-Channel Opto-Isolated Relay Module](../images/schematics/15-relay-1ch-switching.png)
+
 ## Minimal sketch (button-toggled relay)
 
 ```cpp

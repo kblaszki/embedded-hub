@@ -64,6 +64,10 @@ Look at the display right-side up (decimal point `DP` at bottom-right):
 | `D9` | `220 Ω` → **`DP`** (dot) | Pin 5 |
 | `GND` | **`COM`** (Common Cathode) | Pin 3 & Pin 8 |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 18 — 7-Segment LED Displays (1-Digit & 4-Digit)](../images/schematics/18-seven-segment-displays.png)
+
 ## Minimal sketch (`0`–`9` counter on 1-digit display)
 
 ```cpp

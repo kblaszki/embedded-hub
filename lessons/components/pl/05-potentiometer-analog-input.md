@@ -63,6 +63,10 @@ Wewnątrz `potentiometer` znajduje się ścieżka oporowa (zwykle **10 kΩ**) mi
 | `D9` (`~PWM`) | `220 Ω` → anoda LED (`+`) | Ściemniacz PWM |
 | `GND` | Katoda LED (`−`) | Wspólna masa |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 05 — Potencjometr jako wejście analogowe (ADC i ściemniacz PWM)](../images/schematics/05-potentiometer-analog-input.png)
+
 ## Minimalny szkic
 
 ```cpp

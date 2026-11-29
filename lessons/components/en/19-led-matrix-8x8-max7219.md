@@ -56,6 +56,10 @@ Without a driver, 64 LEDs would require 16 Arduino pins, 8 resistors, and consta
 | `D10` (SS) | **`CS`** (or `LOAD`) | Chip Select / Latch |
 | `D13` (SCK) | **`CLK`** | Serial clock |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 19 — 8×8 LED Dot Matrix Module (MAX7219)](../images/schematics/19-led-matrix-8x8-max7219.png)
+
 ## Minimal sketch (animated heart & smiley face)
 
 ```cpp

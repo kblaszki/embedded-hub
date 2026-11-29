@@ -54,6 +54,10 @@ Understand how a passive 4×4 matrix keypad packs 16 buttons onto only 8 pins (4
 | `D10` | `220 Ω` → Green LED → `GND` | Access granted |
 | `D11` | `220 Ω` → Red LED → `GND` | Access denied |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 09 — 4×4 Matrix Membrane Keypad](../images/schematics/09-keypad-4x4.png)
+
 ## Minimal sketch (4-digit PIN lock)
 
 Install library **`Keypad`** (by Mark Stanley, Alexander Brevig) via Arduino IDE Library Manager.

@@ -71,6 +71,10 @@ The chip contains **two** 8-bit internal registers:
 | `GND` | Pin 8 (`GND`) **and** Pin 13 (`OE`) | Ground + enable outputs |
 | *(Outputs)* | Pin 15 (`Q0`), Pins 1–7 (`Q1`–`Q7`) | Each → `220 Ω` → LED anode → `GND` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 16 — 74HC595 8-Bit Shift Register (3 Pins → 8 Outputs)](../images/schematics/16-74hc595-shift-register.png)
+
 ## Minimal sketch (LED chaser + 8-bit binary counter)
 
 ```cpp

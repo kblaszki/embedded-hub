@@ -70,6 +70,10 @@ Mechanical contacts chatter for a few milliseconds when pressed/released. A sing
 
 Tactile buttons often span the breadboard trench; confirm continuity with a meter or by watching Serial if unsure.
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 03 — Button input with INPUT_PULLUP](../images/schematics/03-button-input-pullup.png)
+
 ## Minimal sketch
 
 ```cpp

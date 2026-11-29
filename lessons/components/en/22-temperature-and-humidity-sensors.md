@@ -59,6 +59,10 @@ Compare all **five** temperature/humidity sensors in your inventory across three
 | `dht-temp-humidity` | `5V` | `GND` | `DATA` / `S` → **`D2`** | Onboard pull-up on 3-pin PCB |
 | Alert LED (`led-5mm`) | — | Cathode → `GND` | **`D8`** → `220 Ω` → Anode | Lights when `T > 28 °C` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 22 — Temperature & Humidity Sensors (NTC, LM35, DS18B20, DHT)](../images/schematics/22-temperature-and-humidity-sensors.png)
+
 ## Minimal sketch (zero-library `lm35` on `A0` + `D8` overheat LED)
 
 ```cpp

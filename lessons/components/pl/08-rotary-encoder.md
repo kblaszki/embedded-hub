@@ -60,6 +60,10 @@ Zrozumieć, jak kwadraturowy enkoder obrotowy (`rotary-encoder`, klasa KY-040) w
 | `D4` | `SW` | Przycisk w gałce (`INPUT_PULLUP`) |
 | `D9` (`~PWM`) | `220 Ω` → anoda LED (`+`) → `GND` | Jasność skokowa `0..255` |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 08 — Enkoder obrotowy inkrementalny (CLK / DT / SW)](../images/schematics/08-rotary-encoder.png)
+
 ## Minimalny szkic
 
 ```cpp

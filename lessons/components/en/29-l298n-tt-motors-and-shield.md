@@ -69,6 +69,10 @@ Understand how the dual H-bridge **`l298n-motor-driver`** controls both **direct
 | *(Battery `+` 6–9 V)* | **`VMS` (`+12V`)** | Motor power supply |
 | *(Motors)* | `OUT1/2` = Left `gear-motor-tt`, `OUT3/4` = Right `gear-motor-tt` | Swap 2 motor wires if one side runs backwards |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 29 — L298N Motor Driver, TT Gear Motors & Sensor Shield V5](../images/schematics/29-l298n-tt-motors-and-shield.png)
+
 ## Minimal sketch (conflict-free Kit 03 bench test — wheels elevated!)
 
 ```cpp

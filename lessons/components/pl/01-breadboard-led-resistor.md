@@ -77,6 +77,10 @@ Rezystor **220 Ω** (`resistor-220`) to bezpieczny domyślny wybór z kitu. Bez 
 
 Kolejność może też być `5V → anoda LED → rezystor → GND`; obie kolejności szeregowe są OK. Rezystor zawsze w szeregu z LED.
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 01 — Płytka stykowa, LED i rezystor szeregowy](../images/schematics/01-breadboard-led-resistor.png)
+
 ## Minimalny szkic
 
 Bez firmware. Zostaw Uno bez programu (albo zignoruj to, co już jest wgrane). Liczy się tylko zasilanie USB + okablowanie `5V`/`GND`.

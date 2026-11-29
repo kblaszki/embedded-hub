@@ -70,6 +70,10 @@ Zrozumieć, jak dwukanałowy mostek H **`l298n-motor-driver`** steruje zarówno 
 | *(Bateria `+` 6–9 V)* | **`VMS` (`+12V`)** | Zasilanie silników |
 | *(Silniki)* | `OUT1/2` = Lewy `gear-motor-tt`, `OUT3/4` = Prawy | Zamień 2 przewody silnika, jeśli kręci się odwrotnie |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 29 — Sterownik L298N, silniki TT i nakładka Sensor Shield V5](../images/schematics/29-l298n-tt-motors-and-shield.png)
+
 ## Minimalny szkic (test na podniesionych kołach — mapa Kit 03)
 
 ```cpp

@@ -62,6 +62,10 @@ Identify which RTC chip is on your `rtc-module` (**DS1302** 3-wire vs **DS3231**
 | `A4` / `A5` | *(unused)* | `SDA` / `SCL` (I2C `0x68`) |
 | `D8` | `220 Ω` → Alarm LED → `GND` | `220 Ω` → Alarm LED → `GND` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 25 — Real-Time Clock (RTC) Module (DS1302 / DS3231)](../images/schematics/25-rtc-clock-module.png)
+
 ## Minimal sketch (DS1302 with `Rtc by Makuna` + 10-second chime LED)
 
 ```cpp

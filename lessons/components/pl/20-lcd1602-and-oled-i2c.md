@@ -62,6 +62,10 @@ Poznać 2-przewodową magistralę **I2C** (`A4 = SDA`, `A5 = SCL`), wykrywać ad
 | `A4` (lub `SDA`) | `SDA` | `SDA` | Dane I2C |
 | `A5` (lub `SCL`) | `SCL` | `SCL` | Zegar I2C |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 20 — Wyświetlacze I2C: LCD 1602 i OLED 128×32 (SSD1306)](../images/schematics/20-lcd1602-and-oled-i2c.png)
+
 ## Minimalny szkic (skaner I2C + licznik czasu na `lcd1602-i2c`)
 
 ```cpp

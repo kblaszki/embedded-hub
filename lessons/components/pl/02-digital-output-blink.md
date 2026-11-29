@@ -65,6 +65,10 @@ Breadboard niepotrzebny. Wgraj i obserwuj LED przy pinie 13.
 
 W tej lekcji **nie** zasilaj LED z `5V` — źródłem musi być GPIO, żeby szkic sterował wł./wył.
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 02 — Miganie wyjścia cyfrowego](../images/schematics/02-digital-output-blink.png)
+
 ## Minimalny szkic
 
 ```cpp

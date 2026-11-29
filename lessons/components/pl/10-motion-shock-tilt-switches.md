@@ -63,6 +63,10 @@ Poznać budowę pięciu mechanicznych czujników ruchu i wstrząsów z inwentarz
 | `D8` | `220 Ω` → anoda LED (`+`) → `GND` | Świeci 2 s po wykryciu |
 | `D9` | `buzzer-active` `+` (i `−` → `GND`) | Opcjonalny krótki sygnał 200 ms |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 10 — Czujniki przechyłu, wibracji, stuknięć, uderzeń i Magic Light Cup](../images/schematics/10-motion-shock-tilt-switches.png)
+
 ## Minimalny szkic (alarm wstrząsowy/przechyłu na przerwaniu)
 
 ```cpp

@@ -76,6 +76,10 @@ Przykładowy bezpieczny układ z Arduino Uno: zasil LED na breadboardzie z `brea
 | `buck-mp1584` `OUT−` | Szyna `−` breadboardu **oraz** Uno `GND` | Obowiązkowe wspólne GND |
 | Szyna `+` breadboardu | `10 kΩ` → Uno `A0` → `10 kΩ` → `GND` | Bezpieczny dzielnik 2:1 (mierzy do 10 V!) |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 04 — Moduły zasilania, koszyki baterii i przetwornica MP1584](../images/schematics/04-power-boards-and-buck.png)
+
 ## Minimalny szkic (monitor napięcia zewnętrznej szyny na Uno)
 
 ```cpp

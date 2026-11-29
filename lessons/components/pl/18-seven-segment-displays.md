@@ -65,6 +65,10 @@ Patrząc z przodu (kropka `DP` w prawym dolnym rogu):
 | `D9` | `220 Ω` → **`DP`** (kropka) | Pin 5 |
 | `GND` | **`COM`** (Wspólna Katoda) | Pin 3 i Pin 8 |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 18 — Wyświetlacze 7-segmentowe (1- i 4-cyfrowe)](../images/schematics/18-seven-segment-displays.png)
+
 ## Minimalny szkic (licznik `0`–`9` na wyświetlaczu 1-cyfrowym)
 
 ```cpp

@@ -58,6 +58,10 @@ Master four LM393-comparator digital/analog sensor modules — capacitive metal 
 | `A0` *(optional)* | Module `AO` (if present) | Raw analog level (`0..1023`) |
 | `D8` | `220 Ω` → LED anode (`+`) → `GND` | Lights while triggered |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 12 — Metal Touch, Optical Slot & IR Proximity/Line Sensors](../images/schematics/12-touch-and-optical-ir-sensors.png)
+
 ## Minimal sketch (trigger indicator + event counter)
 
 ```cpp

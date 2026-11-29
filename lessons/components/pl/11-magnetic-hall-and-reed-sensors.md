@@ -62,6 +62,10 @@ Poznać wszystkie sześć czujników magnetycznych z inwentarza — kruche szkla
 | `A0` | Moduł `AO` (lub `S` na 3-pinowym `hall-analog`) | Siła pola (`~512` bez magnesu) |
 | `D9` (`~PWM`) | `220 Ω` → anoda LED (`+`) → `GND` | Rozjaśnia się ze wzrostem pola |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 11 — Czujniki magnetyczne: kontaktrony i czujniki Halla](../images/schematics/11-magnetic-hall-and-reed-sensors.png)
+
 ## Minimalny szkic (obsługuje moduły cyfrowe i liniowe)
 
 ```cpp

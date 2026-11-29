@@ -62,6 +62,10 @@ Poznać wszystkie sześć wielokolorowych i specjalnych diod LED z inwentarza �
 | `D11` (`~PWM`) | `220 Ω` → **`B`** | Kanał niebieski (`0–255`) |
 | `GND` | **Najdłuższa nóżka / `−`** | Wspólna katoda (`5V` przy Wspólnej Anodzie!) |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 13 — Diody RGB, dwukolorowe i dioda samo-migająca](../images/schematics/13-rgb-and-dual-color-leds.png)
+
 ## Minimalny szkic (paleta kolorów PWM)
 
 ```cpp

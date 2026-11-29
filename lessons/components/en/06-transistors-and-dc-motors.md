@@ -69,6 +69,10 @@ Both are TO-92 bipolar transistors rated up to ~500–700 mA collector current (
 | External `5V` (`breadboard-power`) | Motor / Fan `+` wire | Avoids USB reset on motor startup |
 | (Optional) `potentiometer` wiper | Uno `A0` (`5V` and `GND` on outer pins) | Manual fan speed knob |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 06 — NPN/PNP Transistors (S8050/S8550), DC Motor 130 & Small Fan](../images/schematics/06-transistors-and-dc-motors.png)
+
 ## Minimal sketch (PWM ramp or potentiometer fan speed)
 
 ```cpp

@@ -67,6 +67,10 @@ Unlike 2-wire I2C (address-based), **SPI** uses 3 shared clock/data wires plus *
 
 *(Note: leave `IRQ` on `rfid-rc522` unconnected. For production reliability on 5 V Uno, 1 kΩ/2 kΩ voltage dividers on Uno→RC522 `MOSI`/`SCK`/`CS`/`RST` keep data pins at 3.3 V too.)*
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 27 — RFID RC522 & SD Card Modules on the SPI Bus](../images/schematics/27-rfid-rc522-and-sd-card-spi.png)
+
 ## Minimal sketch (RFID UID reader + Authorized card check)
 
 ```cpp

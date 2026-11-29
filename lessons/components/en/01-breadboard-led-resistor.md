@@ -76,6 +76,10 @@ A **220 Ω** resistor (`resistor-220`) is a safe kit default. Without a resistor
 
 Order can also be `5V → LED anode → resistor → GND`; either series order is fine. Keep the resistor in series with the LED.
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 01 — Breadboard, LED, and series resistor](../images/schematics/01-breadboard-led-resistor.png)
+
 ## Minimal sketch
 
 No firmware. Leave the Uno unprogrammed (or ignore whatever sketch is already on it). Only USB power + `5V`/`GND` wiring matters.

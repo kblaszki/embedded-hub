@@ -59,6 +59,10 @@ Understand how a quadrature rotary encoder (`rotary-encoder`, KY-040 class) dete
 | `D4` | `SW` | Push button (`INPUT_PULLUP`) |
 | `D9` (`~PWM`) | `220 Ω` → LED anode (`+`) → `GND` | Brightness stepped `0..255` |
 
+## Electrical schematic
+
+![Electrical schematic — Lesson 08 — Incremental Rotary Encoder (CLK / DT / SW)](../images/schematics/08-rotary-encoder.png)
+
 ## Minimal sketch
 
 ```cpp

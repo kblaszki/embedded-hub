@@ -70,6 +70,10 @@ Oba to tranzystory bipolarne w obudowie TO-92 o prądzie kolektora do ~500–700
 | Zewnętrzne `5V` (`breadboard-power`) | Przewód `+` silnika / wiatraka | Chroni USB przed resetem przy starcie |
 | (Opcjonalnie) ślizgacz `potentiometer` | Uno `A0` (`5V` i `GND` na skrajnych) | Ręczna regulacja obrotów |
 
+## Schemat ideowy
+
+![Schemat ideowy — Lekcja 06 — Tranzystory NPN/PNP (S8050/S8550), silnik DC 130 i wiatrak](../images/schematics/06-transistors-and-dc-motors.png)
+
 ## Minimalny szkic (płynne rozpędzanie PWM)
 
 ```cpp
