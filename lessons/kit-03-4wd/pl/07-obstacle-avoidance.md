@@ -27,7 +27,7 @@ Kompletny pojazd złożony w Lekcjach 01–06:
 
 ![Tryby autonomiczne: omijanie przeszkód i śledzenie linii](../images/kit-03-4wd-autonomy-scenarios.jpg)
 
-![Geometria skanowania z góry oraz pętla decyzyjna](../images/07-obstacle-avoidance-scan.svg)
+![Geometria skanowania z góry oraz pętla decyzyjna](../images/pl/07-obstacle-avoidance-scan.svg)
 
 ### Maszyna stanów (Sense → Decide → Act)
 
@@ -63,7 +63,7 @@ stateDiagram-v2
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 07 — Autonomiczne omijanie przeszkód](../images/schematics/07-obstacle-avoidance-schematic.png)
+![Schemat ideowy — Lekcja 07 — Autonomiczne omijanie przeszkód](../images/schematics/pl/07-obstacle-avoidance-schematic.png)
 
 ## Kompletny szkic omijania przeszkód
 

@@ -43,7 +43,7 @@ Wewnątrz żółtej obudowy siedzi mały **silnik szczotkowy DC klasy 130** (ok.
 ### 2. Podwójny mostek H L298N (`l298n-motor-driver`)
 Układ L298N zawiera **dwa niezależne mostki H** (Kanał A = `OUT1/OUT2`, Kanał B = `OUT3/OUT4`), osiem diod zabezpieczających przed przepięciami z cewek silnika oraz wbudowany stabilizator 5 V (78M05).
 
-![Pinout L298N, schemat połączeń, budowa mostka H i tabela prawdy](../images/02-l298n-hbridge-wiring.svg)
+![Pinout L298N, schemat połączeń, budowa mostka H i tabela prawdy](../images/pl/02-l298n-hbridge-wiring.svg)
 
 #### Dlaczego nazywa się „mostkiem H”?
 Cztery klucze tranzystorowe (`S1–S4`) tworzą kształt litery **H**, a silnik jest włączony w poprzeczce:
@@ -113,7 +113,7 @@ flowchart LR
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 02 — Silniki TT i sterownik L298N (podwójny mostek H)](../images/schematics/02-l298n-schematic.png)
+![Schemat ideowy — Lekcja 02 — Silniki TT i sterownik L298N (podwójny mostek H)](../images/schematics/pl/02-l298n-schematic.png)
 
 ## Szkic testowy na podstawce (koła w powietrzu!)
 

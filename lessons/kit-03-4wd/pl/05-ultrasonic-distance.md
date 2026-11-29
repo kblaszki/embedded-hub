@@ -29,7 +29,7 @@ Zrozumieć fizykę i przebiegi czasowe echolokacji w czujniku HC-SR04, czysto po
 
 Dwa srebrne cylindry to przetworniki piezoelektryczne: **`T`** (Nadajnik) działa jak głośnik ultradźwiękowy o częstotliwości **40 kHz** (niesłyszalnej dla człowieka), a **`R`** (Odbiornik) to mikrofon dostrojony do 40 kHz.
 
-![Przebieg czasowy HC-SR04, stożek 15 stopni i pułapki odbić](../images/05-hcsr04-timing-cone.svg)
+![Przebieg czasowy HC-SR04, stożek 15 stopni i pułapki odbić](../images/pl/05-hcsr04-timing-cone.svg)
 
 ### Przebieg jednego pomiaru krok po kroku
 1. Arduino wystawia na `TRIG` (`D10`) stan **`HIGH` na 10 µs**, a potem wraca na `LOW`.
@@ -74,7 +74,7 @@ W tym teście zostaw koszyk 4×AA **wyłączony** — kabel USB w zupełności w
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 05 — Czujnik ultradźwiękowy HC-SR04](../images/schematics/05-ultrasonic-schematic.png)
+![Schemat ideowy — Lekcja 05 — Czujnik ultradźwiękowy HC-SR04](../images/schematics/pl/05-ultrasonic-schematic.png)
 
 ## Szkic testowy z filtrem medianowym (mediana z 3 pomiarów)
 

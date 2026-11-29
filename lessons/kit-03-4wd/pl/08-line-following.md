@@ -34,7 +34,7 @@ Każdy moduł `line-tracker-module` ma z przodu **głowicę optyczną klasy TCRT
 2. **Nad matową czarną taśmą:** ciemny kolor pochłania większość podczerwieni → odbicie jest słabe → komparator przerzuca `DO` w przeciwny stan logiczny!
 3. **Niebieski potencjometr:** ustawia próg napięcia odniesienia dla komparatora LM393 — obracając nim, dokładnie ustawiasz granicę między „jasną podłogą” a „czarną linią”.
 
-![Fizyka odbicia IR, rozstaw 3 czujników i tabela sterowania](../images/08-ir-line-sensors-logic.svg)
+![Fizyka odbicia IR, rozstaw 3 czujników i tabela sterowania](../images/pl/08-ir-line-sensors-logic.svg)
 
 ### Parametry elektryczne i wejścia/wyjścia
 
@@ -71,7 +71,7 @@ flowchart LR
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 08 — Śledzenie linii (3× czujnik odbiciowy IR)](../images/schematics/08-line-following-schematic.png)
+![Schemat ideowy — Lekcja 08 — Śledzenie linii (3× czujnik odbiciowy IR)](../images/schematics/pl/08-line-following-schematic.png)
 
 ## Krok 1: Kalibracja PRZED włączeniem silników!
 

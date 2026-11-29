@@ -37,7 +37,7 @@ Złożyć dwie akrylowe płyty podwozia, cztery silniki z przekładnią TT, uchw
 
 ![Rozstrzelony widok warstw mechanicznych robota 4WD](../images/kit-03-4wd-exploded-layers.jpg)
 
-![Plan rozmieszczenia elementów: dolny vs górny pokład](../images/01-chassis-layout.svg)
+![Plan rozmieszczenia elementów: dolny vs górny pokład](../images/pl/01-chassis-layout.svg)
 
 ## Na co uważać przy montażu mechanicznym
 
@@ -69,7 +69,7 @@ Złożyć dwie akrylowe płyty podwozia, cztery silniki z przekładnią TT, uchw
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 01 — Montaż mechaniczny podwozia 4WD](../images/schematics/01-chassis-motors-schematic.png)
+![Schemat ideowy — Lekcja 01 — Montaż mechaniczny podwozia 4WD](../images/schematics/pl/01-chassis-motors-schematic.png)
 
 ## Częste błędy
 

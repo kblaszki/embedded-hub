@@ -32,7 +32,7 @@ W przeciwieństwie do zwykłego silnika DC, który kręci się w kółko, serwo 
 2. **Potencjometr** sprzężony z wałem wyjściowym, który na bieżąco mierzy rzeczywisty kąt obrotu.
 3. **Układ sterujący**, który porównuje szerokość impulsu z Arduino z pozycją potencjometru i kręci silnikiem dotąd, aż błąd spadnie do zera.
 
-![Sygnał 50 Hz PWM dla serwa SG90 i geometria skanowania głowicy](../images/06-sg90-pan-pwm-geometry.svg)
+![Sygnał 50 Hz PWM dla serwa SG90 i geometria skanowania głowicy](../images/pl/06-sg90-pan-pwm-geometry.svg)
 
 ### PWM dla serwa vs PWM dla silników (nie myl ich!)
 - **PWM silników (`analogWrite` na `D5`/`D6`):** ~980 Hz; *procent wypełnienia* (0–100%) decyduje o prędkości.
@@ -74,7 +74,7 @@ Czujnik HC-SR04 zostaje podłączony tak jak w Lekcji 05 (`TRIG` = `D10`, `ECHO`
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 06 — Serwo SG90 i głowica skanująca (pan)](../images/schematics/06-servo-pan-schematic.png)
+![Schemat ideowy — Lekcja 06 — Serwo SG90 i głowica skanująca (pan)](../images/schematics/pl/06-servo-pan-schematic.png)
 
 ## Krok 1 (KRYTYCZNY): Wycentruj serwo na 90° ZANIM przykręcisz orczyk!
 

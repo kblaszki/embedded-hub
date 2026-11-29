@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 20px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #475569; }
+      .hdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .txt { font: 500 12px Inter, system-ui, sans-serif; fill: #334155; }
+      .mono { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.8; rx: 10; }
+      .warn { fill: #fffbeb; stroke: #d97706; stroke-width: 1.8; rx: 8; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="948" height="568" rx="14" class="bg" />
+  <text x="28" y="38" class="title">Lekcja 08 — Śledzenie linii IR (3x moduły TCRT5000 + LM393)</text>
+  <text x="28" y="58" class="sub">Połączenia: Lewy -&gt; A0, Środkowy -&gt; A1, Prawy -&gt; A2 (VCC -&gt; 5V, GND -&gt; G). Montaż ~5-12 mm nad podłogą.</text>
+
+  
+  <rect x="28" y="84" width="446" height="240" class="card" />
+  <text x="48" y="110" class="hdr">Jak działa odbicie IR i komparator LM393</text>
+
+  
+  <rect x="52" y="134" width="176" height="36" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.8" rx="4" />
+  <text x="72" y="157" class="mono" fill="#ffffff">Dioda IR | Fototranzystor</text>
+  <line x1="94" y1="170" x2="138" y2="246" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="138" y1="246" x2="184" y2="170" stroke="#16a34a" stroke-width="2.5" />
+  <rect x="52" y="246" width="176" height="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="80" y="260" class="mono">JASNA PODŁOGA</text>
+  <text x="54" y="286" class="txt">Silne odbicie -&gt; odbiornik przewodzi</text>
+  <text x="54" y="304" class="mono" fill="#16a34a">Zwykle DO = LOW (LED ŚWIECI)*</text>
+
+  
+  <rect x="258" y="134" width="188" height="36" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.8" rx="4" />
+  <text x="282" y="157" class="mono" fill="#ffffff">Dioda IR | Fototranzystor</text>
+  <line x1="302" y1="170" x2="348" y2="246" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="348" y1="246" x2="380" y2="206" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3" />
+  <rect x="258" y="246" width="188" height="18" fill="#0f172a" stroke="#0f172a" />
+  <text x="292" y="260" class="mono" fill="#ffffff">CZARNA TAŚMA</text>
+  <text x="260" y="286" class="txt">IR pochłonięte -&gt; słaby sygnał</text>
+  <text x="260" y="304" class="mono" fill="#dc2626">Zwykle DO = HIGH (LED ZGASZ.)*</text>
+
+  
+  <rect x="494" y="84" width="438" height="240" class="card" />
+  <text x="512" y="110" class="hdr">Rozstaw czujników vs szerokość taśmy (18-25 mm)</text>
+
+  
+  <rect x="524" y="130" width="378" height="148" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" rx="6" />
+  
+  <path d="M 713 130 L 713 278" stroke="#0f172a" stroke-width="34" />
+  
+  <rect x="634" y="188" width="34" height="28" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8" rx="4" />
+  <text x="646" y="207" class="mono" fill="#fff">L</text>
+  <rect x="696" y="188" width="34" height="28" fill="#16a34a" stroke="#14532d" stroke-width="1.8" rx="4" />
+  <text x="708" y="207" class="mono" fill="#fff">C</text>
+  <rect x="758" y="188" width="34" height="28" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8" rx="4" />
+  <text x="770" y="207" class="mono" fill="#fff">R</text>
+  
+  <text x="636" y="234" class="mono">A0</text>
+  <text x="704" y="234" class="mono">A1</text>
+  <text x="768" y="234" class="mono">A2</text>
+  <text x="524" y="304" class="txt">Środkowy nad taśmą, a L i P tuż poza nią -&gt; czysty stan wycentrowany 0-1-0!</text>
+
+  
+  <rect x="28" y="344" width="540" height="212" class="card" />
+  <text x="48" y="370" class="hdr">Logika sterowania 3 czujnikami (1 = czarna linia, 0 = tło)</text>
+  <text x="48" y="396" class="mono">L  Ś  P  | Sytuacja             | Akcja PWM (Lewa / Prawa)</text>
+  <line x1="44" y1="404" x2="548" y2="404" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="48" y="424" class="mono" fill="#16a34a">0  1  0  | Na środku linii      | Prosto    (L=165, P=165)</text>
+  <text x="48" y="446" class="mono" fill="#2563eb">1  1  0  | Znosi w prawo        | Lekko L   (L=95,  P=170)</text>
+  <text x="48" y="468" class="mono" fill="#2563eb">1  0  0  | Ostry zakręt w lewo  | Ostro L   (L=-130, P=170)</text>
+  <text x="48" y="490" class="mono" fill="#ea580c">0  1  1  | Znosi w lewo         | Lekko P   (L=170, P=95)</text>
+  <text x="48" y="512" class="mono" fill="#ea580c">0  0  1  | Ostry zakręt w prawo | Ostro P   (L=170, P=-130)</text>
+  <text x="48" y="534" class="mono" fill="#dc2626">0  0  0  | Zgubiono linię       | Szukaj wg lastDir, lub STOP</text>
+  <text x="48" y="550" class="mono" fill="#64748b">1  1  1  | Skrzyż. / podnies.   | Wolno prosto lub STOP</text>
+
+  
+  <rect x="588" y="344" width="344" height="212" class="warn" />
+  <text x="606" y="370" class="hdr" fill="#92400e">Checklista kalibracji</text>
+  <text x="606" y="396" class="txt">* Polaryzacja zależy od wersji płytki! Sprawdź</text>
+  <text x="606" y="414" class="txt">w Serial Monitorze i ustaw LINE_IS_HIGH.</text>
+  <text x="606" y="440" class="txt">1. Kręć niebieskim potencjometrem, aż LED pewnie</text>
+  <text x="606" y="458" class="txt">zmienia stan między podłogą a matową czarną taśmą.</text>
+  <text x="606" y="484" class="txt">2. Unikaj ostrego słońca (oślepia czujniki IR!).</text>
+  <text x="606" y="506" class="txt">3. Błyszcząca taśma odbija IR — wybierz matową</text>
+  <text x="606" y="524" class="txt">czarną taśmę izolacyjną (szer. ~20 mm).</text>
+</svg>

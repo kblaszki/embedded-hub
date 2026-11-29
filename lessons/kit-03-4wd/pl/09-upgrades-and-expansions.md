@@ -14,7 +14,7 @@ Wyjść poza możliwości bazowego zestawu 4WD z AliExpress, dokładając konkre
 
 ## Mapa ulepszeń (wszystkie części obecne w `inventory/parts.yaml`)
 
-![Mapa rozbudowy pojazdu 4WD z wykorzystaniem posiadanych części](../images/09-upgrade-architecture.svg)
+![Mapa rozbudowy pojazdu 4WD z wykorzystaniem posiadanych części](../images/pl/09-upgrade-architecture.svg)
 
 | Priorytet | Ulepszenie | Posiadane `parts.yaml` id | Używane piny | Jaki problem rozwiązuje |
 |-----------|------------|---------------------------|--------------|-------------------------|
@@ -125,7 +125,7 @@ Chcesz sterować pojazdem ze strony WWW na telefonie? Masz dwie czyste drogi z p
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 09 — Rozbudowa i ulepszenia pojazdu (z części, które już masz!)](../images/schematics/09-esp32-upgrade-schematic.png)
+![Schemat ideowy — Lekcja 09 — Rozbudowa i ulepszenia pojazdu (z części, które już masz!)](../images/schematics/pl/09-esp32-upgrade-schematic.png)
 
 ## Co dalej w tym repozytorium?
 

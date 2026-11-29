@@ -34,7 +34,7 @@ Samo Arduino Uno R3 ma tylko **jeden** pin `5V` i **trzy** piny `GND` — bardzo
 - **`V` (VCC / +5 V — zwykle czerwony lub środkowy rząd):** wspólna szyna zasilania czujników i serw.
 - **`G` (Ground — zwykle czarny lub dolny rząd):** wspólna masa połączona z `GND` Uno.
 
-![Mapa złączy Arduino Sensor Shield V5.0 i przydział pinów kursu](../images/03-sensor-shield-v5-map.svg)
+![Mapa złączy Arduino Sensor Shield V5.0 i przydział pinów kursu](../images/pl/03-sensor-shield-v5-map.svg)
 
 ### Przewodnik po wszystkich blokach na płytce
 
@@ -91,7 +91,7 @@ flowchart LR
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 03 — Nakładka Arduino Sensor Shield V5.0](../images/schematics/03-sensor-shield-schematic.png)
+![Schemat ideowy — Lekcja 03 — Nakładka Arduino Sensor Shield V5.0](../images/schematics/pl/03-sensor-shield-schematic.png)
 
 ## Szkic testowy
 

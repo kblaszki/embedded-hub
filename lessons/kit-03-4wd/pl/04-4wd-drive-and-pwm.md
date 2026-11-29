@@ -33,7 +33,7 @@ Twój robot ma cztery sztywno zamocowane koła, bez drążków kierowniczych. Sk
 - **Obrót w miejscu (Pivot):** lewa strona kręci do tyłu, a prawa do przodu (obrót w lewo) — lub odwrotnie. Ponieważ opony 4WD lekko ślizgają się bokiem po podłodze, obrót w miejscu wymaga **większego momentu** (wyższego PWM) niż jazda prosto!
 - **Płynny łuk (wymaga PWM!):** obie strony jadą do przodu, ale jedna wolniej od drugiej (np. Lewa = 200, Prawa = 110 → łagodny zakręt w prawo). To absolutna podstawa płynnego śledzenia linii w Lekcji 08!
 
-![Sterowanie różnicowe oraz przebiegi PWM na ENA/ENB](../images/04-differential-steering-pwm.svg)
+![Sterowanie różnicowe oraz przebiegi PWM na ENA/ENB](../images/pl/04-differential-steering-pwm.svg)
 
 ### 2. Jak PWM (`analogWrite`) zmienia prędkość silnika
 Piny Arduino są cyfrowe — potrafią wystawić tylko **0 V (`LOW`)** lub **5 V (`HIGH`)**, nigdy „2,5 V”. Aby zwolnić silnik DC, funkcja `analogWrite(pin, wartość)` (`0`–`255`) bardzo szybko przełącza `ENA`/`ENB` z częstotliwością **~980 Hz** (na pinach Timer0 `D5` i `D6`):
@@ -69,7 +69,7 @@ Arduino Uno ma 6 pinów PWM rozdzielonych na 3 timery sprzętowe:
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 04 — Jazda 4WD i sterowanie prędkością PWM](../images/schematics/04-drive-pwm-schematic.png)
+![Schemat ideowy — Lekcja 04 — Jazda 4WD i sterowanie prędkością PWM](../images/schematics/pl/04-drive-pwm-schematic.png)
 
 ## Kompletny szkic jazdy 4WD z PWM
 

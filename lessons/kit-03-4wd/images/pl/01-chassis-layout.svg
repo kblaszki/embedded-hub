@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 20px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #475569; }
+      .hdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .txt { font: 500 12px Inter, system-ui, sans-serif; fill: #334155; }
+      .mono { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .deck { fill: #e0f2fe; fill-opacity: 0.65; stroke: #0284c7; stroke-width: 2; rx: 14; }
+      .motor { fill: #facc15; stroke: #a16207; stroke-width: 2; rx: 4; }
+      .wheel { fill: #1e293b; stroke: #0f172a; stroke-width: 2; rx: 6; }
+      .rim { fill: #eab308; }
+      .l298 { fill: #ef4444; stroke: #991b1b; stroke-width: 2; rx: 5; }
+      .uno { fill: #2563eb; stroke: #1e3a8a; stroke-width: 2; rx: 5; }
+      .batt { fill: #334155; stroke: #0f172a; stroke-width: 2; rx: 5; }
+      .standoff { fill: #d97706; stroke: #78350f; stroke-width: 1.5; }
+      .ir { fill: #0ea5e9; stroke: #0369a1; stroke-width: 1.5; rx: 3; }
+      .note { fill: #fffbeb; stroke: #d97706; stroke-width: 1.8; rx: 8; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="948" height="548" rx="14" class="bg" />
+  <text x="28" y="38" class="title">Lekcja 01 — Rozmieszczenie mechaniczne 4WD (Dolna vs Górna płyta)</text>
+  <text x="28" y="58" class="sub">Widok z góry: trzymaj ciężkie elementy blisko środka, prowadź przewody L/P osobno.</text>
+
+  
+  <text x="150" y="92" class="hdr">DOLNA PŁYTA (Silniki + L298N + IR)</text>
+  <text x="228" y="112" class="mono" fill="#0284c7">^ PRZÓD ^</text>
+
+  
+  <rect x="82" y="150" width="34" height="82" class="wheel" />
+  <rect x="92" y="164" width="14" height="54" class="rim" />
+  <rect x="404" y="150" width="34" height="82" class="wheel" />
+  <rect x="414" y="164" width="14" height="54" class="rim" />
+  <rect x="82" y="308" width="34" height="82" class="wheel" />
+  <rect x="92" y="322" width="14" height="54" class="rim" />
+  <rect x="404" y="308" width="34" height="82" class="wheel" />
+  <rect x="414" y="322" width="14" height="54" class="rim" />
+
+  
+  <rect x="132" y="124" width="256" height="296" class="deck" />
+
+  
+  <rect x="142" y="165" width="76" height="46" class="motor" />
+  <text x="150" y="192" class="mono">LP TT</text>
+  <rect x="302" y="165" width="76" height="46" class="motor" />
+  <text x="310" y="192" class="mono">PP TT</text>
+  <rect x="142" y="323" width="76" height="46" class="motor" />
+  <text x="150" y="350" class="mono">LT TT</text>
+  <rect x="302" y="323" width="76" height="46" class="motor" />
+  <text x="310" y="350" class="mono">PT TT</text>
+
+  
+  <line x1="116" y1="188" x2="142" y2="188" stroke="#475569" stroke-width="5" />
+  <line x1="378" y1="188" x2="404" y2="188" stroke="#475569" stroke-width="5" />
+  <line x1="116" y1="346" x2="142" y2="346" stroke="#475569" stroke-width="5" />
+  <line x1="378" y1="346" x2="404" y2="346" stroke="#475569" stroke-width="5" />
+
+  
+  <rect x="176" y="128" width="32" height="22" class="ir" />
+  <text x="184" y="143" class="mono" fill="#fff">L</text>
+  <rect x="244" y="128" width="32" height="22" class="ir" />
+  <text x="252" y="143" class="mono" fill="#fff">C</text>
+  <rect x="312" y="128" width="32" height="22" class="ir" />
+  <text x="320" y="143" class="mono" fill="#fff">R</text>
+
+  
+  <rect x="218" y="226" width="84" height="84" class="l298" />
+  <rect x="242" y="236" width="36" height="26" fill="#1e293b" />
+  <text x="233" y="286" class="mono" fill="#ffffff">L298N</text>
+  <text x="228" y="302" class="txt" fill="#fee2e2">Środek</text>
+
+  
+  <circle cx="152" cy="144" r="7" class="standoff" />
+  <circle cx="368" cy="144" r="7" class="standoff" />
+  <circle cx="152" cy="272" r="7" class="standoff" />
+  <circle cx="368" cy="272" r="7" class="standoff" />
+  <circle cx="152" cy="402" r="7" class="standoff" />
+  <circle cx="368" cy="402" r="7" class="standoff" />
+
+  
+  <path d="M 180 211 L 180 268 L 218 268" stroke="#dc2626" stroke-width="2.5" fill="none" />
+  <path d="M 180 323 L 180 268" stroke="#dc2626" stroke-width="2.5" fill="none" />
+  <text x="135" y="255" class="mono" fill="#dc2626">CH-A</text>
+  <path d="M 340 211 L 340 268 L 302 268" stroke="#16a34a" stroke-width="2.5" fill="none" />
+  <path d="M 340 323 L 340 268" stroke="#16a34a" stroke-width="2.5" fill="none" />
+  <text x="342" y="255" class="mono" fill="#16a34a">CH-B</text>
+
+  
+  <text x="585" y="92" class="hdr">GÓRNA PŁYTA (Uno + Shield + Głowica + Baterie)</text>
+  <text x="698" y="112" class="mono" fill="#0284c7">^ PRZÓD ^</text>
+
+  <rect x="602" y="124" width="256" height="296" class="deck" />
+
+  
+  <rect x="688" y="132" width="84" height="32" fill="#38bdf8" stroke="#0369a1" stroke-width="2" rx="4" />
+  <circle cx="710" cy="148" r="10" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <circle cx="750" cy="148" r="10" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <text x="676" y="178" class="mono">SG90 + HC-SR04</text>
+
+  
+  <rect x="646" y="194" width="168" height="114" class="uno" />
+  <rect x="652" y="218" width="24" height="28" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" />
+  <text x="684" y="242" class="hdr" fill="#ffffff">Arduino Uno R3</text>
+  <text x="684" y="262" class="txt" fill="#dbeafe">+ Sensor Shield V5</text>
+  <text x="684" y="282" class="mono" fill="#fef08a">Port USB -&gt; bok/tył</text>
+  <text x="684" y="298" class="txt" fill="#dbeafe">Łatwy dostęp do kabla!</text>
+
+  
+  <rect x="646" y="328" width="168" height="74" class="batt" />
+  <text x="678" y="362" class="hdr" fill="#ffffff">Koszyk 4xAA</text>
+  <text x="668" y="382" class="txt" fill="#cbd5e1">Włącznik dostępny z tyłu</text>
+
+  
+  <circle cx="622" cy="144" r="7" class="standoff" />
+  <circle cx="838" cy="144" r="7" class="standoff" />
+  <circle cx="622" cy="272" r="7" class="standoff" />
+  <circle cx="838" cy="272" r="7" class="standoff" />
+  <circle cx="622" cy="402" r="7" class="standoff" />
+  <circle cx="838" cy="402" r="7" class="standoff" />
+
+  
+  <rect x="28" y="446" width="904" height="90" class="note" />
+  <text x="46" y="470" class="hdr">Wskazówki montażowe, które oszczędzą kłopotów:</text>
+  <text x="46" y="492" class="txt">1. Zdejmij brązowy papier ochronny z akrylu PRZED skręcaniem — i nie dokręcaj śrub M3 na siłę (akryl pęka).</text>
+  <text x="46" y="510" class="txt">2. Orientacja przewodów: ułóż silniki LP+LT oraz PP+PT symetrycznie, by koła po jednej stronie kręciły się ZGODNIE.</text>
+  <text x="46" y="528" class="txt">3. Tarcze enkodera (encoder-disc-tt): odłóż na później, jeśli nie montujesz transoptorów — źle ustawione ocierają.</text>
+</svg>

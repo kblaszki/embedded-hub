@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 20px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #475569; }
+      .hdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
+      .txt { font: 500 12px Inter, system-ui, sans-serif; fill: #334155; }
+      .mono { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .pcb { fill: #1d4ed8; stroke: #1e3a8a; stroke-width: 2.5; rx: 12; }
+      .blk { fill: #0f172a; stroke: #475569; stroke-width: 1.4; rx: 4; }
+      .box { fill: #ffffff; stroke: #334155; stroke-width: 1.8; rx: 8; }
+      .warn { fill: #fef2f2; stroke: #dc2626; stroke-width: 2; rx: 8; }
+      .p-g { fill: #1e293b; stroke: #94a3b8; stroke-width: 1; }
+      .p-v { fill: #dc2626; stroke: #fecaca; stroke-width: 1; }
+      .p-s { fill: #facc15; stroke: #fef08a; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="948" height="568" rx="14" class="bg" />
+  <text x="28" y="38" class="title">Lekcja 03 — Nakładka Sensor Shield V5.0: rozkład pinów i mapa kursu</text>
+  <text x="28" y="58" class="sub">Każdy pin cyfrowy (D0-D13) i analogowy (A0-A5) ma własną 3-pinową kolumnę: G (GND), V (5V), S (Sygnał).</text>
+
+  
+  <rect x="28" y="84" width="560" height="330" class="pcb" />
+  <text x="200" y="110" class="hdr" fill="#ffffff">Arduino Sensor Shield V5.0 (Widok z góry)</text>
+
+  
+  <rect x="52" y="122" width="512" height="92" class="blk" />
+  <text x="64" y="140" class="mono" fill="#93c5fd">ZŁĄCZA CYFROWE G-V-S (od D13 do D0)</text>
+  
+  <text x="62" y="162" class="mono" fill="#facc15">S</text>
+  <text x="62" y="180" class="mono" fill="#f87171">V</text>
+  <text x="62" y="198" class="mono" fill="#cbd5e1">G</text>
+
+  
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">
+    
+    <text x="92" y="210" fill="#cbd5e1">13</text><circle cx="92" cy="158" r="4" class="p-s" /><circle cx="92" cy="176" r="4" class="p-v" /><circle cx="92" cy="194" r="4" class="p-g" />
+    <text x="126" y="210" fill="#86efac">12</text><circle cx="126" cy="158" r="4" class="p-s" /><circle cx="126" cy="176" r="4" class="p-v" /><circle cx="126" cy="194" r="4" class="p-g" />
+    <text x="160" y="210" fill="#38bdf8">11</text><circle cx="160" cy="158" r="4" class="p-s" /><circle cx="160" cy="176" r="4" class="p-v" /><circle cx="160" cy="194" r="4" class="p-g" />
+    <text x="194" y="210" fill="#38bdf8">10</text><circle cx="194" cy="158" r="4" class="p-s" /><circle cx="194" cy="176" r="4" class="p-v" /><circle cx="194" cy="194" r="4" class="p-g" />
+    <text x="228" y="210" fill="#c084fc">9</text><circle cx="228" cy="158" r="4" class="p-s" /><circle cx="228" cy="176" r="4" class="p-v" /><circle cx="228" cy="194" r="4" class="p-g" />
+    <text x="262" y="210" fill="#86efac">8</text><circle cx="262" cy="158" r="4" class="p-s" /><circle cx="262" cy="176" r="4" class="p-v" /><circle cx="262" cy="194" r="4" class="p-g" />
+    <text x="296" y="210" fill="#fca5a5">7</text><circle cx="296" cy="158" r="4" class="p-s" /><circle cx="296" cy="176" r="4" class="p-v" /><circle cx="296" cy="194" r="4" class="p-g" />
+    <text x="330" y="210" fill="#86efac">6*</text><circle cx="330" cy="158" r="4" class="p-s" /><circle cx="330" cy="176" r="4" class="p-v" /><circle cx="330" cy="194" r="4" class="p-g" />
+    <text x="364" y="210" fill="#fca5a5">5*</text><circle cx="364" cy="158" r="4" class="p-s" /><circle cx="364" cy="176" r="4" class="p-v" /><circle cx="364" cy="194" r="4" class="p-g" />
+    <text x="398" y="210" fill="#fca5a5">4</text><circle cx="398" cy="158" r="4" class="p-s" /><circle cx="398" cy="176" r="4" class="p-v" /><circle cx="398" cy="194" r="4" class="p-g" />
+    <text x="432" y="210" fill="#fde047">3</text><circle cx="432" cy="158" r="4" class="p-s" /><circle cx="432" cy="176" r="4" class="p-v" /><circle cx="432" cy="194" r="4" class="p-g" />
+    <text x="466" y="210" fill="#fde047">2</text><circle cx="466" cy="158" r="4" class="p-s" /><circle cx="466" cy="176" r="4" class="p-v" /><circle cx="466" cy="194" r="4" class="p-g" />
+    <text x="500" y="210" fill="#94a3b8">1</text><circle cx="500" cy="158" r="4" class="p-s" /><circle cx="500" cy="176" r="4" class="p-v" /><circle cx="500" cy="194" r="4" class="p-g" />
+    <text x="534" y="210" fill="#94a3b8">0</text><circle cx="534" cy="158" r="4" class="p-s" /><circle cx="534" cy="176" r="4" class="p-v" /><circle cx="534" cy="194" r="4" class="p-g" />
+  </g>
+
+  
+  <rect x="52" y="240" width="96" height="66" fill="#0284c7" stroke="#e0f2fe" stroke-width="2" rx="5" />
+  <text x="64" y="264" class="mono" fill="#ffffff">ZACISK PWR</text>
+  <text x="64" y="282" class="mono" fill="#fef08a">VCC  GND</text>
+  <text x="64" y="298" class="txt" fill="#e0f2fe">MAX 5,0 V!</text>
+
+  <rect x="160" y="250" width="76" height="46" fill="#dc2626" stroke="#fef08a" stroke-width="2" rx="5" />
+  <text x="172" y="270" class="mono" fill="#ffffff">SEL</text>
+  <text x="168" y="286" class="txt" fill="#fef08a">Zworka</text>
+
+  
+  <rect x="254" y="236" width="136" height="42" class="blk" />
+  <text x="266" y="261" class="mono" fill="#e2e8f0">COM / Bluetooth</text>
+
+  <rect x="404" y="236" width="160" height="42" class="blk" />
+  <text x="424" y="261" class="mono" fill="#86efac">IIC (A4 SDA / A5 SCL)</text>
+
+  
+  <rect x="52" y="330" width="74" height="58" fill="#334155" stroke="#94a3b8" stroke-width="1.5" rx="6" />
+  <circle cx="89" cy="359" r="14" fill="#ef4444" stroke="#ffffff" stroke-width="2" />
+  <text x="68" y="399" class="mono" fill="#ffffff">RESET</text>
+
+  
+  <rect x="254" y="302" width="310" height="92" class="blk" />
+  <text x="268" y="320" class="mono" fill="#93c5fd">ANALOGOWE G-V-S (A0 - A5)</text>
+  <text x="268" y="342" class="mono" fill="#facc15">S</text>
+  <text x="268" y="360" class="mono" fill="#f87171">V</text>
+  <text x="268" y="378" class="mono" fill="#cbd5e1">G</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="310" y="390" fill="#fb923c">A0</text><circle cx="310" cy="338" r="4" class="p-s" /><circle cx="310" cy="356" r="4" class="p-v" /><circle cx="310" cy="374" r="4" class="p-g" />
+    <text x="355" y="390" fill="#fb923c">A1</text><circle cx="355" cy="338" r="4" class="p-s" /><circle cx="355" cy="356" r="4" class="p-v" /><circle cx="355" cy="374" r="4" class="p-g" />
+    <text x="400" y="390" fill="#fb923c">A2</text><circle cx="400" cy="338" r="4" class="p-s" /><circle cx="400" cy="356" r="4" class="p-v" /><circle cx="400" cy="374" r="4" class="p-g" />
+    <text x="445" y="390" fill="#fde047">A3</text><circle cx="445" cy="338" r="4" class="p-s" /><circle cx="445" cy="356" r="4" class="p-v" /><circle cx="445" cy="374" r="4" class="p-g" />
+    <text x="490" y="390" fill="#86efac">A4</text><circle cx="490" cy="338" r="4" class="p-s" /><circle cx="490" cy="356" r="4" class="p-v" /><circle cx="490" cy="374" r="4" class="p-g" />
+    <text x="535" y="390" fill="#86efac">A5</text><circle cx="535" cy="338" r="4" class="p-s" /><circle cx="535" cy="356" r="4" class="p-v" /><circle cx="535" cy="374" r="4" class="p-g" />
+  </g>
+
+  
+  <rect x="610" y="84" width="322" height="330" class="box" />
+  <text x="628" y="110" class="hdr">Przypisanie pinów w kursie</text>
+  <text x="628" y="136" class="mono" fill="#dc2626">D5* / D4 / D7   -&gt; L298N ENA / IN1 / IN2</text>
+  <text x="628" y="158" class="mono" fill="#16a34a">D6* / D8 / D12  -&gt; L298N ENB / IN3 / IN4</text>
+  <text x="628" y="182" class="mono" fill="#7c3aed">D9              -&gt; Serwo SG90 (Timer1)</text>
+  <text x="628" y="206" class="mono" fill="#0284c7">D10 / D11       -&gt; HC-SR04 TRIG / ECHO</text>
+  <text x="628" y="230" class="mono" fill="#ea580c">A0 / A1 / A2    -&gt; Linia IR L / Ś / P</text>
+  <line x1="626" y1="246" x2="914" y2="246" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="628" y="268" class="hdr">Zarezerwowane WOLNE na rozbudowę:</text>
+  <text x="628" y="292" class="mono" fill="#b45309">D2 / D3 (INT)   -&gt; Enkodery / Pilot IR</text>
+  <text x="628" y="314" class="mono" fill="#16a34a">A4 / A5 (I2C)   -&gt; LCD1602 / MPU6050</text>
+  <text x="628" y="336" class="mono" fill="#b45309">A3 / D13        -&gt; Brzęczyk / Diody LED</text>
+  <text x="628" y="358" class="mono" fill="#475569">D0 / D1 (UART)  -&gt; USB Serial / ESP32</text>
+  <text x="628" y="392" class="txt">* = Sprzętowy PWM na Timer0 (bez konfliktu z Servo.h!)</text>
+
+  
+  <rect x="28" y="434" width="904" height="120" class="warn" />
+  <text x="46" y="460" class="hdr" fill="#991b1b">KRYTYCZNE OSTRZEŻENIE — Zasady niebieskiego zacisku i zworki SEL</text>
+  <text x="46" y="484" class="txt">1. NIGDY nie podłączaj pakietu 4xAA (~6 V) ani 9 V do niebieskiego zacisku z założoną zworką SEL — poda &gt;5 V prosto na szynę 5V Uno!</text>
+  <text x="46" y="504" class="txt">2. SEL ZAŁ. (domyślnie, zacisk pusty): piny V pobierają 5 V z Uno (OK dla HC-SR04 + IR; uważaj na skoki prądu serwa SG90).</text>
+  <text x="46" y="524" class="txt">3. SEL ZDJĘTA + stabilne 5,0 V (np. MP1584) na niebieski zacisk: zasila piny V (SG90 + czujniki) osobno od 5V Uno przy wspólnym GND.</text>
+  <text x="46" y="544" class="txt">4. Piny L298N IN1-IN4 i ENA/ENB podłączaj TYLKO do pinów S shielda (+ 1 wspólny GND do G) — NIE podłączaj L298N do V!</text>
+</svg>

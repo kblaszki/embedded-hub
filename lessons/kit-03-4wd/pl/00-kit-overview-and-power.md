@@ -107,7 +107,7 @@ Pojedynczy silnik `gear-motor-tt` pobiera ~180 mA na biegu jałowym i **800–15
 
 Przeanalizuj uważnie poniższy schemat — zrozumienie go rozwiązuje 90% problemów z jeżdżącymi robotami:
 
-![Architektura zasilania i spadki napięcia w zestawie Kit 03](../images/00-power-architecture.svg)
+![Architektura zasilania i spadki napięcia w zestawie Kit 03](../images/pl/00-power-architecture.svg)
 
 ### Pułapka #1: Spadek ~2 V na L298N a koszyk 4×AA
 - Układ L298N jest zbudowany na starszych tranzystorach bipolarnych Darlingtona, które „zjadają” **~1,8–2,5 V** (zamieniając różnicę w ciepło na radiatorze).
@@ -136,7 +136,7 @@ Prąd płynie wyłącznie w zamkniętym obwodzie. Stan `HIGH` na pinie `D4` ozna
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 00 — Przegląd zestawu, anatomia części i architektura zasilania](../images/schematics/00-power-schematic.png)
+![Schemat ideowy — Lekcja 00 — Przegląd zestawu, anatomia części i architektura zasilania](../images/schematics/pl/00-power-schematic.png)
 
 ## Checklista bezpieczeństwa przed budową
 
