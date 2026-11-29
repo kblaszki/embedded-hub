@@ -56,7 +56,7 @@ Shines an IR/green LED into your fingertip and measures tiny blood-volume absorp
 
 ## Wiring
 
-![Ultrasonic HC-SR04 & Optical Pulse Sensor Wiring Schematic](../images/24-ultrasonic-hcsr04-and-pulse.svg)
+![Ultrasonic HC-SR04 & Optical Pulse Sensor Wiring Schematic](../images/wiring/24-ultrasonic-hcsr04-and-pulse.jpg)
 
 | Arduino Uno | Module | Notes |
 |-------------|--------|-------|

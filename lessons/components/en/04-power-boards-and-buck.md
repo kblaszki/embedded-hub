@@ -64,7 +64,7 @@ Understand every power source and voltage regulator in your inventory — Arduin
 
 ## Wiring
 
-![Power Rails, Breadboard PSU & MP1584 Buck Converter Schematic](../images/04-power-boards-and-buck.svg)
+![Power Rails, Breadboard PSU & MP1584 Buck Converter Schematic](../images/wiring/04-power-boards-and-buck.jpg)
 
 Example safe test circuit: power a breadboard LED from `breadboard-power` (or tuned `buck-mp1584`) while Arduino Uno monitors the rail voltage via a simple 10 kΩ + 10 kΩ divider on `A0` (sharing common `GND`!).
 

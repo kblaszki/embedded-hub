@@ -50,7 +50,7 @@ Understand how **voltage dividers** (bare `photoresistor` + `resistor-10k`) and 
 
 ## Wiring
 
-![Light, Flame & Sound Sensor Wiring Schematic](../images/21-light-flame-and-sound-sensors.svg)
+![Light, Flame & Sound Sensor Wiring Schematic](../images/wiring/21-light-flame-and-sound-sensors.jpg)
 
 | Arduino Uno | Sensor / Output | Notes |
 |-------------|-----------------|-------|

@@ -50,7 +50,7 @@ Tell active buzzers (`buzzer-active`) apart from passive buzzers (`buzzer-passiv
 
 ## Wiring
 
-![Active & Passive Buzzer with Button Trigger Schematic](../images/14-buzzers-active-and-passive.svg)
+![Active & Passive Buzzer with Button Trigger Schematic](../images/wiring/14-buzzers-active-and-passive.jpg)
 
 | Arduino Uno | Buzzer / Button | Notes |
 |-------------|-----------------|-------|

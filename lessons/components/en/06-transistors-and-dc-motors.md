@@ -59,7 +59,7 @@ Both are TO-92 bipolar transistors rated up to ~500–700 mA collector current (
 
 ## Wiring
 
-![S8050 NPN Low-Side Switch Driving DC Motor 130 / Small Fan](../images/06-transistors-and-dc-motors.svg)
+![S8050 NPN Low-Side Switch Driving DC Motor 130 / Small Fan](../images/wiring/06-transistors-and-dc-motors.jpg)
 
 | Node | Connect to | Notes |
 |------|------------|-------|

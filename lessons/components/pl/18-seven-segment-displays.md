@@ -51,7 +51,7 @@ Patrząc z przodu (kropka `DP` w prawym dolnym rogu):
 
 ## Okablowanie
 
-![Schemat: wyświetlacz 7-segmentowy 1-cyfrowy przez 8x 220 Ohm oraz warianty 4-cyfrowe](../images/pl/18-seven-segment-displays.svg)
+![Schemat: wyświetlacz 7-segmentowy 1-cyfrowy przez 8x 220 Ohm oraz warianty 4-cyfrowe](../images/wiring/18-seven-segment-displays.jpg)
 
 | Arduino Uno | Rezystor 220 Ω → Segment | Numer pinu (10-pin) |
 |-------------|--------------------------|---------------------|

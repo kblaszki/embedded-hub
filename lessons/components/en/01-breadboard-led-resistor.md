@@ -64,7 +64,7 @@ A **220 Ω** resistor (`resistor-220`) is a safe kit default. Without a resistor
 
 ## Wiring
 
-![Breadboard, 5 mm LED & 220 Ohm Series Resistor Schematic](../images/01-breadboard-led-resistor.svg)
+![Breadboard, 5 mm LED & 220 Ohm Series Resistor Schematic](../images/wiring/01-breadboard-led-resistor.jpg)
 
 | Source | Part | Notes |
 |--------|------|-------|

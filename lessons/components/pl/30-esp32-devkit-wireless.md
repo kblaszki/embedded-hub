@@ -58,7 +58,7 @@ Poznać wszystkie kluczowe różnice elektryczne i architektoniczne między 5-wo
 
 ## Okablowanie
 
-![Schemat: ESP32 DevKit (GPIO23 LED, GPIO21/22 I2C, GPIO34 ADC1 oraz dzielnik 1k/2k dla czujników 5 V)](../images/pl/30-esp32-devkit-wireless.svg)
+![Schemat: ESP32 DevKit (GPIO23 LED, GPIO21/22 I2C, GPIO34 ADC1 oraz dzielnik 1k/2k dla czujników 5 V)](../images/wiring/30-esp32-devkit-wireless.jpg)
 
 | Pin `esp32-devkit` | Element / Rola | Uwagi |
 |--------------------|----------------|-------|

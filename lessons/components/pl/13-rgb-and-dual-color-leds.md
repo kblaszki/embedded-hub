@@ -53,7 +53,7 @@ Poznać wszystkie sześć wielokolorowych i specjalnych diod LED z inwentarza �
 
 ## Okablowanie
 
-![Schemat: dioda RGB na D9/D10/D11 przez 3x 220 Ohm](../images/pl/13-rgb-and-dual-color-leds.svg)
+![Schemat: dioda RGB na D9/D10/D11 przez 3x 220 Ohm](../images/wiring/13-rgb-and-dual-color-leds.jpg)
 
 | Arduino Uno | `rgb-led-cc` / Moduł | Uwagi |
 |-------------|----------------------|-------|

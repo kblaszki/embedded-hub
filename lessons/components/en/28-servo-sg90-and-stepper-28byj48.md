@@ -54,7 +54,7 @@ A 5 V unipolar 4-coil stepper with a ~1:64 internal gearbox (~**2048 full steps 
 
 ## Wiring
 
-![SG90 Servo & 28BYJ-48 ULN2003 Stepper Wiring Schematic](../images/28-servo-sg90-and-stepper-28byj48.svg)
+![SG90 Servo & 28BYJ-48 ULN2003 Stepper Wiring Schematic](../images/wiring/28-servo-sg90-and-stepper-28byj48.jpg)
 
 | Arduino Uno | `servo-sg90` | `uln2003-stepper-driver` | External 5 V Rail |
 |-------------|--------------|--------------------------|-------------------|

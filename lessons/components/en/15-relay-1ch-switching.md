@@ -51,7 +51,7 @@ Inside the blue plastic cube is an **electromagnet coil (5 V, ~70–90 mA)** tha
 
 ## Wiring
 
-![1-Channel Opto-Isolated Relay Switching Safe 5 V LED Load](../images/15-relay-1ch-switching.svg)
+![1-Channel Opto-Isolated Relay Switching Safe 5 V LED Load](../images/wiring/15-relay-1ch-switching.jpg)
 
 | Node | Connect to | Notes |
 |------|------------|-------|

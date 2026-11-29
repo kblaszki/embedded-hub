@@ -54,7 +54,7 @@ Zrozumieć, jak 2-osiowy joystick (`joystick-xy`) łączy dwa potencjometry 10 k
 
 ## Okablowanie
 
-![Schemat: joystick XY podłączony do Uno (A0/A1/D2) z diodą LED na D8](../images/pl/07-joystick-xy-and-ps2-pad.svg)
+![Schemat: joystick XY podłączony do Uno (A0/A1/D2) z diodą LED na D8](../images/wiring/07-joystick-xy-and-ps2-pad.jpg)
 
 | Arduino Uno | Moduł / Część | Uwagi |
 |-------------|---------------|-------|

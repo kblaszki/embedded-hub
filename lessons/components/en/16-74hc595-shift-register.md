@@ -60,7 +60,7 @@ The chip contains **two** 8-bit internal registers:
 
 ## Wiring
 
-![74HC595 8-Bit Shift Register Wiring Schematic](../images/16-74hc595-shift-register.svg)
+![74HC595 8-Bit Shift Register Wiring Schematic](../images/wiring/16-74hc595-shift-register.jpg)
 
 | Arduino Uno | `74hc595` Pin | Notes |
 |-------------|---------------|-------|

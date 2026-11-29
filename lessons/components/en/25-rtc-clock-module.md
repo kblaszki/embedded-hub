@@ -50,7 +50,7 @@ Identify which RTC chip is on your `rtc-module` (**DS1302** 3-wire vs **DS3231**
 
 ## Wiring
 
-![Real-Time Clock Module (DS1302 3-Wire & DS3231 I2C Alternative) Schematic](../images/25-rtc-clock-module.svg)
+![Real-Time Clock Module (DS1302 3-Wire & DS3231 I2C Alternative) Schematic](../images/wiring/25-rtc-clock-module.jpg)
 
 | Arduino Uno | **DS1302** (`rtc-module`) | **DS3231** *(if I2C variant)* |
 |-------------|---------------------------|-------------------------------|

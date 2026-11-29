@@ -49,7 +49,7 @@ Opanować cztery moduły z komparatorem LM393 — metalowy czujnik dotyku (`touc
 
 ## Okablowanie
 
-![Schemat: czujnik dotyku / szczelinowy / IR na D2 z diodą LED na D8](../images/pl/12-touch-and-optical-ir-sensors.svg)
+![Schemat: czujnik dotyku / szczelinowy / IR na D2 z diodą LED na D8](../images/wiring/12-touch-and-optical-ir-sensors.jpg)
 
 | Arduino Uno | Czujnik / Część | Uwagi |
 |-------------|-----------------|-------|

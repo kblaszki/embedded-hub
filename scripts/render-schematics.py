@@ -9,8 +9,6 @@ VCC rails, GND symbols, junction dots, notes box, auto-fitted title block) ident
   - 2x supersampled anti-aliased PNG
 
 Outputs:
-  - lessons/components/images/NN-*.svg                 (30 EN vector schematics)
-  - lessons/components/images/pl/NN-*.svg              (30 PL vector schematics)
   - lessons/components/images/schematics/NN-*.png      (30 EN PNG schematics)
   - lessons/components/images/schematics/pl/NN-*.png   (30 PL PNG schematics)
   - lessons/kit-03-4wd/images/schematics/NN-*.png      (10 EN Kit 03 PNG schematics)
@@ -34,8 +32,6 @@ if SCRIPT_DIR not in sys.path:
 from schematics_pl import PL_TRANSLATIONS
 
 ROOT = os.path.dirname(SCRIPT_DIR)
-COMP_SVG_EN = os.path.join(ROOT, "lessons", "components", "images")
-COMP_SVG_PL = os.path.join(ROOT, "lessons", "components", "images", "pl")
 COMP_PNG_EN = os.path.join(ROOT, "lessons", "components", "images", "schematics")
 COMP_PNG_PL = os.path.join(ROOT, "lessons", "components", "images", "schematics", "pl")
 KIT3_PNG_EN = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics")
@@ -536,14 +532,6 @@ class SchemCanvas:
 
     def save(self, png_path: str, svg_path: str | None = None) -> None:
         self.save_png(png_path)
-        if svg_path is None:
-            # Auto-emit matching vector SVG for all component schematics (EN + PL)
-            parent = os.path.dirname(png_path)
-            stem = os.path.splitext(os.path.basename(png_path))[0]
-            if parent == COMP_PNG_EN:
-                svg_path = os.path.join(COMP_SVG_EN, f"{stem}.svg")
-            elif parent == COMP_PNG_PL:
-                svg_path = os.path.join(COMP_SVG_PL, f"{stem}.svg")
         if svg_path:
             self.save_svg(svg_path)
 
@@ -1481,8 +1469,6 @@ def main() -> None:
         build_component_schematics(lang)
         build_kit03_schematics(lang)
 
-    print(f"Component EN SVG: {len([f for f in os.listdir(COMP_SVG_EN) if f.endswith('.svg')])} -> {COMP_SVG_EN}/")
-    print(f"Component PL SVG: {len([f for f in os.listdir(COMP_SVG_PL) if f.endswith('.svg')])} -> {COMP_SVG_PL}/")
     print(f"Component EN PNG: {len([f for f in os.listdir(COMP_PNG_EN) if f.endswith('.png')])} -> {COMP_PNG_EN}/")
     print(f"Component PL PNG: {len([f for f in os.listdir(COMP_PNG_PL) if f.endswith('.png')])} -> {COMP_PNG_PL}/")
     print(f"Kit 03 EN PNG:    {len([f for f in os.listdir(KIT3_PNG_EN) if f.endswith('.png')])} -> {KIT3_PNG_EN}/")

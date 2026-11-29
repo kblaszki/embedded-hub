@@ -51,7 +51,7 @@ Rozpoznać układ na swoim `rtc-module` (**DS1302** 3-przewodowy vs **DS3231** I
 
 ## Okablowanie
 
-![Schemat: moduł zegara RTC DS1302 na D5/D6/D7 (oraz wariant DS3231 I2C A4/A5) z LED alarmową na D8](../images/pl/25-rtc-clock-module.svg)
+![Schemat: moduł zegara RTC DS1302 na D5/D6/D7 (oraz wariant DS3231 I2C A4/A5) z LED alarmową na D8](../images/wiring/25-rtc-clock-module.jpg)
 
 | Arduino Uno | **DS1302** (`rtc-module`) | **DS3231** *(wariant I2C)* |
 |-------------|---------------------------|----------------------------|

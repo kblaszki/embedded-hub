@@ -52,7 +52,7 @@ Poznać 2-przewodową magistralę **I2C** (`A4 = SDA`, `A5 = SCL`), wykrywać ad
 
 ## Okablowanie
 
-![Schemat: wyświetlacz LCD 1602 i OLED 128x32 na wspólnej magistrali I2C A4/A5](../images/pl/20-lcd1602-and-oled-i2c.svg)
+![Schemat: wyświetlacz LCD 1602 i OLED 128x32 na wspólnej magistrali I2C A4/A5](../images/wiring/20-lcd1602-and-oled-i2c.jpg)
 
 | Arduino Uno | `lcd1602-i2c` | `lcd128x32-i2c` (OLED) | Uwagi |
 |-------------|---------------|------------------------|-------|

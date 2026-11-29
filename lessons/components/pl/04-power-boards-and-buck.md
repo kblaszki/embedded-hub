@@ -65,7 +65,7 @@ Poznać wszystkie źródła zasilania i stabilizatory z Twojego inwentarza — p
 
 ## Okablowanie
 
-![Schemat: szyny zasilania, breadboard-power i przetwornica MP1584](../images/pl/04-power-boards-and-buck.svg)
+![Schemat: szyny zasilania, breadboard-power i przetwornica MP1584](../images/wiring/04-power-boards-and-buck.jpg)
 
 Przykładowy bezpieczny układ z Arduino Uno: zasil LED na breadboardzie z `breadboard-power` (lub wyregulowanej `buck-mp1584`), a Uno mierzy napięcie szyny przez dzielnik `10 kΩ + 10 kΩ` na `A0` (ze wspólną masą `GND`!).
 

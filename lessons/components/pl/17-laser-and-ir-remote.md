@@ -53,7 +53,7 @@ Odczytywać przyciski pilota podczerwieni 38 kHz (`ir-remote` → `ir-receiver`)
 
 ## Okablowanie
 
-![Schemat: odbiornik IR na D2, laser 650 nm na D9 i opcjonalny nadajnik IR na D3](../images/pl/17-laser-and-ir-remote.svg)
+![Schemat: odbiornik IR na D2, laser 650 nm na D9 i opcjonalny nadajnik IR na D3](../images/wiring/17-laser-and-ir-remote.jpg)
 
 | Arduino Uno | Moduł | Uwagi |
 |-------------|-------|-------|

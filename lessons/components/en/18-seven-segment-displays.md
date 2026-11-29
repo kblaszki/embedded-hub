@@ -50,7 +50,7 @@ Look at the display right-side up (decimal point `DP` at bottom-right):
 
 ## Wiring
 
-![1-Digit & 4-Digit 7-Segment Display Wiring Schematic](../images/18-seven-segment-displays.svg)
+![1-Digit & 4-Digit 7-Segment Display Wiring Schematic](../images/wiring/18-seven-segment-displays.jpg)
 
 | Arduino Uno | 220 Ω Resistor → Segment | Standard 10-pin # |
 |-------------|--------------------------|-------------------|

@@ -52,7 +52,7 @@ W przeciwieństwie do 2-przewodowego I2C (adresowego), **SPI** używa 3 wspólny
 
 ## Okablowanie
 
-![Schemat: czytnik RFID RC522 (3.3 V!) i moduł SD na wspólnej magistrali SPI z diodami D7/D6](../images/pl/27-rfid-rc522-and-sd-card-spi.svg)
+![Schemat: czytnik RFID RC522 (3.3 V!) i moduł SD na wspólnej magistrali SPI z diodami D7/D6](../images/wiring/27-rfid-rc522-and-sd-card-spi.jpg)
 
 | Arduino Uno | `rfid-rc522` (**3,3 V!**) | `sd-card-module` *(opcja wspólne SPI)* |
 |-------------|---------------------------|----------------------------------------|

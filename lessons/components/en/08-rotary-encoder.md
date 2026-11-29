@@ -48,7 +48,7 @@ Understand how a quadrature rotary encoder (`rotary-encoder`, KY-040 class) dete
 
 ## Wiring
 
-![Rotary Encoder CLK/DT/SW & PWM LED Schematic](../images/08-rotary-encoder.svg)
+![Rotary Encoder CLK/DT/SW & PWM LED Schematic](../images/wiring/08-rotary-encoder.jpg)
 
 | Arduino Uno | `rotary-encoder` / Part | Notes |
 |-------------|-------------------------|-------|

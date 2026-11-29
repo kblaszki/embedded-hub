@@ -48,7 +48,7 @@ Understand how a 6-axis MEMS IMU (`gyro-module`, GY-521 / MPU6050 class) measure
 
 ## Wiring
 
-![MPU6050 6-Axis IMU I2C Wiring Schematic](../images/26-gyro-mpu6050-i2c.svg)
+![MPU6050 6-Axis IMU I2C Wiring Schematic](../images/wiring/26-gyro-mpu6050-i2c.jpg)
 
 | Arduino Uno | `gyro-module` (GY-521) | Notes |
 |-------------|------------------------|-------|

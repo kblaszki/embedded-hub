@@ -52,7 +52,7 @@ Wewnątrz niebieskiej kostki jest **cewka elektromagnesu (5 V, ~70–90 mA)**, k
 
 ## Okablowanie
 
-![Schemat: przekaźnik 1-kanałowy na D7 sterowany przyciskiem D2 przełączający LED 5 V](../images/pl/15-relay-1ch-switching.svg)
+![Schemat: przekaźnik 1-kanałowy na D7 sterowany przyciskiem D2 przełączający LED 5 V](../images/wiring/15-relay-1ch-switching.jpg)
 
 | Węzeł | Połączenie | Uwagi |
 |-------|------------|-------|
