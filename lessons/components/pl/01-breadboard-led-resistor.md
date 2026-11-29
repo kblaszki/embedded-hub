@@ -65,7 +65,7 @@ Rezystor **220 Ω** (`resistor-220`) to bezpieczny domyślny wybór z kitu. Bez 
 
 ## Okablowanie
 
-![Schemat: płytka stykowa, LED 5 mm i rezystor 220 Ohm](../images/01-breadboard-led-resistor.svg)
+![Schemat: płytka stykowa, LED 5 mm i rezystor 220 Ohm](../images/pl/01-breadboard-led-resistor.svg)
 
 | Źródło | Część | Uwagi |
 |--------|-------|-------|
@@ -79,7 +79,7 @@ Kolejność może też być `5V → anoda LED → rezystor → GND`; obie kolejn
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 01 — Płytka stykowa, LED i rezystor szeregowy](../images/schematics/01-breadboard-led-resistor.png)
+![Schemat ideowy — Lekcja 01 — Płytka stykowa, LED i rezystor szeregowy](../images/schematics/pl/01-breadboard-led-resistor.png)
 
 ## Minimalny szkic
 

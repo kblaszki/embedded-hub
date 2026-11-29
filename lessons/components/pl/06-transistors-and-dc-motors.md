@@ -60,7 +60,7 @@ Oba to tranzystory bipolarne w obudowie TO-92 o prądzie kolektora do ~500–700
 
 ## Okablowanie
 
-![Schemat: tranzystor NPN S8050 sterujący silnikiem DC 130 / wiatrakiem](../images/06-transistors-and-dc-motors.svg)
+![Schemat: tranzystor NPN S8050 sterujący silnikiem DC 130 / wiatrakiem](../images/pl/06-transistors-and-dc-motors.svg)
 
 | Węzeł | Połączenie | Uwagi |
 |-------|------------|-------|
@@ -72,7 +72,7 @@ Oba to tranzystory bipolarne w obudowie TO-92 o prądzie kolektora do ~500–700
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 06 — Tranzystory NPN/PNP (S8050/S8550), silnik DC 130 i wiatrak](../images/schematics/06-transistors-and-dc-motors.png)
+![Schemat ideowy — Lekcja 06 — Tranzystory NPN/PNP (S8050/S8550), silnik DC 130 i wiatrak](../images/schematics/pl/06-transistors-and-dc-motors.png)
 
 ## Minimalny szkic (płynne rozpędzanie PWM)
 

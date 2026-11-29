@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """
-IEEE/IEC electrical schematic generator (schemdraw-style crisp PNGs via Pillow).
+Bilingual (EN + PL) IEEE/IEC electrical schematic generator (dual SVG + 2x-supersampled PNG).
 
-Generates 2x-supersampled, anti-aliased black-ink electrical schematics with authentic
-engineering symbols (resistors, LEDs, diodes, BJTs, potentiometers, pushbuttons,
-relays, motors, buzzers, IC blocks, VCC arrows, GND symbols, junction dots, title block).
+Renders authentic KiCad / schemdraw-style black-ink electrical schematics with engineering
+symbols (resistors, LEDs, diodes, BJTs, potentiometers, pushbuttons, motors, buzzers, IC blocks,
+VCC rails, GND symbols, junction dots, notes box, auto-fitted title block) identically to BOTH:
+  - crisp scalable vector SVG
+  - 2x supersampled anti-aliased PNG
 
 Outputs:
-  - 30 schematics in lessons/components/images/schematics/NN-*.png
-  - 10 schematics in lessons/kit-03-4wd/images/schematics/NN-*.png
+  - lessons/components/images/NN-*.svg                 (30 EN vector schematics)
+  - lessons/components/images/pl/NN-*.svg              (30 PL vector schematics)
+  - lessons/components/images/schematics/NN-*.png      (30 EN PNG schematics)
+  - lessons/components/images/schematics/pl/NN-*.png   (30 PL PNG schematics)
+  - lessons/kit-03-4wd/images/schematics/NN-*.png      (10 EN Kit 03 PNG schematics)
+  - lessons/kit-03-4wd/images/schematics/pl/NN-*.png   (10 PL Kit 03 PNG schematics)
 
 Usage:
     python3 scripts/render-schematics.py
@@ -17,11 +23,23 @@ from __future__ import annotations
 
 import math
 import os
+import sys
+from xml.sax.saxutils import escape as xml_escape
+
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMP_OUT = os.path.join(ROOT, "lessons", "components", "images", "schematics")
-KIT3_OUT = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics")
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+from schematics_pl import PL_TRANSLATIONS
+
+ROOT = os.path.dirname(SCRIPT_DIR)
+COMP_SVG_EN = os.path.join(ROOT, "lessons", "components", "images")
+COMP_SVG_PL = os.path.join(ROOT, "lessons", "components", "images", "pl")
+COMP_PNG_EN = os.path.join(ROOT, "lessons", "components", "images", "schematics")
+COMP_PNG_PL = os.path.join(ROOT, "lessons", "components", "images", "schematics", "pl")
+KIT3_PNG_EN = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics")
+KIT3_PNG_PL = os.path.join(ROOT, "lessons", "kit-03-4wd", "images", "schematics", "pl")
 
 FONT_DIR = "/usr/share/fonts/truetype/dejavu"
 F_SANS = os.path.join(FONT_DIR, "DejaVuSans.ttf")
@@ -44,87 +62,207 @@ NOTE_BG = (248, 250, 252)
 FRAME = (100, 116, 139)
 
 
-class SchemCanvas:
-    """2x supersampled schemdraw-style drawing canvas (logical 1000 x 580 -> 2000 x 1160 -> 1000 x 580)."""
+def rgb_hex(c: tuple[int, int, int]) -> str:
+    return f"#{c[0]:02x}{c[1]:02x}{c[2]:02x}"
 
-    def __init__(self, title: str, subtitle: str, sheet_id: str, voltage: str = "5 V Logic"):
-        self.S = 2  # Supersampling scale
+
+def _font_svg_attrs(font_path: str, pt: float) -> tuple[str, str, float]:
+    is_mono = "Mono" in font_path
+    is_bold = "Bold" in font_path
+    fam = "'DejaVu Sans Mono', Consolas, monospace" if is_mono else "'DejaVu Sans', Arial, sans-serif"
+    weight = "700" if is_bold else "400"
+    return fam, weight, pt
+
+
+CURRENT_LANG = "en"
+
+
+class SchemCanvas:
+    """Dual-backend (native SVG + 2x supersampled PNG) bilingual IEEE/KiCad schematic canvas."""
+
+    def __init__(self, title: str, subtitle: str, sheet_id: str, voltage: str = "5 V Logic", lang: str | None = None):
+        self.S = 2  # Supersampling scale for PNG
         self.W, self.H = 1000, 580
+        self.lang = lang or CURRENT_LANG
         self.img = Image.new("RGB", (self.W * self.S, self.H * self.S), BG)
         self.d = ImageDraw.Draw(self.img)
+        self.svg: list[str] = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.W} {self.H}" width="{self.W}" height="{self.H}">',
+            f'  <rect x="0" y="0" width="{self.W}" height="{self.H}" fill="{rgb_hex(BG)}"/>',
+        ]
 
-        self.f_title = ImageFont.truetype(F_SANS_B, 16 * self.S)
-        self.f_sub = ImageFont.truetype(F_SANS, 11 * self.S)
-        self.f_ic = ImageFont.truetype(F_SANS_B, 13 * self.S)
-        self.f_ic_sub = ImageFont.truetype(F_SANS, 10 * self.S)
-        self.f_pin = ImageFont.truetype(F_MONO_B, 10.5 * self.S)
-        self.f_ref = ImageFont.truetype(F_MONO_B, 11 * self.S)
-        self.f_val = ImageFont.truetype(F_SANS, 10.5 * self.S)
-        self.f_sm = ImageFont.truetype(F_SANS, 9.5 * self.S)
+        # Font specs: (path, logical_pt) paired with cached Pillow font
+        self._font_cache: dict[tuple[str, float], ImageFont.FreeTypeFont] = {}
+        self.f_title = (F_SANS_B, 16.0)
+        self.f_sub = (F_SANS, 11.0)
+        self.f_ic = (F_SANS_B, 13.0)
+        self.f_ic_sub = (F_SANS, 10.0)
+        self.f_pin = (F_MONO_B, 10.5)
+        self.f_ref = (F_MONO_B, 11.0)
+        self.f_val = (F_SANS, 10.5)
+        self.f_sm = (F_SANS, 9.5)
 
         self._draw_sheet_frame(title, subtitle, sheet_id, voltage)
+
+    def _tr(self, s: str) -> str:
+        if self.lang != "pl" or not s:
+            return s
+        return PL_TRANSLATIONS.get(s, s)
+
+    def _pil_font(self, spec: tuple[str, float]) -> ImageFont.FreeTypeFont:
+        key = (spec[0], round(spec[1], 2))
+        if key not in self._font_cache:
+            self._font_cache[key] = ImageFont.truetype(spec[0], spec[1] * self.S)
+        return self._font_cache[key]
 
     def _p(self, x: float, y: float) -> tuple[float, float]:
         return (x * self.S, y * self.S)
 
-    def _fit_font(self, text: str, font_path: str, max_pt: float, min_pt: float, max_w: float) -> ImageFont.FreeTypeFont:
+    def _fit_font(self, text: str, font_path: str, max_pt: float, min_pt: float, max_w: float) -> tuple[str, float]:
         pt = max_pt
         while pt > min_pt:
-            f = ImageFont.truetype(font_path, pt * self.S)
+            f = self._pil_font((font_path, pt))
             if self.d.textlength(text, font=f) <= max_w * self.S:
-                return f
+                return (font_path, pt)
             pt -= 0.5
-        return ImageFont.truetype(font_path, min_pt * self.S)
+        return (font_path, min_pt)
+
+    # --- Dual-backend low-level geometry primitives ---
+    def _line(self, x1: float, y1: float, x2: float, y2: float, color=WIRE_SIG, width: float = 2.2) -> None:
+        self.d.line([self._p(x1, y1), self._p(x2, y2)], fill=color, width=max(1, int(round(width * self.S))))
+        self.svg.append(
+            f'  <line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" '
+            f'stroke="{rgb_hex(color)}" stroke-width="{width:.2f}" stroke-linecap="round"/>'
+        )
+
+    def _rect(self, x0: float, y0: float, x1: float, y1: float, fill=None, outline=INK, width: float = 1.0) -> None:
+        S = self.S
+        self.d.rectangle(
+            [x0 * S, y0 * S, x1 * S, y1 * S],
+            fill=fill,
+            outline=outline,
+            width=max(1, int(round(width * S))) if outline else 0,
+        )
+        f_attr = rgb_hex(fill) if fill else "none"
+        s_attr = f' stroke="{rgb_hex(outline)}" stroke-width="{width:.2f}"' if outline else ""
+        self.svg.append(
+            f'  <rect x="{x0:.1f}" y="{y0:.1f}" width="{(x1-x0):.1f}" height="{(y1-y0):.1f}" fill="{f_attr}"{s_attr}/>'
+        )
+
+    def _ellipse(self, x0: float, y0: float, x1: float, y1: float, fill=None, outline=None, width: float = 1.5) -> None:
+        S = self.S
+        self.d.ellipse(
+            [x0 * S, y0 * S, x1 * S, y1 * S],
+            fill=fill,
+            outline=outline,
+            width=max(1, int(round(width * S))) if outline else 0,
+        )
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        rx, ry = (x1 - x0) / 2, (y1 - y0) / 2
+        f_attr = rgb_hex(fill) if fill else "none"
+        s_attr = f' stroke="{rgb_hex(outline)}" stroke-width="{width:.2f}"' if outline else ""
+        self.svg.append(
+            f'  <ellipse cx="{cx:.1f}" cy="{cy:.1f}" rx="{rx:.2f}" ry="{ry:.2f}" fill="{f_attr}"{s_attr}/>'
+        )
+
+    def _polygon(self, pts: list[tuple[float, float]], fill=None, outline=None, width: float = 1.8) -> None:
+        S = self.S
+        self.d.polygon(
+            [self._p(px, py) for px, py in pts],
+            fill=fill,
+            outline=outline,
+            width=max(1, int(round(width * S))) if outline else 0,
+        )
+        pts_str = " ".join(f"{px:.1f},{py:.1f}" for px, py in pts)
+        f_attr = rgb_hex(fill) if fill else "none"
+        s_attr = f' stroke="{rgb_hex(outline)}" stroke-width="{width:.2f}" stroke-linejoin="round"' if outline else ""
+        self.svg.append(f'  <polygon points="{pts_str}" fill="{f_attr}"{s_attr}/>')
 
     def _draw_sheet_frame(self, title: str, subtitle: str, sheet_id: str, voltage: str) -> None:
-        S = self.S
+        t_txt = self._tr(title)
+        s_txt = self._tr(subtitle)
+        v_txt = self._tr(voltage)
+        sheet_lbl = f"{self._tr('Sheet ')}{sheet_id}"
+
         # Light engineering grid inside frame
         for gx in range(30, self.W - 20, 20):
-            self.d.line([(gx * S, 20 * S), (gx * S, (self.H - 20) * S)], fill=GRID, width=1)
+            self._line(gx, 20, gx, self.H - 20, color=GRID, width=0.6)
         for gy in range(30, self.H - 20, 20):
-            self.d.line([(20 * S, gy * S), ((self.W - 20) * S, gy * S)], fill=GRID, width=1)
+            self._line(20, gy, self.W - 20, gy, color=GRID, width=0.6)
 
         # Double engineering border
-        self.d.rectangle([14 * S, 14 * S, (self.W - 14) * S, (self.H - 14) * S], outline=INK, width=2 * S)
-        self.d.rectangle([19 * S, 19 * S, (self.W - 19) * S, (self.H - 19) * S], outline=FRAME, width=1 * S)
+        self._rect(14, 14, self.W - 14, self.H - 14, fill=None, outline=INK, width=2.0)
+        self._rect(19, 19, self.W - 19, self.H - 19, fill=None, outline=FRAME, width=1.0)
 
         # Title block (bottom right, classic IEEE/KiCad style, auto-fitted text)
         tx0, ty0, tx1, ty1 = 560, 502, self.W - 19, self.H - 19
-        div_x = tx1 - 112
-        self.d.rectangle([tx0 * S, ty0 * S, tx1 * S, ty1 * S], fill=(255, 255, 255), outline=INK, width=2 * S)
-        self.d.line([tx0 * S, (ty0 + 29) * S, tx1 * S, (ty0 + 29) * S], fill=FRAME, width=1 * S)
-        self.d.line([div_x * S, (ty0 + 29) * S, div_x * S, ty1 * S], fill=FRAME, width=1 * S)
+        div_x = tx1 - 118
+        self._rect(tx0, ty0, tx1, ty1, fill=(255, 255, 255), outline=INK, width=2.0)
+        self._line(tx0, ty0 + 29, tx1, ty0 + 29, color=FRAME, width=1.0)
+        self._line(div_x, ty0 + 29, div_x, ty1, color=FRAME, width=1.0)
 
-        f_t = self._fit_font(title, F_SANS_B, 14.5, 10.0, (tx1 - tx0) - 20)
-        f_s = self._fit_font(subtitle, F_SANS, 10.5, 8.0, (div_x - tx0) - 18)
-        self.d.text(((tx0 + 10) * S, (ty0 + 14.5) * S), title, font=f_t, fill=INK, anchor="lm")
-        self.d.text(((tx0 + 10) * S, (ty0 + 44) * S), subtitle, font=f_s, fill=LBL_VAL, anchor="lm")
-        self.d.text(((div_x + 8) * S, (ty0 + 34) * S), f"Sheet {sheet_id}", font=self.f_pin, fill=LBL_REF)
-        self.d.text(((div_x + 8) * S, (ty0 + 48) * S), voltage, font=self.f_sm, fill=WIRE_PWR if "3.3" in voltage else WIRE_SIG)
+        f_t = self._fit_font(t_txt, F_SANS_B, 14.5, 9.0, (tx1 - tx0) - 20)
+        f_s = self._fit_font(s_txt, F_SANS, 10.5, 7.5, (div_x - tx0) - 18)
+        f_sh = self._fit_font(sheet_lbl, F_MONO_B, 10.5, 8.0, (tx1 - div_x) - 12)
+        f_v = self._fit_font(v_txt, F_SANS, 9.5, 7.5, (tx1 - div_x) - 12)
+
+        self.text(tx0 + 10, ty0 + 14.5, t_txt, font=f_t, fill=INK, anchor="lm", translate=False)
+        self.text(tx0 + 10, ty0 + 44, s_txt, font=f_s, fill=LBL_VAL, anchor="lm", translate=False)
+        self.text(div_x + 7, ty0 + 34, sheet_lbl, font=f_sh, fill=LBL_REF, anchor="la", translate=False)
+        self.text(div_x + 7, ty0 + 48, v_txt, font=f_v, fill=WIRE_PWR if "3.3" in voltage else WIRE_SIG, anchor="la", translate=False)
 
     # --- Basic primitives ---
     def wire(self, x1: float, y1: float, x2: float, y2: float, color=WIRE_SIG, width: float = 2.2) -> None:
-        self.d.line([self._p(x1, y1), self._p(x2, y2)], fill=color, width=int(width * self.S))
+        self._line(x1, y1, x2, y2, color=color, width=width)
 
     def polywire(self, pts: list[tuple[float, float]], color=WIRE_SIG, width: float = 2.2) -> None:
         for a, b in zip(pts, pts[1:]):
             self.wire(a[0], a[1], b[0], b[1], color=color, width=width)
 
     def dot(self, x: float, y: float, color=INK, r: float = 3.6) -> None:
-        S = self.S
-        self.d.ellipse([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], fill=color)
+        self._ellipse(x - r, y - r, x + r, y + r, fill=color, outline=None, width=0)
 
-    def text(self, x: float, y: float, txt: str, font=None, fill=INK, anchor: str = "la") -> None:
-        self.d.text(self._p(x, y), txt, font=font or self.f_val, fill=fill, anchor=anchor)
+    def text(
+        self,
+        x: float,
+        y: float,
+        txt: str,
+        font=None,
+        fill=INK,
+        anchor: str = "la",
+        translate: bool = True,
+    ) -> None:
+        out = self._tr(txt) if translate else txt
+        spec = font or self.f_val
+        self.d.text(self._p(x, y), out, font=self._pil_font(spec), fill=fill, anchor=anchor)
+
+        fam, weight, pt = _font_svg_attrs(spec[0], spec[1])
+        h_anc = {"l": "start", "m": "middle", "r": "end"}.get(anchor[0], "start")
+        # Map Pillow vertical anchors (a=ascender/top, t=top, m=middle, b=bottom/baseline) to SVG dy
+        v_code = anchor[1] if len(anchor) > 1 else "a"
+        if v_code in ("a", "t"):
+            dy_y = y + pt * 0.85
+            dom = ""
+        elif v_code == "m":
+            dy_y = y + pt * 0.35
+            dom = ""
+        else:  # 'b'
+            dy_y = y - pt * 0.15
+            dom = ""
+        self.svg.append(
+            f'  <text x="{x:.1f}" y="{dy_y:.1f}" font-family="{fam}" font-size="{pt:.1f}" '
+            f'font-weight="{weight}" fill="{rgb_hex(fill)}" text-anchor="{h_anc}"{dom}>'
+            f'{xml_escape(out)}</text>'
+        )
 
     def note_box(self, x: float, y: float, w: float, h: float, lines: list[str], title: str = "NOTES") -> None:
-        S = self.S
         w = min(w, 502)  # Keep clear of bottom-right title block (starts at x=560)
-        self.d.rectangle([x * S, y * S, (x + w) * S, (y + h) * S], fill=NOTE_BG, outline=FRAME, width=1 * S)
-        self.text(x + 8, y + 6, title, font=self.f_pin, fill=IC_STROKE)
+        self._rect(x, y, x + w, y + h, fill=NOTE_BG, outline=FRAME, width=1.0)
+        self.text(x + 8, y + 6, self._tr(title), font=self.f_pin, fill=IC_STROKE, translate=False)
         for i, ln in enumerate(lines):
-            f_ln = self._fit_font(ln, F_SANS, 9.5, 8.0, w - 16)
-            self.text(x + 8, y + 23 + i * 15, ln, font=f_ln, fill=LBL_VAL)
+            t_ln = self._tr(ln)
+            f_ln = self._fit_font(t_ln, F_SANS, 9.5, 7.5, w - 16)
+            self.text(x + 8, y + 23 + i * 15, t_ln, font=f_ln, fill=LBL_VAL, translate=False)
 
     # --- Power & Ground ---
     def vcc(self, x: float, y: float, label: str = "+5V") -> None:
@@ -141,8 +279,9 @@ class SchemCanvas:
             self.text(x, y + 29, label, font=self.f_sm, fill=WIRE_GND, anchor="mt")
 
     def net_flag(self, x: float, y: float, label: str, side: str = "right", color=WIRE_SIG) -> None:
-        S = self.S
-        w = max(44, len(label) * 7.2 + 12)
+        t_lbl = self._tr(label)
+        tw = self.d.textlength(t_lbl, font=self._pil_font(self.f_pin)) / self.S
+        w = max(44.0, tw + 18.0)
         if side == "right":
             pts = [(x, y), (x + 8, y - 8), (x + w, y - 8), (x + w, y + 8), (x + 8, y + 8)]
             tx = x + 11
@@ -151,8 +290,8 @@ class SchemCanvas:
             pts = [(x, y), (x - 8, y - 8), (x - w, y - 8), (x - w, y + 8), (x - 8, y + 8)]
             tx = x - 11
             anc = "rm"
-        self.d.polygon([self._p(px, py) for px, py in pts], fill=(240, 253, 250), outline=color, width=int(1.6 * S))
-        self.text(tx, y, label, font=self.f_pin, fill=color, anchor=anc)
+        self._polygon(pts, fill=(240, 253, 250), outline=color, width=1.6)
+        self.text(tx, y, t_lbl, font=self.f_pin, fill=color, anchor=anc, translate=False)
 
     # --- IEEE Circuit Components ---
     def resistor_h(self, x1: float, x2: float, y: float, ref: str = "R1", val: str = "220 Ω") -> None:
@@ -161,7 +300,6 @@ class SchemCanvas:
         bx0, bx1 = cx - body / 2, cx + body / 2
         self.wire(x1, y, bx0, y, color=INK)
         self.wire(bx1, y, x2, y, color=INK)
-        # 6-peak IEEE zig-zag
         pts = [(bx0, y)]
         n = 6
         step = body / n
@@ -200,10 +338,8 @@ class SchemCanvas:
 
     def ldr_v(self, x: float, y1: float, y2: float, ref: str = "LDR1", val: str = "LDR") -> None:
         cy = (y1 + y2) / 2
-        S = self.S
-        self.d.ellipse([(x - 18) * S, (cy - 24) * S, (x + 18) * S, (cy + 24) * S], outline=INK, width=int(1.6 * S))
+        self._ellipse(x - 18, cy - 24, x + 18, cy + 24, fill=None, outline=INK, width=1.6)
         self.resistor_v(x, y1, y2, ref="", val="")
-        # Incoming light arrows on left
         for dy in (-9, 1):
             self._arrow(x - 36, cy + dy - 8, x - 20, cy + dy + 2, color=(217, 119, 6))
         self.text(x + 22, cy - 7, ref, font=self.f_ref, fill=LBL_REF, anchor="lm")
@@ -232,17 +368,15 @@ class SchemCanvas:
         al = 7.5
         a1 = (x2 - al * math.cos(ang - 0.45), y2 - al * math.sin(ang - 0.45))
         a2 = (x2 - al * math.cos(ang + 0.45), y2 - al * math.sin(ang + 0.45))
-        self.d.polygon([self._p(x2, y2), self._p(*a1), self._p(*a2)], fill=color)
+        self._polygon([(x2, y2), a1, a2], fill=color, outline=None, width=0)
 
     def led_h(self, x1: float, x2: float, y: float, ref: str = "D1", val: str = "LED", color=(220, 38, 38)) -> None:
         cx = (x1 + x2) / 2
         self.wire(x1, y, cx - 10, y, color=INK)
         self.wire(cx + 10, y, x2, y, color=INK)
-        S = self.S
         tri = [(cx - 10, y - 9), (cx - 10, y + 9), (cx + 10, y)]
-        self.d.polygon([self._p(px, py) for px, py in tri], fill=(254, 242, 242), outline=INK, width=int(2.0 * S))
+        self._polygon(tri, fill=(254, 242, 242), outline=INK, width=2.0)
         self.wire(cx + 10, y - 9, cx + 10, y + 9, color=INK, width=2.5)
-        # Photon arrows
         self._arrow(cx - 2, y - 12, cx + 6, y - 22, color=color, width=1.6)
         self._arrow(cx + 5, y - 9, cx + 13, y - 19, color=color, width=1.6)
         if ref:
@@ -252,9 +386,8 @@ class SchemCanvas:
         cy = (y1 + y2) / 2
         self.wire(x, y1, x, cy - 10, color=INK)
         self.wire(x, cy + 10, x, y2, color=INK)
-        S = self.S
         tri = [(x - 9, cy - 10), (x + 9, cy - 10), (x, cy + 10)]
-        self.d.polygon([self._p(px, py) for px, py in tri], fill=(254, 242, 242), outline=INK, width=int(2.0 * S))
+        self._polygon(tri, fill=(254, 242, 242), outline=INK, width=2.0)
         self.wire(x - 9, cy + 10, x + 9, cy + 10, color=INK, width=2.5)
         self._arrow(x + 11, cy - 3, x + 21, cy + 4, color=color, width=1.6)
         self._arrow(x + 11, cy + 5, x + 21, cy + 12, color=color, width=1.6)
@@ -266,9 +399,8 @@ class SchemCanvas:
         cy = (y1 + y2) / 2
         self.wire(x, y1, x, cy - 9, color=INK)
         self.wire(x, cy + 9, x, y2, color=INK)
-        S = self.S
         tri = [(x - 8, cy + 9), (x + 8, cy + 9), (x, cy - 9)]
-        self.d.polygon([self._p(px, py) for px, py in tri], fill=(241, 245, 249), outline=INK, width=int(2.0 * S))
+        self._polygon(tri, fill=(241, 245, 249), outline=INK, width=2.0)
         self.wire(x - 8, cy - 9, x + 8, cy - 9, color=INK, width=2.4)
         self.text(x + 12, cy - 6, ref, font=self.f_ref, fill=LBL_REF, anchor="lm")
         self.text(x + 12, cy + 7, val, font=self.f_sm, fill=LBL_VAL, anchor="lm")
@@ -296,16 +428,12 @@ class SchemCanvas:
         self.text(x + 18, cy + 8, val, font=self.f_val, fill=LBL_VAL, anchor="lm")
 
     def npn_bjt(self, cx: float, cy: float, ref: str = "Q1", val: str = "S8050 NPN") -> dict[str, tuple[float, float]]:
-        S = self.S
         r = 22
-        self.d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=(255, 255, 255), outline=INK, width=int(2.0 * S))
-        # Base bar
+        self._ellipse(cx - r, cy - r, cx + r, cy + r, fill=(255, 255, 255), outline=INK, width=2.0)
         self.wire(cx - 28, cy, cx - 8, cy, color=INK, width=2.2)
         self.wire(cx - 8, cy - 12, cx - 8, cy + 12, color=INK, width=3.0)
-        # Collector (top right)
         self.wire(cx - 8, cy - 5, cx + 10, cy - 15, color=INK, width=2.2)
         self.wire(cx + 10, cy - 15, cx + 10, cy - 30, color=INK, width=2.2)
-        # Emitter (bottom right with outward arrow)
         self._arrow(cx - 8, cy + 5, cx + 10, cy + 15, color=INK, width=2.2)
         self.wire(cx + 10, cy + 15, cx + 10, cy + 30, color=INK, width=2.2)
         self.text(cx + 26, cy - 7, ref, font=self.f_ref, fill=LBL_REF, anchor="lm")
@@ -313,10 +441,9 @@ class SchemCanvas:
         return {"B": (cx - 28, cy), "C": (cx + 10, cy - 30), "E": (cx + 10, cy + 30)}
 
     def motor(self, cx: float, cy: float, ref: str = "M1", val: str = "DC Motor") -> dict[str, tuple[float, float]]:
-        S = self.S
         r = 22
-        self.d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=(240, 249, 255), outline=INK, width=int(2.2 * S))
-        self.text(cx, cy, "M", font=self.f_title, fill=INK, anchor="mm")
+        self._ellipse(cx - r, cy - r, cx + r, cy + r, fill=(240, 249, 255), outline=INK, width=2.2)
+        self.text(cx, cy, "M", font=self.f_title, fill=INK, anchor="mm", translate=False)
         self.wire(cx, cy - r, cx, cy - r - 12, color=INK)
         self.wire(cx, cy + r, cx, cy + r + 12, color=INK)
         self.text(cx + r + 8, cy - 6, ref, font=self.f_ref, fill=LBL_REF, anchor="lm")
@@ -325,13 +452,18 @@ class SchemCanvas:
 
     def buzzer(self, cx: float, cy: float, ref: str = "BZ1", val: str = "Buzzer") -> dict[str, tuple[float, float]]:
         S = self.S
-        self.d.pieslice([(cx - 18) * S, (cy - 18) * S, (cx + 18) * S, (cy + 18) * S], 90, 270, fill=(241, 245, 249), outline=INK, width=int(2.0 * S))
-        self.wire(cx, cy - 18, cx, cy + 18, color=INK, width=2.2)
-        self.wire(cx, cy - 10, cx + 18, cy - 10, color=INK)
-        self.wire(cx, cy + 10, cx + 18, cy + 10, color=INK)
+        r = 18
+        self.d.pieslice([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], 90, 270, fill=(241, 245, 249), outline=INK, width=int(2.0 * S))
+        self.svg.append(
+            f'  <path d="M {cx:.1f},{cy - r:.1f} A {r},{r} 0 0,0 {cx:.1f},{cy + r:.1f} Z" '
+            f'fill="{rgb_hex((241, 245, 249))}" stroke="{rgb_hex(INK)}" stroke-width="2.0"/>'
+        )
+        self.wire(cx, cy - r, cx, cy + r, color=INK, width=2.2)
+        self.wire(cx, cy - 10, cx + r, cy - 10, color=INK)
+        self.wire(cx, cy + 10, cx + r, cy + 10, color=INK)
         self.text(cx - 22, cy - 6, ref, font=self.f_ref, fill=LBL_REF, anchor="rm")
         self.text(cx - 22, cy + 8, val, font=self.f_val, fill=LBL_VAL, anchor="rm")
-        return {"p1": (cx + 18, cy - 10), "p2": (cx + 18, cy + 10)}
+        return {"p1": (cx + r, cy - 10), "p2": (cx + r, cy + 10)}
 
     def cap_v(self, x: float, y1: float, y2: float, ref: str = "C1", val: str = "100 nF") -> None:
         cy = (y1 + y2) / 2
@@ -354,25 +486,29 @@ class SchemCanvas:
         right_pins: list[str] | None = None,
         fill=IC_FILL,
     ) -> dict[str, tuple[float, float]]:
-        """KiCad/schemdraw IC box returning exact external stub endpoint coordinates keyed by pin label."""
-        S = self.S
-        self.d.rectangle([x * S, y * S, (x + w) * S, (y + h) * S], fill=fill, outline=IC_STROKE, width=2 * S)
+        """KiCad/schemdraw IC box returning exact external stub endpoint coordinates keyed by original pin label."""
+        self._rect(x, y, x + w, y + h, fill=fill, outline=IC_STROKE, width=2.0)
         self.text(x + 6, y - 5, ref, font=self.f_ref, fill=LBL_REF, anchor="lb")
-        self.text(x + w / 2, y + 14, name, font=self.f_ic, fill=IC_STROKE, anchor="mt")
-        self.d.line([(x + 6) * S, (y + 32) * S, (x + w - 6) * S, (y + 32) * S], fill=(226, 200, 180), width=1 * S)
+        t_name = self._tr(name)
+        f_nm = self._fit_font(t_name, F_SANS_B, 13.0, 9.0, w - 12)
+        self.text(x + w / 2, y + 12, t_name, font=f_nm, fill=IC_STROKE, anchor="mt", translate=False)
+        self._line(x + 6, y + 32, x + w - 6, y + 32, color=(226, 200, 180), width=1.0)
 
         anchors: dict[str, tuple[float, float]] = {}
         lp = left_pins or []
         rp = right_pins or []
         top_pad = 48
         usable = h - top_pad - 16
+        max_pin_w = (w / 2 - 10) if (lp and rp) else (w - 14)
 
         if lp:
             step = usable / max(1, len(lp) - 1) if len(lp) > 1 else 0
             for i, p in enumerate(lp):
                 py = y + top_pad + (i * step if len(lp) > 1 else usable / 2)
                 self.wire(x - 16, py, x, py, color=INK, width=2.0)
-                self.text(x + 6, py, p, font=self.f_pin, fill=INK, anchor="lm")
+                tp = self._tr(p)
+                fp = self._fit_font(tp, F_MONO_B, 10.5, 7.8, max_pin_w)
+                self.text(x + 6, py, tp, font=fp, fill=INK, anchor="lm", translate=False)
                 anchors[f"L:{p}"] = (x - 16, py)
 
         if rp:
@@ -380,22 +516,43 @@ class SchemCanvas:
             for i, p in enumerate(rp):
                 py = y + top_pad + (i * step if len(rp) > 1 else usable / 2)
                 self.wire(x + w, py, x + w + 16, py, color=INK, width=2.0)
-                self.text(x + w - 6, py, p, font=self.f_pin, fill=INK, anchor="rm")
+                tp = self._tr(p)
+                fp = self._fit_font(tp, F_MONO_B, 10.5, 7.8, max_pin_w)
+                self.text(x + w - 6, py, tp, font=fp, fill=INK, anchor="rm", translate=False)
                 anchors[f"R:{p}"] = (x + w + 16, py)
 
         return anchors
 
-    def save(self, path: str) -> None:
+    def save_png(self, path: str) -> None:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         final = self.img.resize((self.W, self.H), Image.Resampling.LANCZOS)
         final.save(path, "PNG", optimize=True)
+
+    def save_svg(self, path: str) -> None:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        content = "\n".join(self.svg) + "\n</svg>\n"
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(content)
+
+    def save(self, png_path: str, svg_path: str | None = None) -> None:
+        self.save_png(png_path)
+        if svg_path is None:
+            # Auto-emit matching vector SVG for all component schematics (EN + PL)
+            parent = os.path.dirname(png_path)
+            stem = os.path.splitext(os.path.basename(png_path))[0]
+            if parent == COMP_PNG_EN:
+                svg_path = os.path.join(COMP_SVG_EN, f"{stem}.svg")
+            elif parent == COMP_PNG_PL:
+                svg_path = os.path.join(COMP_SVG_PL, f"{stem}.svg")
+        if svg_path:
+            self.save_svg(svg_path)
 
 
 # ============================================================================
 # Helper for standard 2-block / 3-block sensor schematics + bespoke circuits
 # ============================================================================
 def draw_standard_uno_module(
-    out_path: str,
+    png_path: str,
     sheet: str,
     title: str,
     sub: str,
@@ -406,8 +563,10 @@ def draw_standard_uno_module(
     notes: list[str] | None = None,
     mcu_name: str = "ARDUINO UNO R3",
     voltage: str = "5 V Logic",
+    lang: str | None = None,
+    svg_path: str | None = None,
 ) -> None:
-    c = SchemCanvas(title, sub, sheet, voltage=voltage)
+    c = SchemCanvas(title, sub, sheet, voltage=voltage, lang=lang)
     uno_pins = [u for u, _, _ in conns]
     mod_pins = [m for _, m, _ in conns]
     u1_h = max(210, 62 + len(uno_pins) * 34)
@@ -438,14 +597,17 @@ def draw_standard_uno_module(
         extra_fn(c, u1, u2)
 
     if notes:
-        c.note_box(40, 442, 520, 118, notes)
-    c.save(out_path)
+        c.note_box(40, 442, 502, 118, notes)
+    c.save(png_path, svg_path)
 
 
 # ============================================================================
-# 30 Component Lesson Electrical Schematics
+# 30 Component Lesson Electrical Schematics (EN + PL, SVG + PNG)
 # ============================================================================
-def build_component_schematics() -> None:
+def build_component_schematics(lang: str = "en") -> None:
+    global CURRENT_LANG
+    CURRENT_LANG = lang
+    COMP_OUT = COMP_PNG_EN if lang == "en" else COMP_PNG_PL
     os.makedirs(COMP_OUT, exist_ok=True)
 
     # 01 - Breadboard, LED & 220 Ohm resistor
@@ -1122,9 +1284,12 @@ def build_component_schematics() -> None:
 
 
 # ============================================================================
-# 10 Kit 03 4WD Smart Robot Car Electrical Schematics
+# 10 Kit 03 4WD Smart Robot Car Electrical Schematics (EN + PL)
 # ============================================================================
-def build_kit03_schematics() -> None:
+def build_kit03_schematics(lang: str = "en") -> None:
+    global CURRENT_LANG
+    CURRENT_LANG = lang
+    KIT3_OUT = KIT3_PNG_EN if lang == "en" else KIT3_PNG_PL
     os.makedirs(KIT3_OUT, exist_ok=True)
 
     # 00 - Dual-Domain Power Architecture
@@ -1312,12 +1477,16 @@ def build_kit03_schematics() -> None:
 
 
 def main() -> None:
-    build_component_schematics()
-    build_kit03_schematics()
-    n_comp = len([f for f in os.listdir(COMP_OUT) if f.endswith(".png")])
-    n_kit3 = len([f for f in os.listdir(KIT3_OUT) if f.endswith(".png")])
-    print(f"Generated {n_comp} component schematics in {COMP_OUT}/")
-    print(f"Generated {n_kit3} Kit 03 schematics in {KIT3_OUT}/")
+    for lang in ("en", "pl"):
+        build_component_schematics(lang)
+        build_kit03_schematics(lang)
+
+    print(f"Component EN SVG: {len([f for f in os.listdir(COMP_SVG_EN) if f.endswith('.svg')])} -> {COMP_SVG_EN}/")
+    print(f"Component PL SVG: {len([f for f in os.listdir(COMP_SVG_PL) if f.endswith('.svg')])} -> {COMP_SVG_PL}/")
+    print(f"Component EN PNG: {len([f for f in os.listdir(COMP_PNG_EN) if f.endswith('.png')])} -> {COMP_PNG_EN}/")
+    print(f"Component PL PNG: {len([f for f in os.listdir(COMP_PNG_PL) if f.endswith('.png')])} -> {COMP_PNG_PL}/")
+    print(f"Kit 03 EN PNG:    {len([f for f in os.listdir(KIT3_PNG_EN) if f.endswith('.png')])} -> {KIT3_PNG_EN}/")
+    print(f"Kit 03 PL PNG:    {len([f for f in os.listdir(KIT3_PNG_PL) if f.endswith('.png')])} -> {KIT3_PNG_PL}/")
 
 
 if __name__ == "__main__":

@@ -53,7 +53,7 @@ Wewnątrz `potentiometer` znajduje się ścieżka oporowa (zwykle **10 kΩ**) mi
 
 ## Okablowanie
 
-![Schemat: potencjometr na A0 i ściemnianie LED przez PWM na D9](../images/05-potentiometer-analog-input.svg)
+![Schemat: potencjometr na A0 i ściemnianie LED przez PWM na D9](../images/pl/05-potentiometer-analog-input.svg)
 
 | Arduino Uno | Pin elementu | Uwagi |
 |-------------|--------------|-------|
@@ -65,7 +65,7 @@ Wewnątrz `potentiometer` znajduje się ścieżka oporowa (zwykle **10 kΩ**) mi
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 05 — Potencjometr jako wejście analogowe (ADC i ściemniacz PWM)](../images/schematics/05-potentiometer-analog-input.png)
+![Schemat ideowy — Lekcja 05 — Potencjometr jako wejście analogowe (ADC i ściemniacz PWM)](../images/schematics/pl/05-potentiometer-analog-input.png)
 
 ## Minimalny szkic
 

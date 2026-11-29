@@ -58,7 +58,7 @@ Zrozumieć, jak dwukanałowy mostek H **`l298n-motor-driver`** steruje zarówno 
 
 ## Okablowanie
 
-![Schemat: sterownik L298N z silnikami TT na bezkonfliktowej mapie Kit 03 (D5/D6 PWM, D4/D7/D8/D12)](../images/29-l298n-tt-motors-and-shield.svg)
+![Schemat: sterownik L298N z silnikami TT na bezkonfliktowej mapie Kit 03 (D5/D6 PWM, D4/D7/D8/D12)](../images/pl/29-l298n-tt-motors-and-shield.svg)
 
 | Arduino Uno *(lub `sensor-shield-v5`)* | `l298n-motor-driver` | Funkcja |
 |----------------------------------------|----------------------|---------|
@@ -72,7 +72,7 @@ Zrozumieć, jak dwukanałowy mostek H **`l298n-motor-driver`** steruje zarówno 
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 29 — Sterownik L298N, silniki TT i nakładka Sensor Shield V5](../images/schematics/29-l298n-tt-motors-and-shield.png)
+![Schemat ideowy — Lekcja 29 — Sterownik L298N, silniki TT i nakładka Sensor Shield V5](../images/schematics/pl/29-l298n-tt-motors-and-shield.png)
 
 ## Minimalny szkic (test na podniesionych kołach — mapa Kit 03)
 

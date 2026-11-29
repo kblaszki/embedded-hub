@@ -61,7 +61,7 @@ Wewnątrz układu są **dwa** 8-bitowe rejestry:
 
 ## Okablowanie
 
-![Schemat: rejestr przesuwny 74HC595 sterujący 8 diodami LED z 3 pinów Arduino](../images/16-74hc595-shift-register.svg)
+![Schemat: rejestr przesuwny 74HC595 sterujący 8 diodami LED z 3 pinów Arduino](../images/pl/16-74hc595-shift-register.svg)
 
 | Arduino Uno | Pin `74hc595` | Uwagi |
 |-------------|---------------|-------|
@@ -74,7 +74,7 @@ Wewnątrz układu są **dwa** 8-bitowe rejestry:
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 16 — Rejestr przesuwny 74HC595 (3 piny → 8 wyjść)](../images/schematics/16-74hc595-shift-register.png)
+![Schemat ideowy — Lekcja 16 — Rejestr przesuwny 74HC595 (3 piny → 8 wyjść)](../images/schematics/pl/16-74hc595-shift-register.png)
 
 ## Minimalny szkic (wąż LED + licznik binarny 8-bit)
 

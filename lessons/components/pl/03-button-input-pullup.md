@@ -60,7 +60,7 @@ Styki mechaniczne „brzęczą” przez kilka milisekund przy wciśnięciu/puszc
 
 ## Okablowanie
 
-![Schemat: przycisk taktowy i key-switch z INPUT_PULLUP](../images/03-button-input-pullup.svg)
+![Schemat: przycisk taktowy i key-switch z INPUT_PULLUP](../images/pl/03-button-input-pullup.svg)
 
 | MCU | Część | Uwagi |
 |-----|-------|-------|
@@ -73,7 +73,7 @@ Przyciski taktowe często „przeskakują” przez rów breadboardu; sprawdź ci
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 03 — Przycisk z INPUT_PULLUP](../images/schematics/03-button-input-pullup.png)
+![Schemat ideowy — Lekcja 03 — Przycisk z INPUT_PULLUP](../images/schematics/pl/03-button-input-pullup.png)
 
 ## Minimalny szkic
 

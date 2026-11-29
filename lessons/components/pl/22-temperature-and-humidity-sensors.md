@@ -50,7 +50,7 @@ Porównać wszystkie **pięć** czujników temperatury i wilgotności z inwentar
 
 ## Okablowanie
 
-![Schemat: czujniki temperatury (LM35/NTC na A0, DS18B20 na D4, DHT na D2) oraz LED alarmowa na D8](../images/22-temperature-and-humidity-sensors.svg)
+![Schemat: czujniki temperatury (LM35/NTC na A0, DS18B20 na D4, DHT na D2) oraz LED alarmowa na D8](../images/pl/22-temperature-and-humidity-sensors.svg)
 
 | Czujnik | Uno `VCC` | Uno `GND` | Pin sygnałowy Uno | Dodatkowy element |
 |---------|-----------|-----------|-------------------|-------------------|
@@ -62,7 +62,7 @@ Porównać wszystkie **pięć** czujników temperatury i wilgotności z inwentar
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 22 — Czujniki temperatury i wilgotności (NTC, LM35, DS18B20, DHT)](../images/schematics/22-temperature-and-humidity-sensors.png)
+![Schemat ideowy — Lekcja 22 — Czujniki temperatury i wilgotności (NTC, LM35, DS18B20, DHT)](../images/schematics/pl/22-temperature-and-humidity-sensors.png)
 
 ## Minimalny szkic (bez bibliotek: `lm35` na `A0` + LED przegrzania na `D8`)
 

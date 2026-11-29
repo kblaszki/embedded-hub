@@ -52,7 +52,7 @@ Poznać wszystkie sześć czujników magnetycznych z inwentarza — kruche szkla
 
 ## Okablowanie
 
-![Schemat: kontaktron / czujnik Halla (D2 i A0) z diodą LED PWM (D9)](../images/11-magnetic-hall-and-reed-sensors.svg)
+![Schemat: kontaktron / czujnik Halla (D2 i A0) z diodą LED PWM (D9)](../images/pl/11-magnetic-hall-and-reed-sensors.svg)
 
 | Arduino Uno | Czujnik / Część | Uwagi |
 |-------------|-----------------|-------|
@@ -64,7 +64,7 @@ Poznać wszystkie sześć czujników magnetycznych z inwentarza — kruche szkla
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 11 — Czujniki magnetyczne: kontaktrony i czujniki Halla](../images/schematics/11-magnetic-hall-and-reed-sensors.png)
+![Schemat ideowy — Lekcja 11 — Czujniki magnetyczne: kontaktrony i czujniki Halla](../images/schematics/pl/11-magnetic-hall-and-reed-sensors.png)
 
 ## Minimalny szkic (obsługuje moduły cyfrowe i liniowe)
 

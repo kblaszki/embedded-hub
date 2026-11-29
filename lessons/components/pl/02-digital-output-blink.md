@@ -49,7 +49,7 @@ Wgrać szkic, który przełącza pin cyfrowy HIGH/LOW, żeby LED migała. Zrozum
 
 ## Okablowanie
 
-![Schemat: miganie wyjścia cyfrowego (D8 -> 220 Ohm -> LED)](../images/02-digital-output-blink.svg)
+![Schemat: miganie wyjścia cyfrowego (D8 -> 220 Ohm -> LED)](../images/pl/02-digital-output-blink.svg)
 
 ### Część A — tylko dioda wbudowana
 
@@ -67,7 +67,7 @@ W tej lekcji **nie** zasilaj LED z `5V` — źródłem musi być GPIO, żeby szk
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 02 — Miganie wyjścia cyfrowego](../images/schematics/02-digital-output-blink.png)
+![Schemat ideowy — Lekcja 02 — Miganie wyjścia cyfrowego](../images/schematics/pl/02-digital-output-blink.png)
 
 ## Minimalny szkic
 

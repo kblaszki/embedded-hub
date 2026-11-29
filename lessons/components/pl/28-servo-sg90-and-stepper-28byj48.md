@@ -55,7 +55,7 @@ Wewnątrz niebieskiej obudowy znajduje się silnik DC, przekładnia, potencjomet
 
 ## Okablowanie
 
-![Schemat: serwo SG90 na D9 i silnik krokowy 28BYJ-48 ze sterownikiem ULN2003 na D4..D7 z zewnętrznym 5 V](../images/28-servo-sg90-and-stepper-28byj48.svg)
+![Schemat: serwo SG90 na D9 i silnik krokowy 28BYJ-48 ze sterownikiem ULN2003 na D4..D7 z zewnętrznym 5 V](../images/pl/28-servo-sg90-and-stepper-28byj48.svg)
 
 | Arduino Uno | `servo-sg90` | `uln2003-stepper-driver` | Zewnętrzna szyna 5 V |
 |-------------|--------------|--------------------------|----------------------|
@@ -66,7 +66,7 @@ Wewnątrz niebieskiej obudowy znajduje się silnik DC, przekładnia, potencjomet
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 28 — Mikroserwo (SG90) i silnik krokowy (28BYJ-48 + ULN2003)](../images/schematics/28-servo-sg90-and-stepper-28byj48.png)
+![Schemat ideowy — Lekcja 28 — Mikroserwo (SG90) i silnik krokowy (28BYJ-48 + ULN2003)](../images/schematics/pl/28-servo-sg90-and-stepper-28byj48.png)
 
 ## Minimalny szkic (ruch `servo-sg90` + pół obrotu `28BYJ-48` w obie strony)
 

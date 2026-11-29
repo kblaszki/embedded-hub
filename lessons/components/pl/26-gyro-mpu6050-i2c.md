@@ -49,7 +49,7 @@ Zrozumieć, jak 6-osiowy czujnik MEMS IMU (`gyro-module`, klasa GY-521 / MPU6050
 
 ## Okablowanie
 
-![Schemat: 6-osiowy żyroskop MPU6050 po I2C A4/A5 z diodą przechyłu na D8](../images/26-gyro-mpu6050-i2c.svg)
+![Schemat: 6-osiowy żyroskop MPU6050 po I2C A4/A5 z diodą przechyłu na D8](../images/pl/26-gyro-mpu6050-i2c.svg)
 
 | Arduino Uno | `gyro-module` (GY-521) | Uwagi |
 |-------------|------------------------|-------|
@@ -62,7 +62,7 @@ Zrozumieć, jak 6-osiowy czujnik MEMS IMU (`gyro-module`, klasa GY-521 / MPU6050
 
 ## Schemat ideowy
 
-![Schemat ideowy — Lekcja 26 — 6-osiowy żyroskop i akcelerometr MPU6050 (I2C)](../images/schematics/26-gyro-mpu6050-i2c.png)
+![Schemat ideowy — Lekcja 26 — 6-osiowy żyroskop i akcelerometr MPU6050 (I2C)](../images/schematics/pl/26-gyro-mpu6050-i2c.png)
 
 ## Minimalny szkic (bez bibliotek zewnętrznych — czyste `Wire.h`)
 
