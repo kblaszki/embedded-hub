@@ -5,7 +5,9 @@
   "scripts": {
     "capture-preview": "node scripts/wokwi-preview/capture.mjs",
     "capture-preview:all": "node scripts/wokwi-preview/capture-all.mjs",
-    "validate-project-docs": "node scripts/validate-project-docs.mjs"
+    "validate-project-docs": "node scripts/validate-project-docs.mjs",
+    "docs:dev": "npm --prefix site run dev",
+    "docs:build": "npm --prefix site run build"
   },
   "devDependencies": {
     "playwright": "^1.49.1"

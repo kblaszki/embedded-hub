@@ -1,0 +1,87 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+---
+
+<Default {...Astro.props}><slot /></Default>
+
+<script>
+  import mermaid from 'mermaid';
+
+  let mermaidReady = false;
+  let serial = 0;
+
+  function bootCatalog() {
+    document.querySelectorAll<HTMLElement>('[data-catalog]').forEach((root) => {
+      if (root.dataset.ready === '1') return;
+      root.dataset.ready = '1';
+      const input = root.querySelector<HTMLInputElement>('[data-catalog-q]');
+      const cards = [...root.querySelectorAll<HTMLElement>('[data-part]')];
+      const sections = [...root.querySelectorAll<HTMLElement>('[data-section]')];
+      const chips = [...root.querySelectorAll<HTMLButtonElement>('[data-chip]')];
+      let category = 'all';
+
+      const apply = () => {
+        const query = (input?.value || '').trim().toLowerCase();
+        for (const card of cards) {
+          const text = card.dataset.part || '';
+          const section = card.closest<HTMLElement>('[data-section]')?.dataset.section;
+          const categoryOk = category === 'all' || section === category;
+          const queryOk = !query || text.includes(query);
+          card.hidden = !(categoryOk && queryOk);
+        }
+        for (const section of sections) {
+          section.hidden = ![...section.querySelectorAll<HTMLElement>('[data-part]')].some((card) => !card.hidden);
+        }
+      };
+
+      input?.addEventListener('input', apply);
+      for (const chip of chips) {
+        chip.addEventListener('click', () => {
+          category = chip.dataset.chip || 'all';
+          for (const other of chips) other.setAttribute('aria-pressed', other === chip ? 'true' : 'false');
+          apply();
+        });
+      }
+    });
+  }
+
+  function mermaidGraph(pre: HTMLElement): string {
+    const lines = [...pre.querySelectorAll<HTMLElement>('.ec-line')];
+    if (lines.length) return lines.map((line) => line.textContent || '').join('\n');
+    return pre.textContent || '';
+  }
+
+  async function bootMermaid() {
+    const blocks = [...document.querySelectorAll<HTMLElement>('pre code.language-mermaid, pre code.language-mmd, pre[data-language="mermaid"], pre[data-language="mmd"]')];
+    if (!blocks.length) return;
+    if (!mermaidReady) {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      mermaid.initialize({ startOnLoad: false, securityLevel: 'antiscript', theme: dark ? 'dark' : 'default' });
+      mermaidReady = true;
+    }
+    for (const block of blocks) {
+      const pre = block.closest('pre');
+      if (!pre || pre.dataset.mermaidDone) continue;
+      pre.dataset.mermaidDone = '1';
+      const holder = document.createElement('div');
+      holder.className = 'mermaid-diagram';
+      try {
+        const rendered = await mermaid.render(`hubmmd${serial++}`, mermaidGraph(pre));
+        holder.innerHTML = rendered.svg;
+        const frame = pre.closest('figure');
+        (frame || pre).replaceWith(holder);
+      } catch (error) {
+        console.error(error);
+        delete pre.dataset.mermaidDone;
+      }
+    }
+  }
+
+  function boot() {
+    bootCatalog();
+    void bootMermaid();
+  }
+
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>

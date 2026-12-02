@@ -8,6 +8,18 @@ Monorepo for embedded firmware projects: Arduino Uno today, ESP32 and robotics l
 2. Open the project sketch folder in **Arduino IDE** (`File → Open`).
 3. Select board and serial port, then **Upload**.
 
+## Notes site
+
+Browse the inventory, lessons, and projects as a bilingual site (English `/en/`, Polish `/pl/`):
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+Kit 01 and the project write-ups are English. On the Polish site those pages fall back to the English text. Details: [site/README.md](site/README.md).
+
 ## Project layout
 
 All firmware lives under `projects/`. Each project uses this naming pattern:
