@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img">
 <title>SG90 wiring</title>
 <desc>D9 to the orange wire, 5 V to red, GND to brown.</desc>
-<rect width="1100" height="560" fill="#f4f6f8"/>
+<rect x="0" y="0" width="1100" height="560" fill="#f4f6f8"/>
 <rect x="24.0" y="120.0" width="500.0" height="250.0" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
 <rect x="32.0" y="223.0" width="36.0" height="44.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
 <circle cx="102.0" cy="334.0" r="16.0" fill="#111827" stroke="none" stroke-width="0"/>
@@ -54,17 +54,17 @@
 <rect x="807.5" y="234.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
 <rect x="817.5" y="234.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
 <rect x="827.5" y="234.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
-<text x="812.0" y="270.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
-<text x="812.0" y="286.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >brown</text>
-<text x="822.0" y="270.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >+5V</text>
+<text x="808.0" y="270.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="812.0" y="544.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >brown</text>
+<text x="808.0" y="270.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >+5V</text>
 <text x="822.0" y="286.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >red</text>
-<text x="832.0" y="270.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SIG</text>
+<text x="808.0" y="270.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SIG</text>
 <text x="832.0" y="286.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >orange</text>
-<path d="M 184.5 386.0 L 184.5 402.0 L 184.5 454.0 L 560.0 454.0 L 560.0 230.0 L 806.0 230.0 L 822.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 184.5 386.0 L 184.5 402.0 L 184.5 454.0 L 560.0 454.0 L 560.0 230.0 L 806.0 230.0 L 822.0 230.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 464.7 104.0 L 464.7 88.0 L 464.7 70.0 L 569.0 70.0 L 569.0 230.0 L 796.0 230.0 L 812.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 464.7 104.0 L 464.7 88.0 L 464.7 70.0 L 569.0 70.0 L 569.0 230.0 L 796.0 230.0 L 812.0 230.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 328.0 104.0 L 328.0 88.0 L 328.0 58.0 L 578.0 58.0 L 578.0 230.0 L 816.0 230.0 L 832.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 328.0 104.0 L 328.0 88.0 L 328.0 58.0 L 578.0 58.0 L 578.0 230.0 L 816.0 230.0 L 832.0 230.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184.5 386.0 L 184.5 442.0 L 822.0 442.0 L 822.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184.5 386.0 L 184.5 442.0 L 822.0 442.0 L 822.0 230.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 464.7 104.0 L 464.7 76.0 L 540.0 76.0 L 540.0 410.0 L 812.0 410.0 L 812.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 464.7 104.0 L 464.7 76.0 L 540.0 76.0 L 540.0 410.0 L 812.0 410.0 L 812.0 230.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 328.0 104.0 L 328.0 44.0 L 572.0 44.0 L 572.0 474.0 L 832.0 474.0 L 832.0 230.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 328.0 104.0 L 328.0 44.0 L 572.0 44.0 L 572.0 474.0 L 832.0 474.0 L 832.0 230.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="550.0" y="544.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Three separate wires. The horn is the output shaft.</text>
 </svg>

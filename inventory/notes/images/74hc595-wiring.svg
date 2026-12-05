@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -84 1200 724" role="img">
 <title>74HC595 wiring</title>
 <desc>Each supply pin has its own wire.</desc>
-<rect width="1200" height="640" fill="#f4f6f8"/>
+<rect x="0" y="-84" width="1200" height="724" fill="#f4f6f8"/>
 <rect x="24.0" y="160.0" width="500.0" height="250.0" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
 <rect x="32.0" y="263.0" width="36.0" height="44.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
 <circle cx="102.0" cy="374.0" r="16.0" fill="#111827" stroke="none" stroke-width="0"/>
@@ -71,26 +71,26 @@
 <text x="750.0" y="301.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >7 Q7</text>
 <text x="750.0" y="329.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >8 GND</text>
 <text x="960.0" y="133.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >16 VCC</text>
-<text x="960.0" y="161.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >15 Q0</text>
-<text x="960.0" y="189.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >14 DS</text>
-<text x="960.0" y="217.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >13 OE</text>
-<text x="960.0" y="245.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >12 STCP</text>
-<text x="960.0" y="273.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >11 SHCP</text>
-<text x="960.0" y="301.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >10 MR</text>
-<text x="960.0" y="329.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >9 Q7S</text>
-<path d="M 184.5 426.0 L 184.5 442.0 L 184.5 494.0 L 560.0 494.0 L 560.0 494.0 L 972.0 494.0 L 972.0 128.0 L 956.0 128.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 184.5 426.0 L 184.5 442.0 L 184.5 494.0 L 560.0 494.0 L 560.0 494.0 L 972.0 494.0 L 972.0 128.0 L 956.0 128.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 184.5 426.0 L 184.5 442.0 L 184.5 505.0 L 569.0 505.0 L 569.0 505.0 L 972.0 505.0 L 972.0 296.0 L 956.0 296.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 184.5 426.0 L 184.5 442.0 L 184.5 505.0 L 569.0 505.0 L 569.0 505.0 L 972.0 505.0 L 972.0 296.0 L 956.0 296.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 464.7 144.0 L 464.7 128.0 L 464.7 98.0 L 578.0 98.0 L 578.0 324.0 L 738.0 324.0 L 754.0 324.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 464.7 144.0 L 464.7 128.0 L 464.7 98.0 L 578.0 98.0 L 578.0 324.0 L 738.0 324.0 L 754.0 324.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 218.7 426.0 L 218.7 442.0 L 218.7 527.0 L 587.0 527.0 L 587.0 527.0 L 972.0 527.0 L 972.0 212.0 L 956.0 212.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 218.7 426.0 L 218.7 442.0 L 218.7 527.0 L 587.0 527.0 L 587.0 527.0 L 972.0 527.0 L 972.0 212.0 L 956.0 212.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 382.7 144.0 L 382.7 128.0 L 382.7 74.0 L 596.0 74.0 L 596.0 538.0 L 972.0 538.0 L 972.0 184.0 L 956.0 184.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 382.7 144.0 L 382.7 128.0 L 382.7 74.0 L 596.0 74.0 L 596.0 538.0 L 972.0 538.0 L 972.0 184.0 L 956.0 184.0" fill="none" stroke="#0f766e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 410.0 144.0 L 410.0 128.0 L 410.0 62.0 L 605.0 62.0 L 605.0 549.0 L 972.0 549.0 L 972.0 268.0 L 956.0 268.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 410.0 144.0 L 410.0 128.0 L 410.0 62.0 L 605.0 62.0 L 605.0 549.0 L 972.0 549.0 L 972.0 268.0 L 956.0 268.0" fill="none" stroke="#9d174d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 300.7 144.0 L 300.7 128.0 L 300.7 50.0 L 614.0 50.0 L 614.0 560.0 L 972.0 560.0 L 972.0 240.0 L 956.0 240.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 300.7 144.0 L 300.7 128.0 L 300.7 50.0 L 614.0 50.0 L 614.0 560.0 L 972.0 560.0 L 972.0 240.0 L 956.0 240.0" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="956.0" y="161.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >15 Q0</text>
+<text x="956.0" y="189.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >14 DS</text>
+<text x="956.0" y="217.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >13 OE</text>
+<text x="956.0" y="245.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >12 STCP</text>
+<text x="956.0" y="273.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >11 SHCP</text>
+<text x="956.0" y="301.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >10 MR</text>
+<text x="956.0" y="329.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >9 Q7S</text>
+<path d="M 184.5 426.0 L 184.5 450.0 L 970.0 450.0 L 970.0 128.0 L 956.0 128.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184.5 426.0 L 184.5 450.0 L 970.0 450.0 L 970.0 128.0 L 956.0 128.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184.5 426.0 L 200.5 426.0 L 200.5 482.0 L 1130.0 482.0 L 1130.0 296.0 L 956.0 296.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184.5 426.0 L 200.5 426.0 L 200.5 482.0 L 1130.0 482.0 L 1130.0 296.0 L 956.0 296.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 464.7 144.0 L 464.7 98.0 L 578.0 98.0 L 578.0 324.0 L 754.0 324.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 464.7 144.0 L 464.7 98.0 L 578.0 98.0 L 578.0 324.0 L 754.0 324.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 218.7 426.0 L 218.7 514.0 L 1034.0 514.0 L 1034.0 212.0 L 956.0 212.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 218.7 426.0 L 218.7 514.0 L 1034.0 514.0 L 1034.0 212.0 L 956.0 212.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 382.7 144.0 L 382.7 8.0 L 1002.0 8.0 L 1002.0 184.0 L 956.0 184.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 382.7 144.0 L 382.7 8.0 L 1002.0 8.0 L 1002.0 184.0 L 956.0 184.0" fill="none" stroke="#0f766e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 410.0 144.0 L 410.0 -24.0 L 1098.0 -24.0 L 1098.0 268.0 L 956.0 268.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 410.0 144.0 L 410.0 -24.0 L 1098.0 -24.0 L 1098.0 268.0 L 956.0 268.0" fill="none" stroke="#9d174d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300.7 144.0 L 300.7 -56.0 L 1066.0 -56.0 L 1066.0 240.0 L 956.0 240.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300.7 144.0 L 300.7 -56.0 L 1066.0 -56.0 L 1066.0 240.0 L 956.0 240.0" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="600.0" y="624.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Pin 16 and pin 10 each go to 5 V. Pin 8 and pin 13 each go to GND.</text>
 </svg>

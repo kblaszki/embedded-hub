@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 658" role="img">
 <title>gyro-module</title>
 <desc>GY-521. AD0 at ground selects address 0x68.</desc>
-<rect width="1180" height="658" fill="#f4f6f8"/>
+<rect x="0" y="0" width="1180" height="658" fill="#f4f6f8"/>
 <rect x="36.0" y="128.0" width="500.0" height="250.0" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
 <rect x="44.0" y="231.0" width="36.0" height="44.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
 <circle cx="114.0" cy="342.0" r="16.0" fill="#111827" stroke="none" stroke-width="0"/>
@@ -55,21 +55,21 @@
 <rect x="966.7" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
 <rect x="1049.1" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
 <rect x="1131.5" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
-<text x="724.0" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
-<text x="806.4" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
-<text x="888.8" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCL</text>
-<text x="971.2" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SDA</text>
-<text x="1053.6" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >AD0</text>
+<text x="710.0" y="362.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
+<text x="792.4" y="362.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="874.8" y="362.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCL</text>
+<text x="957.2" y="362.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SDA</text>
+<text x="1039.6" y="362.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >AD0</text>
 <text x="1136.0" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >INT</text>
-<path d="M 196.5 394.0 L 196.5 410.0 L 196.5 462.0 L 572.0 462.0 L 572.0 332.0 L 708.0 332.0 L 724.0 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 196.5 394.0 L 196.5 410.0 L 196.5 462.0 L 572.0 462.0 L 572.0 332.0 L 708.0 332.0 L 724.0 332.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 476.7 112.0 L 476.7 96.0 L 476.7 78.0 L 581.0 78.0 L 581.0 332.0 L 790.4 332.0 L 806.4 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 476.7 112.0 L 476.7 96.0 L 476.7 78.0 L 581.0 78.0 L 581.0 332.0 L 790.4 332.0 L 806.4 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 469.8 394.0 L 469.8 410.0 L 469.8 484.0 L 590.0 484.0 L 590.0 332.0 L 955.2 332.0 L 971.2 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 469.8 394.0 L 469.8 410.0 L 469.8 484.0 L 590.0 484.0 L 590.0 332.0 L 955.2 332.0 L 971.2 332.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 504.0 394.0 L 504.0 410.0 L 504.0 495.0 L 599.0 495.0 L 599.0 332.0 L 872.8 332.0 L 888.8 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 504.0 394.0 L 504.0 410.0 L 504.0 495.0 L 599.0 495.0 L 599.0 332.0 L 872.8 332.0 L 888.8 332.0" fill="none" stroke="#6b3fa0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 230.7 394.0 L 230.7 410.0 L 230.7 506.0 L 608.0 506.0 L 608.0 332.0 L 1037.6 332.0 L 1053.6 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 230.7 394.0 L 230.7 410.0 L 230.7 506.0 L 608.0 506.0 L 608.0 332.0 L 1037.6 332.0 L 1053.6 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 394.0 L 196.5 418.0 L 724.0 418.0 L 724.0 332.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 394.0 L 196.5 418.0 L 724.0 418.0 L 724.0 332.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 112.0 L 476.7 88.0 L 552.0 88.0 L 552.0 450.0 L 806.4 450.0 L 806.4 332.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 112.0 L 476.7 88.0 L 552.0 88.0 L 552.0 450.0 L 806.4 450.0 L 806.4 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 469.8 394.0 L 469.8 514.0 L 971.2 514.0 L 971.2 332.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 469.8 394.0 L 469.8 514.0 L 971.2 514.0 L 971.2 332.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 504.0 394.0 L 504.0 482.0 L 888.8 482.0 L 888.8 332.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 504.0 394.0 L 504.0 482.0 L 888.8 482.0 L 888.8 332.0" fill="none" stroke="#6b3fa0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 394.0 L 230.7 546.0 L 1053.6 546.0 L 1053.6 332.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 394.0 L 230.7 546.0 L 1053.6 546.0 L 1053.6 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="590.0" y="642.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >GY-521. AD0 at ground selects address 0x68.</text>
 </svg>
