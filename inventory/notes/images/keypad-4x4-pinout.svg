@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 420" role="img">
+<title>4x4 keypad</title>
+<desc>Ribbon down: pins 1-4 are rows, pins 5-8 are columns.</desc>
+<rect width="876" height="420" fill="#f6f7f9"/>
+<rect x="30" y="48" width="816" height="168" rx="14" fill="#1e4d86"/>
+<text x="438" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">4x4 keypad</text>
+<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
+<rect x="65" y="216" width="10" height="70" rx="2"/>
+<rect x="157" y="216" width="10" height="70" rx="2"/>
+<rect x="249" y="216" width="10" height="70" rx="2"/>
+<rect x="341" y="216" width="10" height="70" rx="2"/>
+<rect x="433" y="216" width="10" height="70" rx="2"/>
+<rect x="525" y="216" width="10" height="70" rx="2"/>
+<rect x="617" y="216" width="10" height="70" rx="2"/>
+<rect x="709" y="216" width="10" height="70" rx="2"/>
+</g>
+<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
+<text x="70" y="322">1 R1</text>
+<text x="162" y="322">2 R2</text>
+<text x="254" y="322">3 R3</text>
+<text x="346" y="322">4 R4</text>
+<text x="438" y="322">5 C1</text>
+<text x="530" y="322">6 C2</text>
+<text x="622" y="322">7 C3</text>
+<text x="714" y="322">8 C4</text>
+</g>
+<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
+<text x="70" y="346">row</text>
+<text x="162" y="346">row</text>
+<text x="254" y="346">row</text>
+<text x="346" y="346">row</text>
+<text x="438" y="346">col</text>
+<text x="530" y="346">col</text>
+<text x="622" y="346">col</text>
+<text x="714" y="346">col</text>
+</g>
+<text x="438" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">Ribbon down: pins 1-4 are rows, pins 5-8 are columns.</text>
+</svg>
