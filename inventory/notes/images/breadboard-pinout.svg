@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 256" role="img">
+<title>Breadboard</title>
+<desc>Five holes in a row are one node. The centre gap breaks the row.</desc>
+<rect width="760" height="256" fill="#f6f7f9"/>
+<rect x="36" y="24" width="688" height="186" rx="14" fill="#1e4d86"/>
+<text x="380" y="56" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">Breadboard</text>
+<text x="70" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">rząd</text>
+<text x="70" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">node</text>
+<text x="390" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">rów</text>
+<text x="390" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">gap</text>
+<text x="70" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">czerwona</text>
+<text x="70" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">+</text>
+<text x="390" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">niebieska</text>
+<text x="390" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">gnd</text>
+<text x="380" y="238" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14">Five holes in a row are one node. The centre gap breaks the row.</text>
+</svg>

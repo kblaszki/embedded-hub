@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
+<title>Arduino Uno to 1 kΩ resistor</title>
+<desc>From a GPIO to the transistor base.</desc>
+<rect width="760" height="360" fill="#f6f7f9"/>
+<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">1 kΩ resistor</text>
+<text x="250" y="100" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D5</text>
+<text x="510" y="100" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">nóżka od GPIO</text>
+<path d="M268 94 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="300" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">baza</text>
+<text x="510" y="300" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">druga nóżka</text>
+<path d="M268 294 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
+<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">From a GPIO to the transistor base.</text>
+</svg>
