@@ -796,25 +796,6 @@ sensors:
     used_in:
       - 06-proximity-alarms
     notes: TRIG/ECHO pins; NewPing or similar library.
-    about:
-      en: |
-        A 5 V module that measures distance from the time of flight of an ultrasound pulse. Two round transducers sit on the front. Four pins run along the bottom edge. The names are printed beside them. With the transducers facing you and the pins pointing down, left to right they are VCC, TRIG, ECHO, GND.
-
-        - VCC: the outer pin labeled VCC. +5 V supply. Do not power it from a GPIO pin.
-        - TRIG: the second pin. An input to the module. A pulse of about 10 µs makes it send a burst of ultrasound.
-        - ECHO: the third pin. A 5 V output from the module. It stays high for the round-trip time. Centimetres = microseconds / 58. On an Uno it goes straight to a digital pin. On an ESP32 it is too high for 3.3 V logic, so use a divider (1 kΩ to ground, 2 kΩ from ECHO).
-        - GND: the outer pin opposite VCC. Ground, shared with the board.
-
-        Range is about 2–400 cm. Wait at least 60 ms between measurements. Call `pulseIn` on ECHO with a timeout of about 30 ms, or a missing echo hangs the program. Swapping TRIG and ECHO gives zeros or nonsense readings.
-      pl: |
-        Moduł 5 V, który mierzy odległość czasem przelotu ultradźwięku. Z przodu są dwa okrągłe przetworniki, a cztery piny stoją w rzędzie na dolnej krawędzi. Nazwy są nadrukowane obok pinów. Gdy przetworniki są zwrócone do ciebie, a piny w dół, od lewej jest VCC, TRIG, ECHO, GND.
-
-        - VCC: skrajny pin z napisem VCC. Zasilanie +5 V. Nie bierz go z pinu GPIO.
-        - TRIG: drugi pin. Wejście do modułu. Impuls około 10 µs każe mu wysłać paczkę ultradźwięków.
-        - ECHO: trzeci pin. Wyjście 5 V z modułu. Trzyma stan wysoki przez czas lotu tam i z powrotem. Centymetry = mikrosekundy / 58. Na Uno wchodzi wprost na pin cyfrowy. Na ESP32 5 V jest za wysokie na logikę 3,3 V, więc daj dzielnik (1 kΩ do masy, 2 kΩ od ECHO).
-        - GND: skrajny pin naprzeciw VCC. Masa, wspólna z płytką.
-
-        Zakres około 2–400 cm. Między pomiarami czekaj co najmniej 60 ms. `pulseIn` na ECHO dawaj z timeoutem około 30 ms, inaczej brak echa wiesza program. Zamiana TRIG z ECHO daje zera albo odczyty bez sensu.
 
   - id: knock-sensor
     name: Knock / tap sensor module

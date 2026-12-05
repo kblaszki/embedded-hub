@@ -1,0 +1,114 @@
+# HC-SR04
+
+## Basic information
+
+- Name: ultrasonic distance sensor.
+- Model: HC-SR04 (and compatible boards from the kits).
+- Type: sensor.
+- Use: distance to an obstacle on a robot, a proximity alarm, a simple level measurement.
+- Manufacturer: an HC-SR04-compatible module; the kits do not name a single brand.
+
+## How it works
+
+The module does not report centimetres. It sends a burst of sound and measures how long the echo takes to come back.
+
+1. The microcontroller sets TRIG LOW for a few microseconds, then HIGH for 10 µs, then LOW again.
+2. The module sends 8 pulses at 40 kHz.
+3. The wave reflects off an obstacle.
+4. The module holds ECHO HIGH until the echo returns.
+5. The length of that pulse is the round-trip flight time.
+6. You calculate the distance from that time. Wait at least 60 ms between measurements.
+
+## Technical specification
+
+| Parameter | Value |
+| --- | --- |
+| Supply voltage | 5 V, not from a GPIO pin |
+| Current draw | typically about 15 mA while measuring |
+| Frequency | 40 kHz, 8 pulses per measurement |
+| Range | about 2–400 cm (below 2 cm the reading is unreliable) |
+| Beam angle | typically about 15° |
+| Interface | digital, TRIG / ECHO |
+| Minimum gap | 60 ms |
+
+## Construction and pinout
+
+Two round transducers sit on the front, and four pins run in a row along the bottom edge. The names are printed beside the pins. With the transducers facing you and the pins pointing down, left to right they are VCC, TRIG, ECHO, GND.
+
+| Pin | Where to find it | Function |
+| --- | --- | --- |
+| VCC | the outer pin, labeled VCC | +5 V supply |
+| TRIG | the second pin | input; a HIGH pulse of about 10 µs starts a measurement |
+| ECHO | the third pin | 5 V output; stays HIGH for the round-trip flight time |
+| GND | the outer pin opposite VCC | ground, shared with the board |
+
+Swapping TRIG and ECHO gives zeros or nonsense readings.
+
+## Communication and control
+
+- Interface: two GPIO pins, with no I2C, SPI, or UART.
+- Read: `pulseIn(ECHO, HIGH, 30000UL)`. A timeout of 30000 µs is required. Without it, `pulseIn` waits a full second when there is no echo.
+- A library is not required. NewPing is an option, not a requirement.
+
+## Wiring
+
+On an Uno, ECHO goes straight to a digital pin, because the Uno runs at 5 V. On an ESP32, ECHO is too high for 3.3 V logic: 2 kΩ from ECHO to the pin and 1 kΩ from the pin to ground.
+
+| Arduino Uno | HC-SR04 | Notes |
+| --- | --- | --- |
+| 5V | VCC | supply |
+| GND | GND | common ground |
+| D10, output | TRIG | 10 µs pulse |
+| D11, input | ECHO | 5 V pulse |
+
+Wiring and schematic: [lesson 24](/en/components/24-ultrasonic-hcsr04-and-pulse/).
+
+## Programming
+
+At 20°C sound travels about 0.0343 cm per microsecond. The ECHO pulse covers the trip there and back, so `cm = us * 0.0343 / 2`, which is `cm = us / 58.2`. When `pulseIn` returns 0, that means no echo, not a distance of zero.
+
+```cpp
+constexpr uint8_t TRIG_PIN = 10;
+constexpr uint8_t ECHO_PIN = 11;
+
+float readDistanceCm() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+  unsigned long us = pulseIn(ECHO_PIN, HIGH, 30000UL);
+  if (us == 0) return -1.0f;
+  return us / 58.2f;
+}
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+}
+
+void loop() {
+  Serial.println(readDistanceCm());
+  delay(60);
+}
+```
+
+## Limitations and problems
+
+- A soft or porous surface (a curtain, foam) absorbs the sound and no echo comes back.
+- A wall at an angle reflects the wave past the sensor.
+- A second sonar in the same room mixes the echoes.
+- The speed of sound rises with temperature, so the same time gives a slightly different distance.
+- Range ends at about 4 m. The 30 ms timeout cuts off farther echoes anyway.
+
+## Applications
+
+- A robot that avoids obstacles.
+- An alarm for “something is closer than 20 cm”.
+- A simple level measurement in a tank.
+- A door that opens when someone approaches.
+
+## Sources
+
+- Lesson in this repository: [lesson 24](/en/components/24-ultrasonic-hcsr04-and-pulse/).

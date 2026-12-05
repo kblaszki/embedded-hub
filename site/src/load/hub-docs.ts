@@ -110,6 +110,7 @@ type Part = {
 
 type SourcePage = {
   abs?: string;
+  noteAbs?: string;
   locale: Locale;
   id: string;
   order: number;
@@ -120,6 +121,8 @@ type SourcePage = {
   description?: string;
   body: string;
 };
+
+const PART_NOTE_MARKER = '%%PART_NOTE%%';
 
 type Mention = { slug: string; titles: Partial<Record<Locale, string>> };
 
@@ -152,6 +155,12 @@ export function hubDocsLoader() {
           if (!page.sidebarLabel) page.sidebarLabel = sidebarLabelFor(title, page.abs, page.locale);
           if (!page.description) page.description = title;
           (page as SourcePage & { title?: string }).title = title;
+        }
+        if (page.noteAbs) {
+          const raw = fs.readFileSync(page.noteAbs, 'utf8');
+          const rewritten = rewriteBody(stripTitle(raw), page.noteAbs, page.locale, pageMap).trim();
+          if (!page.body.includes(PART_NOTE_MARKER)) throw new Error(`Missing part note marker on ${page.id}`);
+          page.body = page.body.replace(PART_NOTE_MARKER, rewritten);
         }
       }
 
@@ -411,7 +420,7 @@ function partCard(locale: Locale, part: Part, kitNames: Map<string, string>): st
     : `<div class="part-photo-missing" aria-hidden="true"></div>`;
   const about = part.about;
   const aboutText = typeof about === 'string' ? about : `${about?.en || ''} ${about?.pl || ''}`;
-  const hay = [part.id, part.name, part.notes, aboutText, part.interface, part.voltage, ...(part.kits || []).map((id) => kitNames.get(id) || id)]
+  const hay = [part.id, part.name, part.notes, aboutText, noteHay(part.id), part.interface, part.voltage, ...(part.kits || []).map((id) => kitNames.get(id) || id)]
     .filter(Boolean)
     .join(' ')
     .toLowerCase();
@@ -432,7 +441,8 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     ? projects.map((name) => `- [${escapeMd(name)}](/${locale}/projects/${name}/)`).join('\n')
     : t.none;
   const kitLinks = (part.kits || []).map((id) => inventory.kitNames.get(id) || id).join(', ') || t.none;
-  const about = aboutFor(part, locale);
+  const noteAbs = partNoteFile(part.id, locale);
+  const about = noteAbs ? '' : aboutFor(part, locale);
   const lines = [
     photo ? `![${part.name}](${photo})` : '',
     '',
@@ -444,8 +454,8 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     `| ${t.interface} | ${part.interface || '—'} |`,
     `| ${t.kits} | ${escapeMd(kitLinks)} |`,
     '',
-    about && part.notes ? `${part.notes}\n` : '',
-    about ? `## ${t.notes}\n\n${about}\n` : part.notes ? `## ${t.notes}\n\n${part.notes}\n` : '',
+    (noteAbs || about) && part.notes ? `${part.notes}\n` : '',
+    noteAbs ? `${PART_NOTE_MARKER}\n` : about ? `## ${t.notes}\n\n${about}\n` : part.notes ? `## ${t.notes}\n\n${part.notes}\n` : '',
     `## ${t.relatedLessons}`,
     '',
     lessonLinks,
@@ -455,13 +465,15 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     projectLinks,
     '',
   ];
+  const fallback = part.notes || part.name;
   return {
     locale,
     id: `${locale}/inventory/${part.id}`,
     order: 100,
     hidden: true,
     sidebarLabel: part.name,
-    description: (about || part.notes || part.name).split('\n')[0],
+    noteAbs: noteAbs || undefined,
+    description: noteAbs ? firstNoteLine(fs.readFileSync(noteAbs, 'utf8'), fallback) : (about || fallback).split('\n')[0],
     title: part.name,
     body: lines.filter((line) => line !== undefined).join('\n'),
   } as SourcePage;
@@ -720,6 +732,34 @@ function orderedCategories(parts: Part[]): string[] {
   return [...known, ...extra];
 }
 
+function notePath(id: string, locale: Locale): string {
+  return path.join(REPO_ROOT, 'inventory/notes', locale, `${id}.md`);
+}
+
+function partNoteFile(id: string, locale: Locale): string | null {
+  const own = notePath(id, locale);
+  if (fs.existsSync(own)) return own;
+  const other = notePath(id, locale === 'pl' ? 'en' : 'pl');
+  return fs.existsSync(other) ? other : null;
+}
+
+function noteHay(id: string): string {
+  return LOCALES.map((locale) => {
+    const file = notePath(id, locale);
+    return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  })
+    .filter(Boolean)
+    .join(' ');
+}
+
+function firstNoteLine(raw: string, fallback: string): string {
+  const line = stripTitle(raw)
+    .split('\n')
+    .map((row) => row.trim())
+    .find((row) => row && !row.startsWith('#') && !row.startsWith('|') && !row.startsWith('```'));
+  return (line || fallback).replace(/^[-*]\s+/, '');
+}
+
 function aboutFor(part: Part, locale: Locale): string {
   const about = part.about;
   if (!about) return '';
@@ -754,6 +794,15 @@ function assertRewrites(pages: SourcePage[]) {
   const overview = pages.find((page) => page.id === 'en/projects/02-rgb-led/overview');
   if (!overview?.body.includes('/en/kits/kit-01/03-rgb-led/')) {
     throw new Error('Project overview did not link to the Kit 01 lesson');
+  }
+  const sonar = pages.find((page) => page.id === 'pl/inventory/ultrasonic-hcsr04');
+  if (!sonar?.body.includes('cm = us / 58.2') || !sonar.body.includes('/pl/components/24-ultrasonic-hcsr04-and-pulse/')) {
+    throw new Error('HC-SR04 note was not loaded from inventory/notes');
+  }
+  if (sonar.body.includes(PART_NOTE_MARKER)) throw new Error('HC-SR04 note marker was left in the page');
+  const sonarEn = pages.find((page) => page.id === 'en/inventory/ultrasonic-hcsr04');
+  if (!sonarEn?.body.includes('/en/components/24-ultrasonic-hcsr04-and-pulse/')) {
+    throw new Error('English HC-SR04 note is missing the lesson link');
   }
   const blink = pages.find((page) => page.id === 'en/projects/00-blink');
   if (blink?.body.includes('WOKWI.md') && !blink.body.includes('/en/wokwi/')) {

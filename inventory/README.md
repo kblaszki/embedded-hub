@@ -16,6 +16,7 @@ Catalog of boards and components you **physically own** (or plan to buy). Used t
 | [kits/](kits/) | Learning kit manifests |
 | [lessons/](../lessons/) | Kit lesson tracks (TENSTAR manual, etc.) |
 | [parts.yaml](parts.yaml) | Master list — boards, modules, passives, tools |
+| [notes/](notes/) | Full part notes, `notes/{en,pl}/{id}.md`. The one-line `notes` field stays the inventory remark |
 | [boards.md](boards.md) | MCU boards (Uno, ESP32) |
 | [passives.md](passives.md) | Resistors, capacitors, LEDs, buttons |
 | [sensors.md](sensors.md) | Temperature, distance, light, etc. |
@@ -37,7 +38,7 @@ Catalog of boards and components you **physically own** (or plan to buy). Used t
 | `voltage` | `5v`, `3v3`, or `both` |
 | `used_in` | Project folder names under `projects/` that use this part |
 | `kits` | Learning kit id(s) that included this part (see [kits/](kits/)) |
-| `notes` | Free text (package, module vs bare chip, etc.) |
+| `notes` | One-line inventory remark. The long note is `notes/{en,pl}/{id}.md` |
 
 ## Projects already in this repo
 
