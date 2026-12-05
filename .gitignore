@@ -6,6 +6,9 @@ desktop.ini
 # IDE / editor (local settings only)
 .vscode/
 
+# Python venv for local diagram scripts
+.venv/
+
 # Node (Wokwi preview capture, notes site)
 node_modules/
 site/dist/
