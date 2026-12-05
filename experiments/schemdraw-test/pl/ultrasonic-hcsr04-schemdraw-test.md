@@ -1,6 +1,6 @@
 # HC-SR04
 
-Kopia testowa. Katalog ładuje [ultrasonic-hcsr04.md](ultrasonic-hcsr04.md). Tu podłączenie jest rysunkiem ze skillu circuit-diagram-generator. Pinout i wykres czasu zostają ręcznymi SVG.
+Kopia testowa. Katalog ładuje [ultrasonic-hcsr04.md](../../../inventory/notes/pl/ultrasonic-hcsr04.md). Tu podłączenie jest rysunkiem ze skillu circuit-diagram-generator. Pinout i wykres czasu zostają ręcznymi SVG.
 
 ## Podstawowe informacje
 
@@ -25,7 +25,7 @@ Kopia testowa. Katalog ładuje [ultrasonic-hcsr04.md](ultrasonic-hcsr04.md). Tu 
 
 ## Budowa i pinout
 
-![Pinout HC-SR04: VCC, TRIG, ECHO, GND](../images/ultrasonic-hcsr04-pinout.svg)
+![Pinout HC-SR04: VCC, TRIG, ECHO, GND](../../../inventory/notes/images/ultrasonic-hcsr04-pinout.svg)
 
 Dwa okrągłe przetworniki są z przodu, cztery piny w rzędzie na dolnej krawędzi. Nazwy są nadrukowane obok pinów. Gdy przetworniki są zwrócone do ciebie, a piny w dół, od lewej jest VCC, TRIG, ECHO, GND. Na płytce lewy przetwornik bywa opisany T, a prawy R.
 
@@ -40,7 +40,7 @@ Zamiana TRIG z ECHO daje zera albo odczyty bez sensu.
 
 ## Zasada działania, krok po kroku
 
-![Impuls TRIG, paczka 40 kHz i czas ECHO](../images/ultrasonic-hcsr04-timing.svg)
+![Impuls TRIG, paczka 40 kHz i czas ECHO](../../../inventory/notes/images/ultrasonic-hcsr04-timing.svg)
 
 1. Mikrokontroler ustawia TRIG na LOW na kilka mikrosekund, potem HIGH na 10 µs i z powrotem na LOW.
 2. Moduł wysyła 8 impulsów 40 kHz.
@@ -63,7 +63,7 @@ Stąd `cm = us * 0.0343 / 2`, czyli `cm = us / 58.2`. Zapis `us / 58` to zaokrą
 
 ## Schemat podłączenia
 
-![Schemat podłączenia HC-SR04 do Arduino Uno: 5V do VCC, D10 do TRIG, D11 do ECHO i wspólna masa](../schemdraw-test/img/circuit-diagram.png)
+![Schemat podłączenia HC-SR04 do Arduino Uno: 5V do VCC, D10 do TRIG, D11 do ECHO i wspólna masa](../img/circuit-diagram.png)
 
 Kolory: **czerwony** to zasilanie, **bursztynowy** to sygnały, **czarny** to masa. Kropka oznacza połączenie. Przewody, które się tylko krzyżują i nie mają kropki, nie są połączone.
 
@@ -76,7 +76,7 @@ Kolory: **czerwony** to zasilanie, **bursztynowy** to sygnały, **czarny** to ma
 
 To nie jest przełącznik stylu. `schemdraw.pictorial` dokłada płytkę i elementy w rastrze 0,1 cala. Gotowego HC-SR04 ani Uno w bibliotece nie ma, więc oba są dorysowane w tej skali.
 
-![HC-SR04 na płytce stykowej: piny w kolumnie E, wiersze 14–17, 5V i GND na lewej szynie, D10 do TRIG, D11 do ECHO](../schemdraw-test/img/pictorial-diagram.png)
+![HC-SR04 na płytce stykowej: piny w kolumnie E, wiersze 14–17, 5V i GND na lewej szynie, D10 do TRIG, D11 do ECHO](../img/pictorial-diagram.png)
 
 Cztery piny modułu wchodzą w kolumnę E, wiersze 14–17. W jednym wierszu otwory A–E są już połączone, więc piny nie mogą siedzieć obok siebie w jednym rzędzie. Czerwony mostek przy wierszu 14 przeskakuje nad szyną masy. Bursztynowy przewód z D10 dochodzi do TRIG (wiersz 15), z D11 do ECHO (wiersz 16).
 

@@ -1,6 +1,6 @@
 # HC-SR04
 
-Test copy. The catalog loads [ultrasonic-hcsr04.md](ultrasonic-hcsr04.md). The wiring figure here comes from the circuit-diagram-generator skill. The pinout and the timing chart stay the hand-drawn SVGs.
+Test copy. The catalog loads [ultrasonic-hcsr04.md](../../../inventory/notes/en/ultrasonic-hcsr04.md). The wiring figure here comes from the circuit-diagram-generator skill. The pinout and the timing chart stay the hand-drawn SVGs.
 
 ## Basic information
 
@@ -25,7 +25,7 @@ Test copy. The catalog loads [ultrasonic-hcsr04.md](ultrasonic-hcsr04.md). The w
 
 ## Construction and pinout
 
-![HC-SR04 pinout: VCC, TRIG, ECHO, GND](../images/ultrasonic-hcsr04-pinout.svg)
+![HC-SR04 pinout: VCC, TRIG, ECHO, GND](../../../inventory/notes/images/ultrasonic-hcsr04-pinout.svg)
 
 Two round transducers sit on the front, and four pins run in a row along the bottom edge. The names are printed beside the pins. With the transducers facing you and the pins pointing down, left to right they are VCC, TRIG, ECHO, GND. The left transducer is often marked T and the right one R.
 
@@ -40,7 +40,7 @@ Swapping TRIG and ECHO gives zeros or nonsense readings.
 
 ## How it works, step by step
 
-![TRIG pulse, 40 kHz burst, and ECHO time](../images/ultrasonic-hcsr04-timing.svg)
+![TRIG pulse, 40 kHz burst, and ECHO time](../../../inventory/notes/images/ultrasonic-hcsr04-timing.svg)
 
 1. The microcontroller sets TRIG LOW for a few microseconds, then HIGH for 10 µs, then LOW again.
 2. The module sends 8 pulses at 40 kHz.
@@ -63,7 +63,7 @@ So `cm = us * 0.0343 / 2`, which is `cm = us / 58.2`. Writing `us / 58` rounds t
 
 ## Wiring
 
-![Wiring diagram for the HC-SR04 on an Arduino Uno: 5V to VCC, D10 to TRIG, D11 to ECHO, and a shared ground](../schemdraw-test/img/circuit-diagram.png)
+![Wiring diagram for the HC-SR04 on an Arduino Uno: 5V to VCC, D10 to TRIG, D11 to ECHO, and a shared ground](../img/circuit-diagram.png)
 
 Follow the colors: **red** wires carry power, **amber** wires carry signals, and **black** wires are ground. A dot means the wires are connected. Wires that only cross, with no dot, are not connected.
 
@@ -76,7 +76,7 @@ Follow the colors: **red** wires carry power, **amber** wires carry signals, and
 
 This is not a style switch. `schemdraw.pictorial` adds a breadboard and parts on a 0.1 inch grid. The library has no HC-SR04 and no Arduino Uno, so both are drawn here at that scale.
 
-![HC-SR04 on a breadboard: pins in column E, rows 14–17, 5V and GND on the left rail, D10 to TRIG, D11 to ECHO](../schemdraw-test/img/pictorial-diagram.png)
+![HC-SR04 on a breadboard: pins in column E, rows 14–17, 5V and GND on the left rail, D10 to TRIG, D11 to ECHO](../img/pictorial-diagram.png)
 
 The module's four pins go into column E, rows 14–17. Holes A–E in one row are already connected, so the pins must not sit side by side in a single row. The red jumper at row 14 hops over the ground rail. The amber wire from D10 lands on TRIG (row 15), and the one from D11 lands on ECHO (row 16).
 
