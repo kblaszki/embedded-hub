@@ -104,6 +104,7 @@ type Part = {
   kits?: string[];
   used_in?: string[];
   notes?: string;
+  about?: Partial<Record<Locale, string>> | string;
   category: string;
 };
 
@@ -408,7 +409,9 @@ function partCard(locale: Locale, part: Part, kitNames: Map<string, string>): st
   const img = photo
     ? `<img src="${esc(photo)}" alt="" />`
     : `<div class="part-photo-missing" aria-hidden="true"></div>`;
-  const hay = [part.id, part.name, part.notes, part.interface, part.voltage, ...(part.kits || []).map((id) => kitNames.get(id) || id)]
+  const about = part.about;
+  const aboutText = typeof about === 'string' ? about : `${about?.en || ''} ${about?.pl || ''}`;
+  const hay = [part.id, part.name, part.notes, aboutText, part.interface, part.voltage, ...(part.kits || []).map((id) => kitNames.get(id) || id)]
     .filter(Boolean)
     .join(' ')
     .toLowerCase();
@@ -429,6 +432,7 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     ? projects.map((name) => `- [${escapeMd(name)}](/${locale}/projects/${name}/)`).join('\n')
     : t.none;
   const kitLinks = (part.kits || []).map((id) => inventory.kitNames.get(id) || id).join(', ') || t.none;
+  const about = aboutFor(part, locale);
   const lines = [
     photo ? `![${part.name}](${photo})` : '',
     '',
@@ -440,7 +444,8 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     `| ${t.interface} | ${part.interface || '—'} |`,
     `| ${t.kits} | ${escapeMd(kitLinks)} |`,
     '',
-    part.notes ? `## ${t.notes}\n\n${part.notes}\n` : '',
+    about && part.notes ? `${part.notes}\n` : '',
+    about ? `## ${t.notes}\n\n${about}\n` : part.notes ? `## ${t.notes}\n\n${part.notes}\n` : '',
     `## ${t.relatedLessons}`,
     '',
     lessonLinks,
@@ -456,7 +461,7 @@ function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNam
     order: 100,
     hidden: true,
     sidebarLabel: part.name,
-    description: part.notes || part.name,
+    description: (about || part.notes || part.name).split('\n')[0],
     title: part.name,
     body: lines.filter((line) => line !== undefined).join('\n'),
   } as SourcePage;
@@ -713,6 +718,13 @@ function orderedCategories(parts: Part[]): string[] {
   const known = CATEGORY_ORDER.filter((key) => present.has(key));
   const extra = [...present].filter((key) => !CATEGORY_ORDER.includes(key)).sort();
   return [...known, ...extra];
+}
+
+function aboutFor(part: Part, locale: Locale): string {
+  const about = part.about;
+  if (!about) return '';
+  if (typeof about === 'string') return about.trim();
+  return (about[locale] || about.en || '').trim();
 }
 
 function statusText(locale: Locale, status?: string): string {

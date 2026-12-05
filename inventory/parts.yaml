@@ -66,6 +66,21 @@ passives:
       - 08-lcd-sensors
       - 10-rtc-alarm
     notes: Kit 01 includes 5 pcs; use with series resistor.
+    about:
+      en: |
+        A 5 mm LED. It lights only when current flows one way, and always with a series resistor.
+
+        - The longer leg is the anode (+), the shorter leg is the cathode (−). Reversed, it simply stays dark.
+        - At 5 V the resistor is usually 220 Ω. An Uno pin can source about 20 mA, so one LED per pin.
+        - Without a resistor the pin or the LED gets too much current. Do not hang several LEDs on one pin.
+        - This entry is the single-color LEDs from the Uno kit. The separate colors from the ESP32 kit have their own ids.
+      pl: |
+        Dioda 5 mm. Świeci tylko przy prądzie w jednym kierunku i zawsze z rezystorem szeregowym.
+
+        - Dłuższa noga to anoda (+), krótsza to katoda (−). Odwrotnie włożona nie świeci.
+        - Przy 5 V rezystor zwykle 220 Ω. Pin Uno znosi około 20 mA, jedna dioda na pin.
+        - Bez rezystora pin albo dioda dostają za duży prąd. Kilku diód nie wieszaj na jednym pinie.
+        - Ten wpis to diody jednokolorowe z zestawu Uno. Osobne kolory z zestawu ESP32 mają własne id.
 
   - id: led-5mm-blue
     name: LED 5 mm blue
@@ -781,6 +796,25 @@ sensors:
     used_in:
       - 06-proximity-alarms
     notes: TRIG/ECHO pins; NewPing or similar library.
+    about:
+      en: |
+        A 5 V module that measures distance from the time of flight of an ultrasound pulse.
+
+        - VCC and GND: 5 V supply, not from a GPIO pin.
+        - TRIG: input; a pulse of about 10 µs starts a measurement.
+        - ECHO: 5 V output; the pulse width is the round trip. Centimetres = microseconds / 58.
+        - Range about 2–400 cm. Wait at least 60 ms between measurements.
+        - Call `pulseIn` with a timeout of about 30 ms, or a missing echo hangs the program.
+        - Uno: ECHO straight to a digital pin. ESP32: a divider, for example 1 kΩ to ground and 2 kΩ from ECHO.
+      pl: |
+        Moduł 5 V, który mierzy odległość czasem przelotu ultradźwięku.
+
+        - VCC i GND: zasilanie 5 V, nie z pinu GPIO.
+        - TRIG: wejście, impuls około 10 µs rozpoczyna pomiar.
+        - ECHO: wyjście 5 V, szerokość impulsu to lot tam i z powrotem. Centymetry = mikrosekundy / 58.
+        - Zakres około 2–400 cm. Przerwa między pomiarami co najmniej 60 ms.
+        - `pulseIn` z timeoutem około 30 ms, inaczej brak echa wiesza program.
+        - Uno: ECHO wprost na pin cyfrowy. ESP32: dzielnik, na przykład 1 kΩ do masy i 2 kΩ od ECHO.
 
   - id: knock-sensor
     name: Knock / tap sensor module
