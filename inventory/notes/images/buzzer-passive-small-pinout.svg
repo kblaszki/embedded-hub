@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+<title>Passive buzzer</title>
+<desc>No oscillator inside. The pin must be a square wave.</desc>
+<rect width="720" height="420" fill="#f6f7f9"/>
+<rect x="182" y="48" width="356" height="168" rx="14" fill="#1e4d86"/>
+<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">Passive buzzer</text>
+<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
+<rect x="217" y="216" width="10" height="70" rx="2"/>
+<rect x="309" y="216" width="10" height="70" rx="2"/>
+<rect x="401" y="216" width="10" height="70" rx="2"/>
+</g>
+<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
+<text x="222" y="322">S</text>
+<text x="314" y="322">GND</text>
+<text x="406" y="322">VCC</text>
+</g>
+<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
+<text x="222" y="346">signal</text>
+<text x="314" y="346">ground</text>
+<text x="406" y="346">+5 V</text>
+</g>
+<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">No oscillator inside. The pin must be a square wave.</text>
+</svg>

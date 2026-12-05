@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 436" role="img">
+<title>Arduino Uno to RC522</title>
+<desc>Never 5 V on the 3.3 V pin.</desc>
+<rect width="760" height="436" fill="#f6f7f9"/>
+<rect x="36" y="28" width="250" height="356" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<rect x="474" y="28" width="250" height="356" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">RC522</text>
+<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">3.3V</text>
+<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">3.3V</text>
+<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="146" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<text x="510" y="146" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<path d="M268 140 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="192" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D13</text>
+<text x="510" y="192" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">SCK</text>
+<path d="M268 186 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="238" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">D11</text>
+<text x="510" y="238" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">MOSI</text>
+<path d="M268 232 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="284" text-anchor="end" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">D12</text>
+<text x="510" y="284" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">MISO</text>
+<path d="M268 278 H474" fill="none" stroke="#b86e00" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="330" text-anchor="end" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">D10</text>
+<text x="510" y="330" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">SDA</text>
+<path d="M268 324 H474" fill="none" stroke="#6b3fa0" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="376" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D9</text>
+<text x="510" y="376" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">RST</text>
+<path d="M268 370 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="380" y="414" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">Never 5 V on the 3.3 V pin.</text>
+</svg>

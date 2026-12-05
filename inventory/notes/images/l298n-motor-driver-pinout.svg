@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" role="img">
+<title>L298N</title>
+<desc>Jumpers off ENA and ENB when you want PWM speed.</desc>
+<rect width="760" height="352" fill="#f6f7f9"/>
+<rect x="36" y="24" width="688" height="282" rx="14" fill="#1e4d86"/>
+<text x="380" y="56" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">L298N</text>
+<text x="70" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">ENA</text>
+<text x="70" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">pwm</text>
+<text x="283" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">IN1</text>
+<text x="283" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">dir</text>
+<text x="497" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">IN2</text>
+<text x="497" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">dir</text>
+<text x="70" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">IN3</text>
+<text x="70" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">dir</text>
+<text x="283" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">IN4</text>
+<text x="283" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">dir</text>
+<text x="497" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">ENB</text>
+<text x="497" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">pwm</text>
+<text x="70" y="192" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">+12V</text>
+<text x="70" y="210" fill="#d6e2f2" font-family="sans-serif" font-size="13">motor+</text>
+<text x="283" y="192" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<text x="283" y="210" fill="#d6e2f2" font-family="sans-serif" font-size="13">ground</text>
+<text x="497" y="192" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">OUT1/2</text>
+<text x="497" y="210" fill="#d6e2f2" font-family="sans-serif" font-size="13">out</text>
+<text x="70" y="240" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">OUT3/4</text>
+<text x="70" y="258" fill="#d6e2f2" font-family="sans-serif" font-size="13">out</text>
+<text x="380" y="334" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14">Jumpers off ENA and ENB when you want PWM speed.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img">
+<title>74HC595</title>
+<desc>DIP-16. Pin 10 to 5 V, pin 13 to GND, or the outputs stay dark.</desc>
+<rect width="760" height="460" fill="#f6f7f9"/>
+<rect x="250" y="36" width="260" height="370" rx="16" fill="#1e4d86"/>
+<text x="380" y="68" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">74HC595</text>
+<rect x="236" y="92" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="100" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">1 Q1</text>
+<text x="270" y="100" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q1</text>
+<rect x="236" y="126" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="134" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">2 Q2</text>
+<text x="270" y="134" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q2</text>
+<rect x="236" y="160" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="168" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">3 Q3</text>
+<text x="270" y="168" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q3</text>
+<rect x="236" y="194" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="202" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">4 Q4</text>
+<text x="270" y="202" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q4</text>
+<rect x="236" y="228" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="236" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">5 Q5</text>
+<text x="270" y="236" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q5</text>
+<rect x="236" y="262" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="270" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">6 Q6</text>
+<text x="270" y="270" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q6</text>
+<rect x="236" y="296" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="304" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">7 Q7</text>
+<text x="270" y="304" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q7</text>
+<rect x="236" y="330" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="220" y="338" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">8 GND</text>
+<text x="270" y="338" fill="#d6e2f2" font-family="sans-serif" font-size="13">GND</text>
+<rect x="502" y="330" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="338" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">9 Q7S</text>
+<text x="490" y="338" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q7S</text>
+<rect x="502" y="296" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="304" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">10 MR</text>
+<text x="490" y="304" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">5 V</text>
+<rect x="502" y="262" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="270" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">11 SHCP</text>
+<text x="490" y="270" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">clk</text>
+<rect x="502" y="228" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="236" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">12 STCP</text>
+<text x="490" y="236" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">latch</text>
+<rect x="502" y="194" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="202" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">13 OE</text>
+<text x="490" y="202" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">GND</text>
+<rect x="502" y="160" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="168" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">14 DS</text>
+<text x="490" y="168" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">data</text>
+<rect x="502" y="126" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="134" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">15 Q0</text>
+<text x="490" y="134" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">Q0</text>
+<rect x="502" y="92" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
+<text x="540" y="100" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">16 VCC</text>
+<text x="490" y="100" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">5 V</text>
+<text x="380" y="436" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">DIP-16. Pin 10 to 5 V, pin 13 to GND, or the outputs stay dark.</text>
+</svg>

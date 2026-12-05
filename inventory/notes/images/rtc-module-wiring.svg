@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
+<title>Arduino Uno to RTC DS1302 / DS3231</title>
+<desc>DS1302: CLK D6, DAT D7, RST D5. A coin cell keeps time.</desc>
+<rect width="760" height="360" fill="#f6f7f9"/>
+<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">RTC DS1302 / DS3231</text>
+<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">5V</text>
+<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">VCC</text>
+<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="150" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<text x="510" y="150" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<path d="M268 144 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="200" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D6</text>
+<text x="510" y="200" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">CLK</text>
+<path d="M268 194 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="250" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">D7</text>
+<text x="510" y="250" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">DAT</text>
+<path d="M268 244 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="300" text-anchor="end" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">D5</text>
+<text x="510" y="300" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">RST</text>
+<path d="M268 294 H474" fill="none" stroke="#b86e00" stroke-width="4" stroke-linecap="round"/>
+<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">DS1302: CLK D6, DAT D7, RST D5. A coin cell keeps time.</text>
+</svg>

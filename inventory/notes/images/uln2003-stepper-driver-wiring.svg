@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 388" role="img">
+<title>Arduino Uno to ULN2003 driver</title>
+<desc>5 V on the board supply, not from a GPIO pin.</desc>
+<rect width="760" height="388" fill="#f6f7f9"/>
+<rect x="36" y="28" width="250" height="308" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<rect x="474" y="28" width="250" height="308" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">ULN2003 driver</text>
+<text x="250" y="100" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D4</text>
+<text x="510" y="100" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">IN1</text>
+<path d="M268 94 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="146" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">D5</text>
+<text x="510" y="146" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">IN2</text>
+<path d="M268 140 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="191" text-anchor="end" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">D6</text>
+<text x="510" y="191" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">IN3</text>
+<path d="M268 185 H474" fill="none" stroke="#b86e00" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="237" text-anchor="end" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">D7</text>
+<text x="510" y="237" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">IN4</text>
+<path d="M268 231 H474" fill="none" stroke="#6b3fa0" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="282" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">5V</text>
+<text x="510" y="282" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">+</text>
+<path d="M268 276 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="328" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<text x="510" y="328" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">−</text>
+<path d="M268 322 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
+<text x="380" y="366" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">5 V on the board supply, not from a GPIO pin.</text>
+</svg>

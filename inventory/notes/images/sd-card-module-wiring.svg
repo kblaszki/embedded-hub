@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 388" role="img">
+<title>Arduino Uno to SD card module</title>
+<desc>3.3 V logic. 5 V only if this board has a regulator and level shifters.</desc>
+<rect width="760" height="388" fill="#f6f7f9"/>
+<rect x="36" y="28" width="250" height="308" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<rect x="474" y="28" width="250" height="308" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">SD card module</text>
+<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">5V albo 3.3V</text>
+<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">VCC</text>
+<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="146" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<text x="510" y="146" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
+<path d="M268 140 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="191" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D13</text>
+<text x="510" y="191" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">SCK</text>
+<path d="M268 185 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="237" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">D11</text>
+<text x="510" y="237" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">MOSI</text>
+<path d="M268 231 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="282" text-anchor="end" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">D12</text>
+<text x="510" y="282" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">MISO</text>
+<path d="M268 276 H474" fill="none" stroke="#b86e00" stroke-width="4" stroke-linecap="round"/>
+<text x="250" y="328" text-anchor="end" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">D4</text>
+<text x="510" y="328" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">CS</text>
+<path d="M268 322 H474" fill="none" stroke="#6b3fa0" stroke-width="4" stroke-linecap="round"/>
+<text x="380" y="366" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">3.3 V logic. 5 V only if this board has a regulator and level shifters.</text>
+</svg>

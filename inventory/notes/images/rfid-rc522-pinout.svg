@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 420" role="img">
+<title>RC522</title>
+<desc>3.3 V only. The pin labeled SDA is chip select.</desc>
+<rect width="876" height="420" fill="#f6f7f9"/>
+<rect x="30" y="48" width="816" height="168" rx="14" fill="#1e4d86"/>
+<text x="438" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">RC522</text>
+<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
+<rect x="65" y="216" width="10" height="70" rx="2"/>
+<rect x="157" y="216" width="10" height="70" rx="2"/>
+<rect x="249" y="216" width="10" height="70" rx="2"/>
+<rect x="341" y="216" width="10" height="70" rx="2"/>
+<rect x="433" y="216" width="10" height="70" rx="2"/>
+<rect x="525" y="216" width="10" height="70" rx="2"/>
+<rect x="617" y="216" width="10" height="70" rx="2"/>
+<rect x="709" y="216" width="10" height="70" rx="2"/>
+</g>
+<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
+<text x="70" y="322">SDA</text>
+<text x="162" y="322">SCK</text>
+<text x="254" y="322">MOSI</text>
+<text x="346" y="322">MISO</text>
+<text x="438" y="322">IRQ</text>
+<text x="530" y="322">GND</text>
+<text x="622" y="322">RST</text>
+<text x="714" y="322">3.3V</text>
+</g>
+<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
+<text x="70" y="346">CS</text>
+<text x="162" y="346">clock</text>
+<text x="254" y="346">mosi</text>
+<text x="346" y="346">miso</text>
+<text x="438" y="346">open</text>
+<text x="530" y="346">ground</text>
+<text x="622" y="346">reset</text>
+<text x="714" y="346">3.3 V</text>
+</g>
+<text x="438" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">3.3 V only. The pin labeled SDA is chip select.</text>
+</svg>
