@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img">
+  <title>HC-SR04 trigger and echo timing</title>
+  <desc>TRIG goes HIGH for 10 microseconds. The module then sends 8 pulses at 40 kHz. ECHO stays HIGH for the round trip.</desc>
+  <rect width="760" height="340" fill="#f6f7f9"/>
+  <g font-family="sans-serif" font-size="16" font-weight="700" fill="#1c2430">
+    <text x="24" y="78">TRIG</text>
+    <text x="24" y="168">40 kHz</text>
+    <text x="24" y="258">ECHO</text>
+  </g>
+  <g stroke="#d5dbe1" stroke-width="1">
+    <line x1="120" y1="88" x2="720" y2="88"/>
+    <line x1="120" y1="178" x2="720" y2="178"/>
+    <line x1="120" y1="268" x2="720" y2="268"/>
+  </g>
+  <polyline fill="none" stroke="#1c2430" stroke-width="3" points="120,78 190,78 190,36 250,36 250,78 720,78"/>
+  <text x="220" y="28" text-anchor="middle" fill="#0b6e4f" font-family="sans-serif" font-size="14" font-weight="700">10 us</text>
+  <g fill="none" stroke="#0b6e4f" stroke-width="3" stroke-linecap="round">
+    <polyline points="270,178 278,138 286,178"/>
+    <polyline points="294,178 302,138 310,178"/>
+    <polyline points="318,178 326,138 334,178"/>
+    <polyline points="342,178 350,138 358,178"/>
+    <polyline points="366,178 374,138 382,178"/>
+    <polyline points="390,178 398,138 406,178"/>
+    <polyline points="414,178 422,138 430,178"/>
+    <polyline points="438,178 446,138 454,178"/>
+  </g>
+  <text x="362" y="128" text-anchor="middle" fill="#0b6e4f" font-family="sans-serif" font-size="14" font-weight="700">8 pulses</text>
+  <polyline fill="none" stroke="#1c2430" stroke-width="3" points="120,268 270,268 270,214 620,214 620,268 720,268"/>
+  <line x1="270" y1="214" x2="620" y2="214" stroke="#0b6e4f" stroke-width="3"/>
+  <text x="445" y="206" text-anchor="middle" fill="#0b6e4f" font-family="sans-serif" font-size="14" font-weight="700">round trip</text>
+  <text x="720" y="312" text-anchor="end" fill="#5c6770" font-family="sans-serif" font-size="14">time -&gt;</text>
+</svg>

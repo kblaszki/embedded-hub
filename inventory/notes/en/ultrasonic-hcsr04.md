@@ -6,18 +6,8 @@
 - Model: HC-SR04 (and compatible boards from the kits).
 - Type: sensor.
 - Use: distance to an obstacle on a robot, a proximity alarm, a simple level measurement.
+- How it works: the module does not report centimetres. It sends a burst of sound and measures how long the echo takes to come back.
 - Manufacturer: an HC-SR04-compatible module; the kits do not name a single brand.
-
-## How it works
-
-The module does not report centimetres. It sends a burst of sound and measures how long the echo takes to come back.
-
-1. The microcontroller sets TRIG LOW for a few microseconds, then HIGH for 10 µs, then LOW again.
-2. The module sends 8 pulses at 40 kHz.
-3. The wave reflects off an obstacle.
-4. The module holds ECHO HIGH until the echo returns.
-5. The length of that pulse is the round-trip flight time.
-6. You calculate the distance from that time. Wait at least 60 ms between measurements.
 
 ## Technical specification
 
@@ -33,7 +23,9 @@ The module does not report centimetres. It sends a burst of sound and measures h
 
 ## Construction and pinout
 
-Two round transducers sit on the front, and four pins run in a row along the bottom edge. The names are printed beside the pins. With the transducers facing you and the pins pointing down, left to right they are VCC, TRIG, ECHO, GND.
+![HC-SR04 pinout: VCC, TRIG, ECHO, GND](../images/ultrasonic-hcsr04-pinout.svg)
+
+Two round transducers sit on the front, and four pins run in a row along the bottom edge. The names are printed beside the pins. With the transducers facing you and the pins pointing down, left to right they are VCC, TRIG, ECHO, GND. The left transducer is often marked T and the right one R.
 
 | Pin | Where to find it | Function |
 | --- | --- | --- |
@@ -44,13 +36,32 @@ Two round transducers sit on the front, and four pins run in a row along the bot
 
 Swapping TRIG and ECHO gives zeros or nonsense readings.
 
-## Communication and control
+## How it works, step by step
 
-- Interface: two GPIO pins, with no I2C, SPI, or UART.
-- Read: `pulseIn(ECHO, HIGH, 30000UL)`. A timeout of 30000 µs is required. Without it, `pulseIn` waits a full second when there is no echo.
-- A library is not required. NewPing is an option, not a requirement.
+![TRIG pulse, 40 kHz burst, and ECHO time](../images/ultrasonic-hcsr04-timing.svg)
+
+1. The microcontroller sets TRIG LOW for a few microseconds, then HIGH for 10 µs, then LOW again.
+2. The module sends 8 pulses at 40 kHz.
+3. The wave reflects off an obstacle.
+4. The module holds ECHO HIGH until the echo returns.
+5. The length of that pulse is the round-trip flight time.
+6. You calculate the distance from that time. Wait at least 60 ms between measurements.
+
+The read is `pulseIn(ECHO, HIGH, 30000UL)`. A timeout of 30000 µs is required. Without it, `pulseIn` waits a full second when there is no echo.
+
+## Formulas
+
+Distance is half the path the sound travels there and back: `d = t * v / 2`.
+
+- `d` is the distance to the obstacle.
+- `t` is the length of the ECHO pulse.
+- `v` is the speed of sound, about 343 m/s at 20°C, which is 0.0343 cm per microsecond.
+
+So `cm = us * 0.0343 / 2`, which is `cm = us / 58.2`. Writing `us / 58` rounds that same formula. This note and the code use 58.2. When `pulseIn` returns 0, that means no echo, not a distance of zero.
 
 ## Wiring
+
+![Uno: D10 to TRIG, D11 to ECHO](../images/ultrasonic-hcsr04-wiring.svg)
 
 On an Uno, ECHO goes straight to a digital pin, because the Uno runs at 5 V. On an ESP32, ECHO is too high for 3.3 V logic: 2 kΩ from ECHO to the pin and 1 kΩ from the pin to ground.
 
@@ -63,9 +74,9 @@ On an Uno, ECHO goes straight to a digital pin, because the Uno runs at 5 V. On 
 
 Wiring and schematic: [lesson 24](/en/components/24-ultrasonic-hcsr04-and-pulse/).
 
-## Programming
+## Sample code
 
-At 20°C sound travels about 0.0343 cm per microsecond. The ECHO pulse covers the trip there and back, so `cm = us * 0.0343 / 2`, which is `cm = us / 58.2`. When `pulseIn` returns 0, that means no echo, not a distance of zero.
+The interface is two GPIO pins, with no I2C, SPI, or UART. A library is not required. NewPing is an option, not a requirement.
 
 ```cpp
 constexpr uint8_t TRIG_PIN = 10;

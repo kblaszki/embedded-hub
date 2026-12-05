@@ -807,6 +807,10 @@ function assertRewrites(pages: SourcePage[]) {
   if (!sonar?.body.includes('cm = us / 58.2') || !sonar.body.includes('/pl/components/24-ultrasonic-hcsr04-and-pulse/')) {
     throw new Error('HC-SR04 note was not loaded from inventory/notes');
   }
+  for (const figure of ['pinout', 'timing', 'wiring']) {
+    const src = `/repo/inventory/notes/images/ultrasonic-hcsr04-${figure}.svg`;
+    if (!sonar.body.includes(src)) throw new Error(`HC-SR04 note is missing ${src}`);
+  }
   if (sonar.body.includes(PART_NOTE_MARKER)) throw new Error('HC-SR04 note marker was left in the page');
   const sonarEn = pages.find((page) => page.id === 'en/inventory/ultrasonic-hcsr04');
   if (!sonarEn?.body.includes('/en/components/24-ultrasonic-hcsr04-and-pulse/')) {

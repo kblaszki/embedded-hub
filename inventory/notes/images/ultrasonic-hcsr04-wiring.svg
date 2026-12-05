@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img">
+  <title>HC-SR04 wired to an Arduino Uno</title>
+  <desc>Uno 5V to VCC, GND to GND, D10 to TRIG, D11 to ECHO.</desc>
+  <rect width="760" height="400" fill="#f6f7f9"/>
+  <rect x="36" y="36" width="250" height="328" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+  <rect x="474" y="36" width="250" height="328" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+  <text x="161" y="72" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
+  <text x="599" y="72" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">HC-SR04</text>
+  <g font-family="sans-serif" font-size="16" font-weight="700">
+    <text x="250" y="124" text-anchor="end" fill="#c0392b">5V</text>
+    <text x="250" y="184" text-anchor="end" fill="#1e7a46">D10</text>
+    <text x="250" y="244" text-anchor="end" fill="#1d5c99">D11</text>
+    <text x="250" y="304" text-anchor="end" fill="#1c2430">GND</text>
+    <text x="510" y="124" fill="#c0392b">VCC</text>
+    <text x="510" y="184" fill="#1e7a46">TRIG</text>
+    <text x="510" y="244" fill="#1d5c99">ECHO</text>
+    <text x="510" y="304" fill="#1c2430">GND</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M268 118 H474" stroke="#c0392b"/>
+    <path d="M268 178 H474" stroke="#1e7a46"/>
+    <path d="M268 238 H474" stroke="#1d5c99"/>
+    <path d="M268 298 H474" stroke="#1c2430"/>
+  </g>
+  <text x="380" y="368" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="15">ECHO is a 5 V output</text>
+</svg>

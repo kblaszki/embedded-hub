@@ -6,18 +6,8 @@
 - Model: HC-SR04 (i zgodne z nim płytki z zestawów).
 - Typ: sensor.
 - Zastosowanie: odległość do przeszkody w robocie, alarm zbliżeniowy, prosty pomiar poziomu.
+- Zasada działania: moduł nie podaje centymetrów. Wysyła paczkę dźwięku i mierzy, po jakim czasie wraca echo.
 - Producent: moduł zgodny z HC-SR04; zestawy nie podają jednej marki.
-
-## Zasada działania
-
-Moduł nie podaje centymetrów. Wysyła paczkę dźwięku i mierzy, po jakim czasie wraca echo.
-
-1. Mikrokontroler ustawia TRIG na LOW na kilka mikrosekund, potem HIGH na 10 µs i z powrotem na LOW.
-2. Moduł wysyła 8 impulsów 40 kHz.
-3. Fala odbija się od przeszkody.
-4. Moduł trzyma ECHO w HIGH, aż echo wróci.
-5. Czas tego impulsu to lot tam i z powrotem.
-6. Odległość liczysz z tego czasu. Między pomiarami czekaj co najmniej 60 ms.
 
 ## Specyfikacja techniczna
 
@@ -33,7 +23,9 @@ Moduł nie podaje centymetrów. Wysyła paczkę dźwięku i mierzy, po jakim cza
 
 ## Budowa i pinout
 
-Dwa okrągłe przetworniki są z przodu, cztery piny w rzędzie na dolnej krawędzi. Nazwy są nadrukowane obok pinów. Gdy przetworniki są zwrócone do ciebie, a piny w dół, od lewej jest VCC, TRIG, ECHO, GND.
+![Pinout HC-SR04: VCC, TRIG, ECHO, GND](../images/ultrasonic-hcsr04-pinout.svg)
+
+Dwa okrągłe przetworniki są z przodu, cztery piny w rzędzie na dolnej krawędzi. Nazwy są nadrukowane obok pinów. Gdy przetworniki są zwrócone do ciebie, a piny w dół, od lewej jest VCC, TRIG, ECHO, GND. Na płytce lewy przetwornik bywa opisany T, a prawy R.
 
 | Pin | Gdzie go szukać | Funkcja |
 | --- | --- | --- |
@@ -44,13 +36,32 @@ Dwa okrągłe przetworniki są z przodu, cztery piny w rzędzie na dolnej krawę
 
 Zamiana TRIG z ECHO daje zera albo odczyty bez sensu.
 
-## Komunikacja i obsługa
+## Zasada działania, krok po kroku
 
-- Interfejs: dwa piny GPIO, bez I2C, SPI i UART.
-- Odczyt: `pulseIn(ECHO, HIGH, 30000UL)`. Timeout 30000 µs jest obowiązkowy. Bez niego `pulseIn` przy braku echa czeka pełną sekundę.
-- Biblioteka nie jest wymagana. NewPing jest opcją, nie warunkiem.
+![Impuls TRIG, paczka 40 kHz i czas ECHO](../images/ultrasonic-hcsr04-timing.svg)
+
+1. Mikrokontroler ustawia TRIG na LOW na kilka mikrosekund, potem HIGH na 10 µs i z powrotem na LOW.
+2. Moduł wysyła 8 impulsów 40 kHz.
+3. Fala odbija się od przeszkody.
+4. Moduł trzyma ECHO w HIGH, aż echo wróci.
+5. Czas tego impulsu to lot tam i z powrotem.
+6. Odległość liczysz z tego czasu. Między pomiarami czekaj co najmniej 60 ms.
+
+Odczyt to `pulseIn(ECHO, HIGH, 30000UL)`. Timeout 30000 µs jest obowiązkowy. Bez niego `pulseIn` przy braku echa czeka pełną sekundę.
+
+## Wzory
+
+Odległość to połowa drogi, którą dźwięk pokonuje tam i z powrotem: `d = t * v / 2`.
+
+- `d` — odległość od przeszkody.
+- `t` — czas impulsu ECHO.
+- `v` — prędkość dźwięku, około 343 m/s w 20°C, czyli 0,0343 cm na mikrosekundę.
+
+Stąd `cm = us * 0.0343 / 2`, czyli `cm = us / 58.2`. Zapis `us / 58` to zaokrąglenie tego samego wzoru. Ta notatka i kod używają 58.2. Gdy `pulseIn` zwróci 0, to brak echa, nie odległość zero.
 
 ## Schemat podłączenia
+
+![Uno: D10 do TRIG, D11 do ECHO](../images/ultrasonic-hcsr04-wiring.svg)
 
 Na Uno ECHO wchodzi wprost na pin cyfrowy, bo Uno jest na 5 V. Na ESP32 ECHO jest za wysokie na logikę 3,3 V: 2 kΩ od ECHO do pinu i 1 kΩ z pinu do masy.
 
@@ -63,9 +74,9 @@ Na Uno ECHO wchodzi wprost na pin cyfrowy, bo Uno jest na 5 V. Na ESP32 ECHO jes
 
 Okablowanie i schemat ideowy: [lekcja 24](/pl/components/24-ultrasonic-hcsr04-and-pulse/).
 
-## Programowanie
+## Przykładowy kod
 
-Dźwięk w 20°C leci około 0,0343 cm na mikrosekundę. Impuls ECHO obejmuje drogę tam i z powrotem, więc `cm = us * 0.0343 / 2`, czyli `cm = us / 58.2`. Gdy `pulseIn` zwróci 0, to brak echa, nie odległość zero.
+Interfejs to dwa piny GPIO, bez I2C, SPI i UART. Biblioteka nie jest wymagana. NewPing jest opcją, nie warunkiem.
 
 ```cpp
 constexpr uint8_t TRIG_PIN = 10;
