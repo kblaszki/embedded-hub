@@ -412,7 +412,6 @@ function inventoryIndex(locale: Locale, inventory: { parts: Part[]; kitNames: Ma
 }
 
 function partCard(locale: Locale, part: Part, kitNames: Map<string, string>): string {
-  const t = COPY[locale];
   const href = `/${locale}/inventory/${part.id}/`;
   const photo = photoUrl(part.id);
   const img = photo
@@ -423,8 +422,9 @@ function partCard(locale: Locale, part: Part, kitNames: Map<string, string>): st
   const hay = [part.id, part.name, part.notes, aboutText, noteHay(part.id), part.interface, part.voltage, ...(part.kits || []).map((id) => kitNames.get(id) || id)]
     .filter(Boolean)
     .join(' ')
+    .replace(/\s+/g, ' ')
     .toLowerCase();
-  return `<a class="part-card" href="${esc(href)}" data-part="${esc(hay)}">${img}<strong>${esc(part.name)}</strong><code>${esc(part.id)}</code><span class="part-meta">${esc(t.qty)} ${esc(part.qty ?? '—')} · ${esc(statusText(locale, part.status))}</span></a>`;
+  return `<a class="part-card" href="${esc(href)}" data-part="${esc(hay)}">${img}<strong>${esc(part.name)}</strong></a>`;
 }
 
 function partPage(locale: Locale, part: Part, inventory: { parts: Part[]; kitNames: Map<string, string>; mentions: Map<string, Mention[]> }): SourcePage {
@@ -794,6 +794,14 @@ function assertRewrites(pages: SourcePage[]) {
   const overview = pages.find((page) => page.id === 'en/projects/02-rgb-led/overview');
   if (!overview?.body.includes('/en/kits/kit-01/03-rgb-led/')) {
     throw new Error('Project overview did not link to the Kit 01 lesson');
+  }
+  const catalog = pages.find((page) => page.id === 'pl/inventory/index');
+  const sonarCard = catalog?.body.match(/<a class="part-card" href="\/pl\/inventory\/ultrasonic-hcsr04\/"[^>]*>[\s\S]*?<\/a>/);
+  if (!sonarCard || sonarCard[0].includes('\n') || !sonarCard[0].includes('/repo/inventory/images/ultrasonic-hcsr04.jpg')) {
+    throw new Error('Inventory card for HC-SR04 must stay a photo and a name');
+  }
+  if (catalog?.body.includes('<h2 id="podstawowe-informacje">')) {
+    throw new Error('HC-SR04 note leaked into the inventory list');
   }
   const sonar = pages.find((page) => page.id === 'pl/inventory/ultrasonic-hcsr04');
   if (!sonar?.body.includes('cm = us / 58.2') || !sonar.body.includes('/pl/components/24-ultrasonic-hcsr04-and-pulse/')) {

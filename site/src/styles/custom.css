@@ -97,12 +97,7 @@
   border-radius: 0.45rem;
 }
 
-.part-card code {
-  font-size: 0.78rem;
-  color: var(--sl-color-gray-2);
-}
-
-.part-meta {
-  font-size: 0.82rem;
-  color: var(--sl-color-gray-3);
+.part-card strong {
+  font-size: 0.95rem;
+  line-height: 1.3;
 }
