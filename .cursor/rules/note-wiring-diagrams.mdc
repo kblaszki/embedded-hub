@@ -1,0 +1,14 @@
+---
+description: Keep wires on inventory note wiring diagrams from sharing a path
+globs: inventory/notes/images/**/*-wiring.svg
+alwaysApply: false
+---
+
+# Wiring diagram wires
+
+Each net is its own path. Two wires never share a line segment, even for a short run into the part.
+
+- Give every wire its own horizontal lane, at least 28 px from the next lane.
+- A wire may cross another only at a right angle. Draw the wire that stays underneath first. Draw the crossing wire afterwards with a background-colored halo (`#f4f6f8`, about 8 px) so the lower wire looks broken at the crossing.
+- The last segment runs into one pin only, along that pin's axis. Do not bring several wires in along the same line and peel them off at the pins.
+- Do not merge pins into a range such as `D2–D9` or "pin 8 and pin 13".
