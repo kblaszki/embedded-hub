@@ -70,7 +70,7 @@ def main():
         SENSOR_FILL,
     )
 
-    drawing = schemdraw.Drawing(show=False, bgcolor='white')
+    drawing = schemdraw.Drawing(show=False, bgcolor='white', canvas='svg')
     uno_el = drawing.add(uno.anchor('center').at((0, 0)))
     sensor_el = drawing.add(sensor.anchor('center').at((7.2, 0)))
 
@@ -112,6 +112,9 @@ def main():
     svg_path = OUT_DIR / 'circuit-diagram.svg'
     drawing.save(svg_path, transparent=False)
     paint_white(svg_path)
+    drawing.fig = None
+    drawing.canvas = 'matplotlib'
+    drawing.save(OUT_DIR / 'circuit-diagram.png', transparent=False, dpi=144)
 
 
 def paint_white(path):

@@ -63,7 +63,7 @@ Stąd `cm = us * 0.0343 / 2`, czyli `cm = us / 58.2`. Zapis `us / 58` to zaokrą
 
 ## Schemat podłączenia
 
-![Schemat podłączenia HC-SR04 do Arduino Uno: 5V do VCC, D10 do TRIG, D11 do ECHO i wspólna masa](../schemdraw-test/img/circuit-diagram.svg)
+![Schemat podłączenia HC-SR04 do Arduino Uno: 5V do VCC, D10 do TRIG, D11 do ECHO i wspólna masa](../schemdraw-test/img/circuit-diagram.png)
 
 Kolory: **czerwony** to zasilanie, **bursztynowy** to sygnały, **czarny** to masa. Kropka oznacza połączenie. Przewody, które się tylko krzyżują i nie mają kropki, nie są połączone.
 

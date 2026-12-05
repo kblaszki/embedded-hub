@@ -63,7 +63,7 @@ So `cm = us * 0.0343 / 2`, which is `cm = us / 58.2`. Writing `us / 58` rounds t
 
 ## Wiring
 
-![Wiring diagram for the HC-SR04 on an Arduino Uno: 5V to VCC, D10 to TRIG, D11 to ECHO, and a shared ground](../schemdraw-test/img/circuit-diagram.svg)
+![Wiring diagram for the HC-SR04 on an Arduino Uno: 5V to VCC, D10 to TRIG, D11 to ECHO, and a shared ground](../schemdraw-test/img/circuit-diagram.png)
 
 Follow the colors: **red** wires carry power, **amber** wires carry signals, and **black** wires are ground. A dot means the wires are connected. Wires that only cross, with no dot, are not connected.
 
