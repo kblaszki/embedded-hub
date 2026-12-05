@@ -1,25 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
-<title>Arduino Uno to MPU6050 (GY-521)</title>
-<desc>I2C on A4 and A5. Wake the chip before reading.</desc>
-<rect width="760" height="360" fill="#f6f7f9"/>
-<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
-<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">MPU6050 (GY-521)</text>
-<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">5V albo 3.3V</text>
-<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">VCC</text>
-<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="150" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<text x="510" y="150" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<path d="M268 144 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="200" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">A4</text>
-<text x="510" y="200" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">SDA</text>
-<path d="M268 194 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="250" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">A5</text>
-<text x="510" y="250" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">SCL</text>
-<path d="M268 244 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="300" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<text x="510" y="300" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">AD0</text>
-<path d="M268 294 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">I2C on A4 and A5. Wake the chip before reading.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 658" role="img">
+<title>gyro-module</title>
+<desc>GY-521. AD0 at ground selects address 0x68.</desc>
+<rect width="1180" height="658" fill="#f4f6f8"/>
+<rect x="36.0" y="128.0" width="500.0" height="250.0" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
+<rect x="44.0" y="231.0" width="36.0" height="44.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
+<circle cx="114.0" cy="342.0" r="16.0" fill="#111827" stroke="none" stroke-width="0"/>
+<rect x="186.0" y="198.0" width="150.0" height="40.0" rx="3" fill="#111827" stroke="none" stroke-width="0" />
+<text x="286.0" y="261.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700" >UNO</text>
+<rect x="89.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="116.8" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="144.2" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="171.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="198.8" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="226.2" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="253.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="280.8" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="308.2" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="335.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="362.8" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="390.2" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="417.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="444.8" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="472.2" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="476.7" y="150.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="499.5" y="112.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="89.5" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="123.7" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="157.8" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="192.0" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="196.5" y="356.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >5V</text>
+<rect x="226.2" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="230.7" y="366.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="260.3" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="264.8" y="356.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="294.5" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="328.7" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="362.8" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="397.0" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="431.2" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="465.3" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="469.8" y="356.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >A4</text>
+<rect x="499.5" y="378.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="504.0" y="366.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >A5</text>
+<rect x="700.0" y="138.0" width="460.0" height="170.0" rx="8" fill="#4c1d95" stroke="#16324f" stroke-width="2" />
+<circle cx="714.0" cy="152.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="1146.0" cy="152.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="714.0" cy="294.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="1146.0" cy="294.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<rect x="847.2" y="166.0" width="165.6" height="40.0" rx="3" fill="#111827" stroke="none" stroke-width="0" />
+<text x="930.0" y="190.0" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="11" font-weight="700" >MPU</text>
+<rect x="719.5" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="801.9" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="884.3" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="966.7" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1049.1" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1131.5" y="308.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="724.0" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
+<text x="806.4" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="888.8" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCL</text>
+<text x="971.2" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SDA</text>
+<text x="1053.6" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >AD0</text>
+<text x="1136.0" y="362.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >INT</text>
+<path d="M 196.5 394.0 L 196.5 410.0 L 196.5 462.0 L 572.0 462.0 L 572.0 332.0 L 708.0 332.0 L 724.0 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 394.0 L 196.5 410.0 L 196.5 462.0 L 572.0 462.0 L 572.0 332.0 L 708.0 332.0 L 724.0 332.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 112.0 L 476.7 96.0 L 476.7 78.0 L 581.0 78.0 L 581.0 332.0 L 790.4 332.0 L 806.4 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 112.0 L 476.7 96.0 L 476.7 78.0 L 581.0 78.0 L 581.0 332.0 L 790.4 332.0 L 806.4 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 469.8 394.0 L 469.8 410.0 L 469.8 484.0 L 590.0 484.0 L 590.0 332.0 L 955.2 332.0 L 971.2 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 469.8 394.0 L 469.8 410.0 L 469.8 484.0 L 590.0 484.0 L 590.0 332.0 L 955.2 332.0 L 971.2 332.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 504.0 394.0 L 504.0 410.0 L 504.0 495.0 L 599.0 495.0 L 599.0 332.0 L 872.8 332.0 L 888.8 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 504.0 394.0 L 504.0 410.0 L 504.0 495.0 L 599.0 495.0 L 599.0 332.0 L 872.8 332.0 L 888.8 332.0" fill="none" stroke="#6b3fa0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 394.0 L 230.7 410.0 L 230.7 506.0 L 608.0 506.0 L 608.0 332.0 L 1037.6 332.0 L 1053.6 332.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 394.0 L 230.7 410.0 L 230.7 506.0 L 608.0 506.0 L 608.0 332.0 L 1037.6 332.0 L 1053.6 332.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590.0" y="642.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >GY-521. AD0 at ground selects address 0x68.</text>
 </svg>

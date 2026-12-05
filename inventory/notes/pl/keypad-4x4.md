@@ -43,14 +43,20 @@ Taśma ma osiem żył. Nie są podpisane literami. Liczysz od lewej, patrząc na
 
 ## Schemat podłączenia
 
-![Uno: D2–D9 do taśmy](../images/keypad-4x4-wiring.svg)
+![Uno: osobny przewód na każdą żyłę taśmy](../images/keypad-4x4-wiring.svg)
 
 D2–D5 to wiersze, D6–D9 to kolumny. Zasilania nie podłączasz.
 
 | Arduino Uno | Klawiatura 4×4 | Uwagi |
 | --- | --- | --- |
-| D2 D3 D4 D5 | R1 R2 R3 R4 | wiersze |
-| D6 D7 D8 D9 | C1 C2 C3 C4 | kolumny |
+| D2 | R1 | wiersz 1 |
+| D3 | R2 | wiersz 2 |
+| D4 | R3 | wiersz 3 |
+| D5 | R4 | wiersz 4 |
+| D6 | C1 | kolumna 1 |
+| D7 | C2 | kolumna 2 |
+| D8 | C3 | kolumna 3 |
+| D9 | C4 | kolumna 4 |
 
 Okablowanie i schemat ideowy: [lekcja 09](/pl/components/09-keypad-4x4/).
 

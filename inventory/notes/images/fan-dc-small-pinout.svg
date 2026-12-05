@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>DC fan</title>
-<desc>A 130-class motor with a blade. Same two-wire drive.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="228" y="48" width="264" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">DC fan</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="268" y="322">+</text>
-<text x="360" y="322">−</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="268" y="346">+5 V</text>
-<text x="360" y="346">switch</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">A 130-class motor with a blade. Same two-wire drive.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img">
+<title>Fan</title>
+<desc>Red plus, black minus, if the leads are colored.</desc>
+<rect width="420" height="280" fill="#f4f6f8"/>
+<rect x="170.0" y="30.0" width="70.0" height="70.0" rx="8" fill="#bfdbfe" stroke="#374151" stroke-width="2" />
+<circle cx="205.0" cy="65.0" r="16.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<text x="205.0" y="122.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="600" >fan</text>
+<rect x="187.5" y="100.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="213.5" y="100.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<circle cx="205.0" cy="65.0" r="22.0" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="192.0" y="156.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >+</text>
+<text x="192.0" y="172.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >red</text>
+<text x="218.0" y="156.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >−</text>
+<text x="218.0" y="172.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >black</text>
+<text x="210.0" y="264.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Same low-side switch as the 130 motor.</text>
 </svg>

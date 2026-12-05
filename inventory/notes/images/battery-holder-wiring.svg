@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
-<title>Koszyk to Battery holder</title>
-<desc>Measure the open voltage. Do not guess from the wire colors alone.</desc>
-<rect width="760" height="360" fill="#f6f7f9"/>
-<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Koszyk</text>
-<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Battery holder</text>
-<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">czerwony</text>
-<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">VIN albo IN+</text>
-<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="300" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">czarny</text>
-<text x="510" y="300" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<path d="M268 294 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">Measure the open voltage. Do not guess from the wire colors alone.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" role="img">
+<title>9 V snap</title>
+<desc>Red to VIN or a buck IN+. Black to GND.</desc>
+<rect width="860" height="300" fill="#f4f6f8"/>
+<rect x="60.0" y="70.0" width="120.0" height="80.0" rx="8" fill="#166534" stroke="none" stroke-width="0" />
+<text x="120.0" y="115.0" text-anchor="middle" fill="#dcfce7" font-family="sans-serif" font-size="16" font-weight="700" >9 V</text>
+<rect x="480.0" y="60.0" width="280.0" height="140.0" rx="8" fill="#1d4e89" stroke="none" stroke-width="0" />
+<text x="620.0" y="120.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="14" font-weight="700" >buck IN+ / Uno VIN</text>
+<path d="M 180.0 100.0 L 500.0 100.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 180.0 100.0 L 500.0 100.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 180.0 140.0 L 500.0 140.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 180.0 140.0 L 500.0 140.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300.0" y="94.0" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-size="12" font-weight="700" >+</text>
+<text x="300.0" y="156.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700" >−</text>
+<text x="430.0" y="284.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Plus and minus are two wires. Measure the buck output before it touches a board.</text>
 </svg>

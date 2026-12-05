@@ -26,8 +26,16 @@ The pin layout is the same as in the `7seg-1digit` note. Before you trust this e
 
 | Pin | Where to find it | Function |
 | --- | --- | --- |
-| COM | the two middle pins, 3 and 8 | cathode to GND |
-| a-g, DP | the other pins, as in 7seg-1digit | segment anodes |
+| 10 g | top, far left | segment g |
+| 9 f | top | segment f |
+| 8 COM | top, middle | cathode to GND |
+| 7 a | top | segment a |
+| 6 b | top, far right | segment b |
+| 1 e | bottom, far left | segment e |
+| 2 d | bottom | segment d |
+| 3 COM | bottom, middle | cathode to GND |
+| 4 c | bottom | segment c |
+| 5 DP | bottom, far right | decimal point |
 
 ## How it works, step by step
 
@@ -43,8 +51,16 @@ The wiring is identical to `7seg-1digit`.
 
 | Arduino Uno | 7-segment, common cathode | Notes |
 | --- | --- | --- |
-| GND | COM | common cathode |
-| D2-D9 | a-g, DP | 220 Ω on every segment |
+| D2 | a | 220 Ω |
+| D3 | b | 220 Ω |
+| D4 | c | 220 Ω |
+| D5 | d | 220 Ω |
+| D6 | e | 220 Ω |
+| D7 | f | 220 Ω |
+| D8 | g | 220 Ω |
+| D9 | DP | 220 Ω |
+| GND | COM pin 3 | common cathode |
+| GND | COM pin 8 | second common pin |
 
 Wiring and schematic: [lesson 18](/en/components/18-seven-segment-displays/).
 

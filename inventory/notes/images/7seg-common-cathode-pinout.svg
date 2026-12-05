@@ -1,14 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img">
-<title>Common cathode</title>
-<desc>COM to GND. HIGH lights a segment through 220 ohm.</desc>
-<rect width="760" height="460" fill="#f6f7f9"/>
-<rect x="250" y="36" width="260" height="370" rx="16" fill="#1e4d86"/>
-<text x="380" y="68" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">Common cathode</text>
-<rect x="236" y="92" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
-<text x="220" y="100" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">1 COM</text>
-<text x="270" y="100" fill="#d6e2f2" font-family="sans-serif" font-size="13">cath</text>
-<rect x="502" y="92" width="22" height="10" rx="2" fill="#c5ced6" stroke="#8e99a4"/>
-<text x="540" y="100" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">2 a-g, DP</text>
-<text x="490" y="100" text-anchor="end" fill="#d6e2f2" font-family="sans-serif" font-size="13">seg</text>
-<text x="380" y="436" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">COM to GND. HIGH lights a segment through 220 ohm.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 480" role="img">
+<title>7seg-common-cathode</title>
+<desc>Common cathode: pins 3 and 8 go to GND. HIGH lights a segment.</desc>
+<rect width="470" height="480" fill="#f4f6f8"/>
+<rect x="110.0" y="56.0" width="250.0" height="320.0" rx="10" fill="#1a1c1f" stroke="#0b0d10" stroke-width="2" />
+<rect x="118.0" y="64.0" width="234.0" height="304.0" rx="6" fill="#111317" stroke="none" stroke-width="0" />
+<rect x="201.4" y="151.8" width="67.2" height="16.8" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="201.4" y="201.2" width="67.2" height="16.8" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="201.4" y="250.6" width="67.2" height="16.8" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="201.4" y="151.8" width="16.8" height="52.5" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="251.8" y="151.8" width="16.8" height="52.5" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="201.4" y="209.6" width="16.8" height="52.5" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<rect x="251.8" y="209.6" width="16.8" height="52.5" rx="2" fill="#f4f5f7" stroke="none" stroke-width="0" />
+<circle cx="310.0" cy="254.4" r="8.0" fill="#f4f5f7" stroke="none" stroke-width="0"/>
+<rect x="123.5" y="28.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="177.0" y="28.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="230.5" y="28.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="284.0" y="28.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="337.5" y="28.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="123.5" y="376.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="177.0" y="376.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="230.5" y="376.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="284.0" y="376.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="337.5" y="376.0" width="9.0" height="28.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="128.0" y="22.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >10 g</text>
+<text x="181.5" y="22.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >9 f</text>
+<text x="235.0" y="22.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >8 COM</text>
+<text x="288.5" y="22.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >7 a</text>
+<text x="342.0" y="22.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >6 b</text>
+<text x="128.0" y="420.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >1 e</text>
+<text x="181.5" y="420.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >2 d</text>
+<text x="235.0" y="420.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >3 COM</text>
+<text x="288.5" y="420.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >4 c</text>
+<text x="342.0" y="420.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >5 DP</text>
+<text x="235.0" y="464.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Common cathode: pins 3 and 8 go to GND. HIGH lights a segment.</text>
 </svg>

@@ -1,23 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img">
 <title>Potentiometer</title>
-<desc>The middle leg is the wiper. Outer legs are the ends of the track.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="182" y="48" width="356" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">Potentiometer</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="217" y="216" width="10" height="70" rx="2"/>
-<rect x="309" y="216" width="10" height="70" rx="2"/>
-<rect x="401" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="222" y="322">1</text>
-<text x="314" y="322">2</text>
-<text x="406" y="322">3</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="222" y="346">+5 V</text>
-<text x="314" y="346">wiper</text>
-<text x="406" y="346">ground</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">The middle leg is the wiper. Outer legs are the ends of the track.</text>
+<desc>Three leads. The middle one is the wiper.</desc>
+<rect width="480" height="360" fill="#f4f6f8"/>
+<circle cx="240.0" cy="90.0" r="40.0" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+<rect x="236.0" y="40.0" width="8.0" height="28.0" rx="0" fill="#e5e7eb" stroke="none" stroke-width="0" />
+<rect x="185.5" y="140.0" width="9.0" height="40.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="190.0" y="208.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >1</text>
+<text x="190.0" y="224.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >5 V</text>
+<rect x="235.5" y="140.0" width="9.0" height="40.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="240.0" y="208.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >2</text>
+<text x="240.0" y="224.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >wiper</text>
+<rect x="285.5" y="140.0" width="9.0" height="40.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="290.0" y="208.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >3</text>
+<text x="290.0" y="224.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >GND</text>
+<text x="240.0" y="344.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Swap the outer leads to reverse the knob.</text>
 </svg>

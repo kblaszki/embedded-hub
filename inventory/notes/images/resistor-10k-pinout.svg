@@ -1,20 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>10 kOhm</title>
-<desc>Brown, black, orange, gold. Pull-up or the bottom of a divider.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="228" y="48" width="264" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">10 kOhm</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="268" y="322">1</text>
-<text x="360" y="322">2</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="268" y="346">node</text>
-<text x="360" y="346">rail</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">Brown, black, orange, gold. Pull-up or the bottom of a divider.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img">
+<title>resistor-10k</title>
+<desc>10 kohm: brown, black, orange, gold.</desc>
+<rect width="520" height="220" fill="#f4f6f8"/>
+<line x1="180.0" y1="90.0" x2="198.0" y2="90.0" stroke="#c5ced6" stroke-width="3" stroke-linecap="round"/>
+<rect x="198.0" y="82.0" width="54.0" height="16.0" rx="6" fill="#f3e6c8" stroke="#a89070" stroke-width="1" />
+<rect x="206.0" y="82.0" width="4.0" height="16.0" rx="0" fill="#92400e" stroke="none" stroke-width="0" />
+<rect x="216.0" y="82.0" width="4.0" height="16.0" rx="0" fill="#111827" stroke="none" stroke-width="0" />
+<rect x="226.0" y="82.0" width="4.0" height="16.0" rx="0" fill="#f97316" stroke="none" stroke-width="0" />
+<rect x="236.0" y="82.0" width="4.0" height="16.0" rx="0" fill="#d4a574" stroke="none" stroke-width="0" />
+<line x1="252.0" y1="90.0" x2="270.0" y2="90.0" stroke="#c5ced6" stroke-width="3" stroke-linecap="round"/>
+<text x="164.0" y="95.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >1</text>
+<text x="286.0" y="95.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >2</text>
+<text x="260.0" y="204.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >10 kohm: brown, black, orange, gold.</text>
 </svg>

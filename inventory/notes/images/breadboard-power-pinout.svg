@@ -1,16 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 256" role="img">
-<title>MB102</title>
-<desc>Each rail has a jumper: 5 V, off, or 3.3 V.</desc>
-<rect width="760" height="256" fill="#f6f7f9"/>
-<rect x="36" y="24" width="688" height="186" rx="14" fill="#1e4d86"/>
-<text x="380" y="56" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">MB102</text>
-<text x="70" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">DC</text>
-<text x="70" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">in</text>
-<text x="390" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">USB</text>
-<text x="390" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">usb</text>
-<text x="70" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">zworka</text>
-<text x="70" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">sel</text>
-<text x="390" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">+</text>
-<text x="390" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">rail</text>
-<text x="380" y="238" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14">Each rail has a jumper: 5 V, off, or 3.3 V.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img">
+<title>Breadboard supply</title>
+<desc>Barrel jack, USB, and a 3-position jumper on each rail.</desc>
+<rect width="720" height="400" fill="#f4f6f8"/>
+<rect x="80.0" y="50.0" width="560.0" height="200.0" rx="8" fill="#b91c1c" stroke="#7f1d1d" stroke-width="2" />
+<circle cx="94.0" cy="64.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="626.0" cy="64.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="94.0" cy="236.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="626.0" cy="236.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="140.0" cy="110.0" r="22.0" fill="#111827" stroke="none" stroke-width="0"/>
+<rect x="200.0" y="90.0" width="46.0" height="22.0" rx="3" fill="#d1d5db" stroke="none" stroke-width="0" />
+<text x="223.0" y="106.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >USB</text>
+<rect x="300.0" y="88.0" width="16.0" height="28.0" rx="2" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<text x="308.0" y="78.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="9" font-weight="700" >5V</text>
+<rect x="328.0" y="88.0" width="16.0" height="28.0" rx="2" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<text x="336.0" y="78.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="9" font-weight="700" >OFF</text>
+<rect x="356.0" y="88.0" width="16.0" height="28.0" rx="2" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<text x="364.0" y="78.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="9" font-weight="700" >3.3</text>
+<rect x="99.5" y="250.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="270.2" y="250.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="440.8" y="250.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="611.5" y="250.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="104.0" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >+ L</text>
+<text x="274.7" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >− L</text>
+<text x="445.3" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >+ R</text>
+<text x="616.0" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >− R</text>
+<text x="360.0" y="384.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Each rail has its own jumper. The pin headers press into the breadboard rails.</text>
 </svg>

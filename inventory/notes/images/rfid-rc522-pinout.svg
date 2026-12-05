@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 420" role="img">
-<title>RC522</title>
-<desc>3.3 V only. The pin labeled SDA is chip select.</desc>
-<rect width="876" height="420" fill="#f6f7f9"/>
-<rect x="30" y="48" width="816" height="168" rx="14" fill="#1e4d86"/>
-<text x="438" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">RC522</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="65" y="216" width="10" height="70" rx="2"/>
-<rect x="157" y="216" width="10" height="70" rx="2"/>
-<rect x="249" y="216" width="10" height="70" rx="2"/>
-<rect x="341" y="216" width="10" height="70" rx="2"/>
-<rect x="433" y="216" width="10" height="70" rx="2"/>
-<rect x="525" y="216" width="10" height="70" rx="2"/>
-<rect x="617" y="216" width="10" height="70" rx="2"/>
-<rect x="709" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="70" y="322">SDA</text>
-<text x="162" y="322">SCK</text>
-<text x="254" y="322">MOSI</text>
-<text x="346" y="322">MISO</text>
-<text x="438" y="322">IRQ</text>
-<text x="530" y="322">GND</text>
-<text x="622" y="322">RST</text>
-<text x="714" y="322">3.3V</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="70" y="346">CS</text>
-<text x="162" y="346">clock</text>
-<text x="254" y="346">mosi</text>
-<text x="346" y="346">miso</text>
-<text x="438" y="346">open</text>
-<text x="530" y="346">ground</text>
-<text x="622" y="346">reset</text>
-<text x="714" y="346">3.3 V</text>
-</g>
-<text x="438" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">3.3 V only. The pin labeled SDA is chip select.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 320" role="img">
+<title>rfid-rc522</title>
+<desc>3.3 V only. SDA on this header is chip-select.</desc>
+<rect width="704" height="320" fill="#f4f6f8"/>
+<rect x="52.0" y="36.0" width="600.0" height="170.0" rx="8" fill="#1d4e89" stroke="#16324f" stroke-width="2" />
+<circle cx="66.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="638.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="66.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="638.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<rect x="70.0" y="52.0" width="564.0" height="100.0" rx="4" fill="none" stroke="#e8c872" stroke-width="3" />
+<rect x="88.0" y="68.0" width="528.0" height="68.0" rx="4" fill="none" stroke="#e8c872" stroke-width="3" />
+<rect x="336.0" y="90.4" width="32.0" height="32.0" rx="2" fill="#111827" stroke="none" stroke-width="0" />
+<rect x="71.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="150.4" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="229.2" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="308.1" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="386.9" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="465.8" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="544.6" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="623.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="76.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SDA</text>
+<text x="76.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >CS</text>
+<text x="154.9" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCK</text>
+<text x="154.9" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D13</text>
+<text x="233.7" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MOSI</text>
+<text x="233.7" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D11</text>
+<text x="312.6" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MISO</text>
+<text x="312.6" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D12</text>
+<text x="391.4" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >IRQ</text>
+<text x="391.4" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >open</text>
+<text x="470.3" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="470.3" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >ground</text>
+<text x="549.1" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >RST</text>
+<text x="549.1" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D9</text>
+<text x="628.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >3.3V</text>
+<text x="628.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >only</text>
+<text x="352.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >3.3 V only. SDA on this header is chip-select.</text>
 </svg>

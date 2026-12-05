@@ -1,19 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
-<title>Arduino Uno to Sensor Shield V5</title>
-<desc>The sketch still uses Uno pin numbers.</desc>
-<rect width="760" height="360" fill="#f6f7f9"/>
-<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
-<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Sensor Shield V5</text>
-<text x="250" y="100" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D9 na nakładce</text>
-<text x="510" y="100" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">SIG serwa</text>
-<path d="M268 94 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="200" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">5V na nakładce</text>
-<text x="510" y="200" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">+5V serwa</text>
-<path d="M268 194 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="300" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND na nakładce</text>
-<text x="510" y="300" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND serwa</text>
-<path d="M268 294 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">The sketch still uses Uno pin numbers.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" role="img">
+<title>Shield D9 servo</title>
+<desc>The D9 header only: G brown, V red, S orange.</desc>
+<rect width="980" height="460" fill="#f4f6f8"/>
+<rect x="40.0" y="80.0" width="420.0" height="200.0" rx="12" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
+<text x="250.0" y="180.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700" >Shield</text>
+<text x="120.0" y="70.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="14" font-weight="700" >D9</text>
+<rect x="95.5" y="62.0" width="9.0" height="18.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="100.0" y="48.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700" >G</text>
+<rect x="123.5" y="62.0" width="9.0" height="18.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="128.0" y="48.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700" >V</text>
+<rect x="151.5" y="62.0" width="9.0" height="18.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="156.0" y="48.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700" >S</text>
+<rect x="620.0" y="76.0" width="120.0" height="90.0" rx="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2" />
+<rect x="638.0" y="76.0" width="16.0" height="18.0" rx="0" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<rect x="706.0" y="76.0" width="16.0" height="18.0" rx="0" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<circle cx="680.0" cy="118.0" r="22.0" fill="#1e3a8a" stroke="#dbeafe" stroke-width="3"/>
+<rect x="656.0" y="48.0" width="48.0" height="30.0" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+<circle cx="680.0" cy="62.0" r="6.0" fill="#94a3b8" stroke="none" stroke-width="0"/>
+<rect x="698.0" y="56.0" width="22.0" height="6.0" rx="2" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+<rect x="668.0" y="166.0" width="8.0" height="28.0" rx="0" fill="#92400e" stroke="none" stroke-width="0" />
+<rect x="678.0" y="166.0" width="8.0" height="28.0" rx="0" fill="#b91c1c" stroke="none" stroke-width="0" />
+<rect x="688.0" y="166.0" width="8.0" height="28.0" rx="0" fill="#f59e0b" stroke="none" stroke-width="0" />
+<rect x="667.5" y="194.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="677.5" y="194.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="687.5" y="194.0" width="9.0" height="8.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="672.0" y="230.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >brown</text>
+<text x="682.0" y="230.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >red</text>
+<text x="692.0" y="230.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >orange</text>
+<path d="M 100.0 62.0 L 100.0 30.0 L 672.0 30.0 L 672.0 202.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 100.0 62.0 L 100.0 30.0 L 672.0 30.0 L 672.0 202.0" fill="none" stroke="#92400e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 128.0 62.0 L 128.0 18.0 L 682.0 18.0 L 682.0 202.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 128.0 62.0 L 128.0 18.0 L 682.0 18.0 L 682.0 202.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 156.0 62.0 L 156.0 6.0 L 692.0 6.0 L 692.0 202.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 156.0 62.0 L 156.0 6.0 L 692.0 6.0 L 692.0 202.0" fill="none" stroke="#f59e0b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490.0" y="444.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Three wires into the D9 header: G, V, and S. They are not one plug labeled D9.</text>
 </svg>

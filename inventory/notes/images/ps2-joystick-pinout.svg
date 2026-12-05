@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>PS2 pad</title>
-<desc>3.3 V logic. DATA, CMD, ATT, CLK.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="44" y="48" width="632" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">PS2 pad</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="79" y="216" width="10" height="70" rx="2"/>
-<rect x="171" y="216" width="10" height="70" rx="2"/>
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-<rect x="447" y="216" width="10" height="70" rx="2"/>
-<rect x="539" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="84" y="322">3.3V</text>
-<text x="176" y="322">GND</text>
-<text x="268" y="322">DATA</text>
-<text x="360" y="322">CMD</text>
-<text x="452" y="322">ATT</text>
-<text x="544" y="322">CLK</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="84" y="346">3.3 V</text>
-<text x="176" y="346">ground</text>
-<text x="268" y="346">data</text>
-<text x="360" y="346">cmd</text>
-<text x="452" y="346">CS</text>
-<text x="544" y="346">clock</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">3.3 V logic. DATA, CMD, ATT, CLK.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img">
+<title>ps2-joystick</title>
+<desc>3.3 V gamepad plug. Do not feed it 5 V.</desc>
+<rect width="640" height="320" fill="#f4f6f8"/>
+<rect x="90.0" y="36.0" width="460.0" height="170.0" rx="8" fill="#1f2937" stroke="#16324f" stroke-width="2" />
+<circle cx="104.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="536.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="104.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="536.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="320.0" cy="100.6" r="26.0" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+<circle cx="320.0" cy="93.8" r="8.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<rect x="304.0" y="110.6" width="32.0" height="10.0" rx="2" fill="#374151" stroke="none" stroke-width="0" />
+<rect x="109.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="191.9" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="274.3" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="356.7" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="439.1" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="521.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="114.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >3.3V</text>
+<text x="114.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >only</text>
+<text x="196.4" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="196.4" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >ground</text>
+<text x="278.8" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >DATA</text>
+<text x="278.8" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D12</text>
+<text x="361.2" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >CMD</text>
+<text x="361.2" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D11</text>
+<text x="443.6" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >ATT</text>
+<text x="443.6" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D10</text>
+<text x="526.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >CLK</text>
+<text x="526.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D13</text>
+<text x="320.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >3.3 V gamepad plug. Do not feed it 5 V.</text>
 </svg>

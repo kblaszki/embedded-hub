@@ -1,31 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 436" role="img">
-<title>Arduino Uno to RC522</title>
-<desc>Never 5 V on the 3.3 V pin.</desc>
-<rect width="760" height="436" fill="#f6f7f9"/>
-<rect x="36" y="28" width="250" height="356" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<rect x="474" y="28" width="250" height="356" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">Arduino Uno</text>
-<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">RC522</text>
-<text x="250" y="100" text-anchor="end" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">3.3V</text>
-<text x="510" y="100" fill="#c0392b" font-family="sans-serif" font-size="16" font-weight="700">3.3V</text>
-<path d="M268 94 H474" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="146" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<text x="510" y="146" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<path d="M268 140 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="192" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D13</text>
-<text x="510" y="192" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">SCK</text>
-<path d="M268 186 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="238" text-anchor="end" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">D11</text>
-<text x="510" y="238" fill="#1d5c99" font-family="sans-serif" font-size="16" font-weight="700">MOSI</text>
-<path d="M268 232 H474" fill="none" stroke="#1d5c99" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="284" text-anchor="end" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">D12</text>
-<text x="510" y="284" fill="#b86e00" font-family="sans-serif" font-size="16" font-weight="700">MISO</text>
-<path d="M268 278 H474" fill="none" stroke="#b86e00" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="330" text-anchor="end" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">D10</text>
-<text x="510" y="330" fill="#6b3fa0" font-family="sans-serif" font-size="16" font-weight="700">SDA</text>
-<path d="M268 324 H474" fill="none" stroke="#6b3fa0" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="376" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">D9</text>
-<text x="510" y="376" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">RST</text>
-<path d="M268 370 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
-<text x="380" y="414" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">Never 5 V on the 3.3 V pin.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 722" role="img">
+<title>rfid-rc522</title>
+<desc>3.3 V only. SDA on this header is chip-select.</desc>
+<rect width="1180" height="722" fill="#f4f6f8"/>
+<rect x="36.0" y="160.0" width="500.0" height="250.0" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2" />
+<rect x="44.0" y="263.0" width="36.0" height="44.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
+<circle cx="114.0" cy="374.0" r="16.0" fill="#111827" stroke="none" stroke-width="0"/>
+<rect x="186.0" y="230.0" width="150.0" height="40.0" rx="3" fill="#111827" stroke="none" stroke-width="0" />
+<text x="286.0" y="293.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700" >UNO</text>
+<rect x="89.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="116.8" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="144.2" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="171.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="198.8" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="226.2" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="253.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="280.8" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="308.2" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="335.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="340.0" y="190.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >D9</text>
+<rect x="362.8" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="367.3" y="182.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >D10</text>
+<rect x="390.2" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="394.7" y="190.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >D11</text>
+<rect x="417.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="422.0" y="182.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >D12</text>
+<rect x="444.8" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="449.3" y="190.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >D13</text>
+<rect x="472.2" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="476.7" y="182.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="499.5" y="144.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="89.5" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="123.7" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="157.8" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="162.3" y="398.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >3.3V</text>
+<rect x="192.0" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="226.2" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="230.7" y="398.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="260.3" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="264.8" y="388.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700" >GND</text>
+<rect x="294.5" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="328.7" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="362.8" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="397.0" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="431.2" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="465.3" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="499.5" y="410.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="700.0" y="170.0" width="600.0" height="170.0" rx="8" fill="#1d4e89" stroke="#16324f" stroke-width="2" />
+<circle cx="714.0" cy="184.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="1286.0" cy="184.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="714.0" cy="326.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="1286.0" cy="326.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<rect x="718.0" y="186.0" width="564.0" height="100.0" rx="4" fill="none" stroke="#e8c872" stroke-width="3" />
+<rect x="736.0" y="202.0" width="528.0" height="68.0" rx="4" fill="none" stroke="#e8c872" stroke-width="3" />
+<rect x="984.0" y="224.4" width="32.0" height="32.0" rx="2" fill="#111827" stroke="none" stroke-width="0" />
+<rect x="719.5" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="798.4" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="877.2" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="956.1" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1034.9" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1113.8" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1192.6" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="1271.5" y="340.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="724.0" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SDA</text>
+<text x="802.9" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCK</text>
+<text x="881.7" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MOSI</text>
+<text x="960.6" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MISO</text>
+<text x="1039.4" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >IRQ</text>
+<text x="1118.3" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="1197.1" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >RST</text>
+<text x="1276.0" y="394.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >3.3V</text>
+<path d="M 162.3 426.0 L 162.3 442.0 L 162.3 494.0 L 572.0 494.0 L 572.0 364.0 L 1260.0 364.0 L 1276.0 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.3 426.0 L 162.3 442.0 L 162.3 494.0 L 572.0 494.0 L 572.0 364.0 L 1260.0 364.0 L 1276.0 364.0" fill="none" stroke="#e67e22" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 144.0 L 476.7 128.0 L 476.7 110.0 L 581.0 110.0 L 581.0 364.0 L 1102.3 364.0 L 1118.3 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 476.7 144.0 L 476.7 128.0 L 476.7 110.0 L 581.0 110.0 L 581.0 364.0 L 1102.3 364.0 L 1118.3 364.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 144.0 L 449.3 128.0 L 449.3 98.0 L 590.0 98.0 L 590.0 364.0 L 786.9 364.0 L 802.9 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 144.0 L 449.3 128.0 L 449.3 98.0 L 590.0 98.0 L 590.0 364.0 L 786.9 364.0 L 802.9 364.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 144.0 L 394.7 128.0 L 394.7 86.0 L 599.0 86.0 L 599.0 364.0 L 865.7 364.0 L 881.7 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 144.0 L 394.7 128.0 L 394.7 86.0 L 599.0 86.0 L 599.0 364.0 L 865.7 364.0 L 881.7 364.0" fill="none" stroke="#6b3fa0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 144.0 L 422.0 128.0 L 422.0 74.0 L 608.0 74.0 L 608.0 364.0 L 944.6 364.0 L 960.6 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 144.0 L 422.0 128.0 L 422.0 74.0 L 608.0 74.0 L 608.0 364.0 L 944.6 364.0 L 960.6 364.0" fill="none" stroke="#0f766e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 367.3 144.0 L 367.3 128.0 L 367.3 62.0 L 617.0 62.0 L 617.0 364.0 L 708.0 364.0 L 724.0 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 367.3 144.0 L 367.3 128.0 L 367.3 62.0 L 617.0 62.0 L 617.0 364.0 L 708.0 364.0 L 724.0 364.0" fill="none" stroke="#9d174d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 144.0 L 340.0 128.0 L 340.0 50.0 L 626.0 50.0 L 626.0 364.0 L 1181.1 364.0 L 1197.1 364.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 144.0 L 340.0 128.0 L 340.0 50.0 L 626.0 50.0 L 626.0 364.0 L 1181.1 364.0 L 1197.1 364.0" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590.0" y="706.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >3.3 V only. SDA on this header is chip-select.</text>
 </svg>

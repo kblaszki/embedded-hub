@@ -1,20 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img">
 <title>28BYJ-48</title>
-<desc>Five wires. The red centre wire is the common 5 V.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="228" y="48" width="264" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">28BYJ-48</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="268" y="322">COM</text>
-<text x="360" y="322">Cewki</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="268" y="346">+5 V</text>
-<text x="360" y="346">coils</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">Five wires. The red centre wire is the common 5 V.</text>
+<desc>Five-wire plug. Red is the center common.</desc>
+<rect width="640" height="420" fill="#f4f6f8"/>
+<circle cx="320.0" cy="120.0" r="80.0" fill="#d1d5db" stroke="#6b7280" stroke-width="3"/>
+<circle cx="320.0" cy="120.0" r="20.0" fill="#9ca3af" stroke="none" stroke-width="0"/>
+<rect x="300.0" y="190.0" width="40.0" height="30.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<rect x="180.0" y="230.0" width="14.0" height="50.0" rx="0" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<text x="187.0" y="310.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >blue</text>
+<rect x="236.0" y="230.0" width="14.0" height="50.0" rx="0" fill="#f9a8d4" stroke="none" stroke-width="0" />
+<text x="243.0" y="310.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >pink</text>
+<rect x="292.0" y="230.0" width="14.0" height="50.0" rx="0" fill="#b91c1c" stroke="none" stroke-width="0" />
+<text x="299.0" y="310.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >red COM</text>
+<rect x="348.0" y="230.0" width="14.0" height="50.0" rx="0" fill="#facc15" stroke="none" stroke-width="0" />
+<text x="355.0" y="310.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >yellow</text>
+<rect x="404.0" y="230.0" width="14.0" height="50.0" rx="0" fill="#f97316" stroke="none" stroke-width="0" />
+<text x="411.0" y="310.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >orange</text>
+<text x="320.0" y="404.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Red in the middle is the coil common, at 5 V through the driver, never from a GPIO.</text>
 </svg>

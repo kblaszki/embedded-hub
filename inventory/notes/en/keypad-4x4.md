@@ -43,14 +43,20 @@ The ribbon has eight conductors. They are not lettered. You count from the left,
 
 ## Wiring
 
-![Uno: D2–D9 to the ribbon](../images/keypad-4x4-wiring.svg)
+![Uno: one wire per ribbon conductor](../images/keypad-4x4-wiring.svg)
 
 D2–D5 are the rows, D6–D9 are the columns. You do not connect a supply.
 
 | Arduino Uno | 4×4 keypad | Notes |
 | --- | --- | --- |
-| D2 D3 D4 D5 | R1 R2 R3 R4 | rows |
-| D6 D7 D8 D9 | C1 C2 C3 C4 | columns |
+| D2 | R1 | row 1 |
+| D3 | R2 | row 2 |
+| D4 | R3 | row 3 |
+| D5 | R4 | row 4 |
+| D6 | C1 | column 1 |
+| D7 | C2 | column 2 |
+| D8 | C3 | column 3 |
+| D9 | C4 | column 4 |
 
 Wiring and schematic: [lesson 09](/en/components/09-keypad-4x4/).
 

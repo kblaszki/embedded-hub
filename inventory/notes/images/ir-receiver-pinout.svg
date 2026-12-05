@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>IR receiver</title>
-<desc>VS1838B class. It only hears a 38 kHz carrier.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="182" y="48" width="356" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">IR receiver</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="217" y="216" width="10" height="70" rx="2"/>
-<rect x="309" y="216" width="10" height="70" rx="2"/>
-<rect x="401" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="222" y="322">OUT</text>
-<text x="314" y="322">GND</text>
-<text x="406" y="322">VCC</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="222" y="346">output</text>
-<text x="314" y="346">ground</text>
-<text x="406" y="346">+5 V</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">VS1838B class. It only hears a 38 kHz carrier.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img">
+<title>ir-receiver</title>
+<desc>Black demodulator bulb. OUT is the decoded pulse train.</desc>
+<rect width="640" height="320" fill="#f4f6f8"/>
+<rect x="180.0" y="36.0" width="280.0" height="170.0" rx="8" fill="#1d4e89" stroke="#16324f" stroke-width="2" />
+<circle cx="194.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="446.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="194.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="446.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="320.0" cy="97.2" r="18.0" fill="#111827" stroke="#374151" stroke-width="2"/>
+<rect x="310.0" y="109.2" width="20.0" height="16.0" rx="0" fill="#1f2937" stroke="none" stroke-width="0" />
+<rect x="199.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="315.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="431.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="204.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
+<text x="204.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >+5 V</text>
+<text x="320.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="320.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >ground</text>
+<text x="436.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >OUT</text>
+<text x="436.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >demodulated</text>
+<text x="320.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Black demodulator bulb. OUT is the decoded pulse train.</text>
 </svg>

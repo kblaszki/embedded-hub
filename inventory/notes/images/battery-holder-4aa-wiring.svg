@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
-<title>4×AA to L298N</title>
-<desc>Red to the L298N motor terminal. Black to common ground.</desc>
-<rect width="760" height="360" fill="#f6f7f9"/>
-<rect x="36" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<rect x="474" y="28" width="250" height="280" rx="12" fill="#fff" stroke="#1c2430" stroke-width="2"/>
-<text x="161" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">4×AA</text>
-<text x="599" y="58" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="18" font-weight="700">L298N</text>
-<text x="250" y="100" text-anchor="end" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">czerwony</text>
-<text x="510" y="100" fill="#1e7a46" font-family="sans-serif" font-size="16" font-weight="700">L298N +12V</text>
-<path d="M268 94 H474" fill="none" stroke="#1e7a46" stroke-width="4" stroke-linecap="round"/>
-<text x="250" y="300" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">czarny</text>
-<text x="510" y="300" fill="#1c2430" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<path d="M268 294 H474" fill="none" stroke="#1c2430" stroke-width="4" stroke-linecap="round"/>
-<text x="380" y="338" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="14">Red to the L298N motor terminal. Black to common ground.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" role="img">
+<title>4×AA to a driver</title>
+<desc>Red to the motor supply plus. Black to the common ground.</desc>
+<rect width="860" height="320" fill="#f4f6f8"/>
+<rect x="40.0" y="60.0" width="280.0" height="90.0" rx="12" fill="#1f2937" stroke="none" stroke-width="0" />
+<text x="180.0" y="112.0" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="16" font-weight="700" >4×AA</text>
+<rect x="520.0" y="50.0" width="280.0" height="160.0" rx="8" fill="#b91c1c" stroke="none" stroke-width="0" />
+<text x="660.0" y="130.0" text-anchor="middle" fill="#fee2e2" font-family="sans-serif" font-size="16" font-weight="700" >L298N</text>
+<text x="600.0" y="180.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="13" font-weight="700" >+12V</text>
+<text x="700.0" y="180.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="13" font-weight="700" >GND</text>
+<path d="M 80.0 150.0 L 80.0 230.0 L 600.0 230.0 L 600.0 190.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 80.0 150.0 L 80.0 230.0 L 600.0 230.0 L 600.0 190.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.0 150.0 L 280.0 260.0 L 700.0 260.0 L 700.0 190.0" fill="none" stroke="#f4f6f8" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.0 150.0 L 280.0 260.0 L 700.0 260.0 L 700.0 190.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Red to +12V. Black to GND, shared with the Uno ground.</text>
 </svg>

@@ -20,18 +20,24 @@
 
 ## Budowa i pinout
 
-![TM1637: VCC, GND, CLK, DIO](../images/7seg-4digit-pinout.svg)
+![Kostka 12-pinowa, przód, kropka z prawej](../images/7seg-4digit-pinout.svg)
 
-Moduł TM1637 ma cztery piny w rzędzie, podpisane. Goła kostka ma po sześć pinów z góry i z dołu: segmenty i DIG1–DIG4. Nie mieszaj tych dwóch szkiców.
+To jest goła kostka z katalogu: cztery cyfry, po sześć pinów u góry i u dołu. Patrzysz na przód. Górny rząd od lewej: 12 DIG1, 11 a, 10 f, 9 DIG2, 8 DIG3, 7 b. Dolny rząd od lewej: 1 e, 2 d, 3 DP, 4 c, 5 g, 6 DIG4. Moduł TM1637 ma inne, cztery piny w jednym rzędzie i nie używa tego rysunku.
 
 | Pin | Gdzie go szukać | Funkcja |
 | --- | --- | --- |
-| VCC | moduł 4-pinowy | 5 V |
-| GND | moduł 4-pinowy | masa |
-| CLK | moduł TM1637 | zegar |
-| DIO | moduł TM1637 | dane |
-
-Goła kostka 12-pinowa nie ma pinów CLK i DIO. Wtedy segmenty idą przez rezystory, a cyfry włączasz po kolei z D10–D13.
+| 12 DIG1 | góra, skrajny lewy | wybór pierwszej cyfry |
+| 11 a | góra | segment a, przez 220 Ω |
+| 10 f | góra | segment f, przez 220 Ω |
+| 9 DIG2 | góra | wybór drugiej cyfry |
+| 8 DIG3 | góra | wybór trzeciej cyfry |
+| 7 b | góra, skrajny prawy | segment b, przez 220 Ω |
+| 1 e | dół, skrajny lewy | segment e, przez 220 Ω |
+| 2 d | dół | segment d, przez 220 Ω |
+| 3 DP | dół | kropka, przez 220 Ω |
+| 4 c | dół | segment c, przez 220 Ω |
+| 5 g | dół | segment g, przez 220 Ω |
+| 6 DIG4 | dół, skrajny prawy | wybór czwartej cyfry |
 
 ## Zasada działania, krok po kroku
 
@@ -41,22 +47,32 @@ Goła kostka 12-pinowa nie ma pinów CLK i DIO. Wtedy segmenty idą przez rezyst
 
 ## Schemat podłączenia
 
-![Uno: D2 do CLK, D3 do DIO](../images/7seg-4digit-wiring.svg)
+![12 osobnych przewodów: segmenty przez 220 Ω, cyfry na D10–D13](../images/7seg-4digit-wiring.svg)
 
-Poniżej jest wariant TM1637, bo tak wygląda większość modułów z czterema przewodami. Gołą kostkę podłączasz jak jednocyfrową, plus cztery piny wyboru cyfry.
+Każdy segment ma własny 220 Ω. Każda cyfra ma własny pin wyboru. Przy wspólnej katodzie cyfrę włącza LOW na jej DIG.
 
 | Arduino Uno | Wyświetlacz 7-segmentowy, 4 cyfry | Uwagi |
 | --- | --- | --- |
-| 5V | VCC | zasilanie modułu |
-| GND | GND | masa |
-| D2 | CLK | zegar TM1637 |
-| D3 | DIO | dane TM1637 |
+| D2 | 11 a | 220 Ω |
+| D3 | 7 b | 220 Ω |
+| D4 | 4 c | 220 Ω |
+| D5 | 2 d | 220 Ω |
+| D6 | 1 e | 220 Ω |
+| D7 | 10 f | 220 Ω |
+| D8 | 5 g | 220 Ω |
+| D9 | 3 DP | 220 Ω |
+| D10 | 12 DIG1 | wybór cyfry |
+| D11 | 9 DIG2 | wybór cyfry |
+| D12 | 8 DIG3 | wybór cyfry |
+| D13 | 6 DIG4 | wybór cyfry |
 
 Okablowanie i schemat ideowy: [lekcja 18](/pl/components/18-seven-segment-displays/).
 
 ## Przykładowy kod
 
-Dla modułu czteropinowego: biblioteka TM1637Display. Dla gołej kostki: biblioteka SevSeg albo własne przełączanie cyfr w `loop` bez długiego `delay`.
+Rysunek powyżej to goła kostka 12-pinowa. Szkic niżej jest dla innego elementu: modułu TM1637 z czterema pinami CLK i DIO. Tych dwóch rzeczy nie mieszaj.
+
+Dla modułu czteropinowego: biblioteka TM1637Display. Dla gołej kostki z rysunku włączasz jedną cyfrę naraz i nie używasz długiego `delay`.
 
 ```cpp
 #include <TM1637Display.h>

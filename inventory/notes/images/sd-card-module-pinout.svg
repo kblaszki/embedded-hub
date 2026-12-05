@@ -1,32 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>SD module</title>
-<desc>SPI. CS is separate from the RC522 chip select.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="44" y="48" width="632" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">SD module</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="79" y="216" width="10" height="70" rx="2"/>
-<rect x="171" y="216" width="10" height="70" rx="2"/>
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-<rect x="447" y="216" width="10" height="70" rx="2"/>
-<rect x="539" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="84" y="322">VCC</text>
-<text x="176" y="322">GND</text>
-<text x="268" y="322">CS</text>
-<text x="360" y="322">MOSI</text>
-<text x="452" y="322">MISO</text>
-<text x="544" y="322">SCK</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="84" y="346">supply</text>
-<text x="176" y="346">ground</text>
-<text x="268" y="346">CS</text>
-<text x="360" y="346">mosi</text>
-<text x="452" y="346">miso</text>
-<text x="544" y="346">clock</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">SPI. CS is separate from the RC522 chip select.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img">
+<title>sd-card-module</title>
+<desc>SPI slot. CS is D4 so it does not share the RC522 select.</desc>
+<rect width="640" height="320" fill="#f4f6f8"/>
+<rect x="90.0" y="36.0" width="460.0" height="170.0" rx="8" fill="#1d4e89" stroke="#16324f" stroke-width="2" />
+<circle cx="104.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="536.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="104.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="536.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<rect x="228.0" y="56.0" width="184.0" height="28.0" rx="3" fill="#111827" stroke="none" stroke-width="0" />
+<rect x="255.6" y="62.0" width="128.8" height="8.0" rx="0" fill="#fbbf24" stroke="none" stroke-width="0" />
+<rect x="109.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="191.9" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="274.3" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="356.7" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="439.1" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="521.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="114.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
+<text x="114.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >supply</text>
+<text x="196.4" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="196.4" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >ground</text>
+<text x="278.8" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MISO</text>
+<text x="278.8" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D12</text>
+<text x="361.2" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >MOSI</text>
+<text x="361.2" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D11</text>
+<text x="443.6" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >SCK</text>
+<text x="443.6" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D13</text>
+<text x="526.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >CS</text>
+<text x="526.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >D4</text>
+<text x="320.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >SPI slot. CS is D4 so it does not share the RC522 select.</text>
 </svg>

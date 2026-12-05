@@ -1,20 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>TT motor</title>
-<desc>Two solder tabs. No polarity mark. Swap wires to reverse.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="228" y="48" width="264" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">TT motor</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="268" y="322">M+</text>
-<text x="360" y="322">M−</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="268" y="346">tab</text>
-<text x="360" y="346">tab</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">Two solder tabs. No polarity mark. Swap wires to reverse.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img">
+<title>TT gearbox</title>
+<desc>Yellow body. Two spade tabs, no polarity until you pick a direction.</desc>
+<rect width="480" height="300" fill="#f4f6f8"/>
+<rect x="140.0" y="40.0" width="200.0" height="90.0" rx="10" fill="#facc15" stroke="#a16207" stroke-width="2" />
+<circle cx="190.0" cy="85.0" r="22.0" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<rect x="250.0" y="70.0" width="70.0" height="16.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<rect x="175.5" y="130.0" width="9.0" height="30.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="275.5" y="130.0" width="9.0" height="30.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="180.0" y="188.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >M+</text>
+<text x="280.0" y="188.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >M−</text>
+<text x="240.0" y="284.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Tabs go to one L298N channel, OUT1 and OUT2.</text>
 </svg>

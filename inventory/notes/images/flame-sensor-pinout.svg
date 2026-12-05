@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
-<title>Flame sensor</title>
-<desc>The dark LED looks at infrared from a flame, not at heat by contact.</desc>
-<rect width="720" height="420" fill="#f6f7f9"/>
-<rect x="136" y="48" width="448" height="168" rx="14" fill="#1e4d86"/>
-<text x="360" y="96" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">Flame sensor</text>
-<g fill="#c5ced6" stroke="#8e99a4" stroke-width="2">
-<rect x="171" y="216" width="10" height="70" rx="2"/>
-<rect x="263" y="216" width="10" height="70" rx="2"/>
-<rect x="355" y="216" width="10" height="70" rx="2"/>
-<rect x="447" y="216" width="10" height="70" rx="2"/>
-</g>
-<g font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1c2430">
-<text x="176" y="322">VCC</text>
-<text x="268" y="322">GND</text>
-<text x="360" y="322">AO</text>
-<text x="452" y="322">DO</text>
-</g>
-<g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#5c6770">
-<text x="176" y="346">+5 V</text>
-<text x="268" y="346">ground</text>
-<text x="360" y="346">analog</text>
-<text x="452" y="346">digital</text>
-</g>
-<text x="360" y="392" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15">The dark LED looks at infrared from a flame, not at heat by contact.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img">
+<title>flame-sensor</title>
+<desc>Black IR photodiode. AO is how strong the flame is.</desc>
+<rect width="640" height="320" fill="#f4f6f8"/>
+<rect x="160.0" y="36.0" width="320.0" height="170.0" rx="8" fill="#1d4e89" stroke="#16324f" stroke-width="2" />
+<circle cx="174.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="466.0" cy="50.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="174.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="466.0" cy="192.0" r="4.5" fill="#e7edf2" stroke="#9aa6b2" stroke-width="1.2"/>
+<circle cx="281.6" cy="100.6" r="16.0" fill="#1c2430" stroke="#4b5563" stroke-width="2"/>
+<circle cx="281.6" cy="100.6" r="6.0" fill="#7f1d1d" stroke="none" stroke-width="0"/>
+<circle cx="377.6" cy="107.4" r="12.0" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="179.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="270.2" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="360.8" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<rect x="451.5" y="206.0" width="9.0" height="36.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="184.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >VCC</text>
+<text x="184.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >+5 V</text>
+<text x="274.7" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >GND</text>
+<text x="274.7" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >ground</text>
+<text x="365.3" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >AO</text>
+<text x="365.3" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >level</text>
+<text x="456.0" y="262.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700" >DO</text>
+<text x="456.0" y="278.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11" font-weight="500" >threshold</text>
+<text x="320.0" y="304.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >Black IR photodiode. AO is how strong the flame is.</text>
 </svg>

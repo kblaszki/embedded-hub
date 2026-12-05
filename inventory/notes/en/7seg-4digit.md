@@ -20,18 +20,24 @@
 
 ## Construction and pinout
 
-![TM1637: VCC, GND, CLK, DIO](../images/7seg-4digit-pinout.svg)
+![12-pin package, front view, dot on the right](../images/7seg-4digit-pinout.svg)
 
-A TM1637 module has four pins in a row, labeled. A bare package has six pins on the top and six on the bottom: segments and DIG1–DIG4. Do not mix the two sketches.
+This is the bare package in the catalog: four digits, six pins on the top and six on the bottom. You look at the front. Top row, left to right: 12 DIG1, 11 a, 10 f, 9 DIG2, 8 DIG3, 7 b. Bottom row, left to right: 1 e, 2 d, 3 DP, 4 c, 5 g, 6 DIG4. A TM1637 module is a different board, with four pins in one row, and it does not use this drawing.
 
 | Pin | Where to find it | Function |
 | --- | --- | --- |
-| VCC | the 4-pin module | 5 V |
-| GND | the 4-pin module | ground |
-| CLK | the TM1637 module | clock |
-| DIO | the TM1637 module | data |
-
-A bare 12-pin package has no CLK and DIO pins. Then the segments go through resistors, and you enable the digits one after another from D10–D13.
+| 12 DIG1 | top, far left | digit 1 select |
+| 11 a | top | segment a, through 220 Ω |
+| 10 f | top | segment f, through 220 Ω |
+| 9 DIG2 | top | digit 2 select |
+| 8 DIG3 | top | digit 3 select |
+| 7 b | top, far right | segment b, through 220 Ω |
+| 1 e | bottom, far left | segment e, through 220 Ω |
+| 2 d | bottom | segment d, through 220 Ω |
+| 3 DP | bottom | decimal point, through 220 Ω |
+| 4 c | bottom | segment c, through 220 Ω |
+| 5 g | bottom | segment g, through 220 Ω |
+| 6 DIG4 | bottom, far right | digit 4 select |
 
 ## How it works, step by step
 
@@ -41,22 +47,32 @@ A bare 12-pin package has no CLK and DIO pins. Then the segments go through resi
 
 ## Wiring
 
-![Uno: D2 to CLK, D3 to DIO](../images/7seg-4digit-wiring.svg)
+![12 separate wires: segments through 220 Ω, digits on D10–D13](../images/7seg-4digit-wiring.svg)
 
-Below is the TM1637 variant, because that is what most four-wire modules look like. A bare package is wired like the one-digit display, plus four digit-select pins.
+Every segment has its own 220 Ω. Every digit has its own select pin. On a common-cathode package, LOW on a DIG pin enables that digit.
 
 | Arduino Uno | 4-digit 7-segment display | Notes |
 | --- | --- | --- |
-| 5V | VCC | module supply |
-| GND | GND | ground |
-| D2 | CLK | TM1637 clock |
-| D3 | DIO | TM1637 data |
+| D2 | 11 a | 220 Ω |
+| D3 | 7 b | 220 Ω |
+| D4 | 4 c | 220 Ω |
+| D5 | 2 d | 220 Ω |
+| D6 | 1 e | 220 Ω |
+| D7 | 10 f | 220 Ω |
+| D8 | 5 g | 220 Ω |
+| D9 | 3 DP | 220 Ω |
+| D10 | 12 DIG1 | digit select |
+| D11 | 9 DIG2 | digit select |
+| D12 | 8 DIG3 | digit select |
+| D13 | 6 DIG4 | digit select |
 
 Wiring and schematic: [lesson 18](/en/components/18-seven-segment-displays/).
 
 ## Sample code
 
-For the four-pin module: the TM1637Display library. For a bare package: the SevSeg library, or your own digit switching in `loop` with no long `delay`.
+The drawing above is the bare 12-pin package. The sketch below is for a different part: a four-pin TM1637 module with CLK and DIO. Do not mix the two.
+
+For the four-pin module: the TM1637Display library. For the bare package in the drawing, enable one digit at a time and do not use a long `delay`.
 
 ```cpp
 #include <TM1637Display.h>

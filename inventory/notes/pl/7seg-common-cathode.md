@@ -26,8 +26,16 @@ Układ nóżek jest ten sam co w nocie `7seg-1digit`. Zanim zaufasz nazwie wpisu
 
 | Pin | Gdzie go szukać | Funkcja |
 | --- | --- | --- |
-| COM | dwa środkowe piny, 3 i 8 | katoda do GND |
-| a-g, DP | pozostałe piny, jak w 7seg-1digit | anody segmentów |
+| 10 g | góra, skrajny lewy | segment g |
+| 9 f | góra | segment f |
+| 8 COM | góra, środek | katoda do GND |
+| 7 a | góra | segment a |
+| 6 b | góra, skrajny prawy | segment b |
+| 1 e | dół, skrajny lewy | segment e |
+| 2 d | dół | segment d |
+| 3 COM | dół, środek | katoda do GND |
+| 4 c | dół | segment c |
+| 5 DP | dół, skrajny prawy | kropka |
 
 ## Zasada działania, krok po kroku
 
@@ -43,8 +51,16 @@ Okablowanie jest identyczne jak przy `7seg-1digit`.
 
 | Arduino Uno | 7-segment, wspólna katoda | Uwagi |
 | --- | --- | --- |
-| GND | COM | wspólna katoda |
-| D2-D9 | a-g, DP | 220 Ω na każdy segment |
+| D2 | a | 220 Ω |
+| D3 | b | 220 Ω |
+| D4 | c | 220 Ω |
+| D5 | d | 220 Ω |
+| D6 | e | 220 Ω |
+| D7 | f | 220 Ω |
+| D8 | g | 220 Ω |
+| D9 | DP | 220 Ω |
+| GND | COM pin 3 | wspólna katoda |
+| GND | COM pin 8 | drugi pin wspólny |
 
 Okablowanie i schemat ideowy: [lekcja 18](/pl/components/18-seven-segment-displays/).
 

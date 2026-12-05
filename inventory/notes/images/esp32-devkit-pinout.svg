@@ -1,22 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" role="img">
-<title>ESP32</title>
-<desc>3.3 V logic. GPIO34 is input only. Wi-Fi lives on this board.</desc>
-<rect width="760" height="352" fill="#f6f7f9"/>
-<rect x="36" y="24" width="688" height="282" rx="14" fill="#1e4d86"/>
-<text x="380" y="56" text-anchor="middle" fill="#d6e2f2" font-family="sans-serif" font-size="18" font-weight="700">ESP32</text>
-<text x="70" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">3V3</text>
-<text x="70" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">3.3 V</text>
-<text x="390" y="96" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">5V / VIN</text>
-<text x="390" y="114" fill="#d6e2f2" font-family="sans-serif" font-size="13">5 V</text>
-<text x="70" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GND</text>
-<text x="70" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">ground</text>
-<text x="390" y="144" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GPIO21</text>
-<text x="390" y="162" fill="#d6e2f2" font-family="sans-serif" font-size="13">SDA</text>
-<text x="70" y="192" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GPIO22</text>
-<text x="70" y="210" fill="#d6e2f2" font-family="sans-serif" font-size="13">SCL</text>
-<text x="390" y="192" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GPIO23</text>
-<text x="390" y="210" fill="#d6e2f2" font-family="sans-serif" font-size="13">LED</text>
-<text x="70" y="240" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">GPIO34</text>
-<text x="70" y="258" fill="#d6e2f2" font-family="sans-serif" font-size="13">ADC</text>
-<text x="380" y="334" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14">3.3 V logic. GPIO34 is input only. Wi-Fi lives on this board.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" role="img">
+<title>ESP32 DevKit</title>
+<desc>Typical 30-pin board, antenna up. Trust the silkscreen if your clone differs.</desc>
+<rect width="720" height="640" fill="#f4f6f8"/>
+<rect x="230.0" y="70.0" width="260.0" height="460.0" rx="12" fill="#111827" stroke="#000" stroke-width="2" />
+<rect x="300.0" y="40.0" width="120.0" height="36.0" rx="4" fill="#1f2937" stroke="none" stroke-width="0" />
+<text x="360.0" y="62.0" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="12" font-weight="500" >antenna</text>
+<rect x="330.0" y="500.0" width="60.0" height="22.0" rx="3" fill="#d1d5db" stroke="none" stroke-width="0" />
+<text x="360.0" y="300.0" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="16" font-weight="700" >ESP32</text>
+<rect x="208.0" y="95.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="104.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >3V3</text>
+<rect x="208.0" y="123.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="132.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >EN</text>
+<rect x="208.0" y="151.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="160.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >VP</text>
+<rect x="208.0" y="179.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="188.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >VN</text>
+<rect x="208.0" y="207.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="216.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO34</text>
+<rect x="208.0" y="235.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="244.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO35</text>
+<rect x="208.0" y="263.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="272.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO32</text>
+<rect x="208.0" y="291.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="300.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO33</text>
+<rect x="208.0" y="319.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="328.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO25</text>
+<rect x="208.0" y="347.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="356.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO26</text>
+<rect x="208.0" y="375.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="384.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO27</text>
+<rect x="208.0" y="403.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="412.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO14</text>
+<rect x="208.0" y="431.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="440.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO12</text>
+<rect x="208.0" y="459.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="468.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >GND</text>
+<rect x="208.0" y="487.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="200.0" y="496.0" text-anchor="end" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO13</text>
+<rect x="490.0" y="95.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="104.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >VIN</text>
+<rect x="490.0" y="123.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="132.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >GND</text>
+<rect x="490.0" y="151.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="160.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO23</text>
+<rect x="490.0" y="179.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="188.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO22</text>
+<rect x="490.0" y="207.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="216.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >TX</text>
+<rect x="490.0" y="235.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="244.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >RX</text>
+<rect x="490.0" y="263.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="272.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO21</text>
+<rect x="490.0" y="291.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="300.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >GND</text>
+<rect x="490.0" y="319.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="328.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO19</text>
+<rect x="490.0" y="347.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="356.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO18</text>
+<rect x="490.0" y="375.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="384.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO5</text>
+<rect x="490.0" y="403.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="412.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO17</text>
+<rect x="490.0" y="431.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="440.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO16</text>
+<rect x="490.0" y="459.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="468.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO4</text>
+<rect x="490.0" y="487.5" width="22.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2" />
+<text x="520.0" y="496.0" text-anchor="start" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700" >IO2</text>
+<text x="360.0" y="624.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500" >GPIO34 and GPIO35 are inputs only. GPIO21 is SDA, GPIO22 is SCL.</text>
 </svg>
