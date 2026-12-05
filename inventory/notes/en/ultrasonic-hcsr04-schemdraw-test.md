@@ -72,6 +72,14 @@ Follow the colors: **red** wires carry power, **amber** wires carry signals, and
 - **D10**, an output, goes to **TRIG**.
 - **D11**, an input, goes to **ECHO**.
 
+### Breadboard
+
+This is not a style switch. `schemdraw.pictorial` adds a breadboard and parts on a 0.1 inch grid. The library has no HC-SR04 and no Arduino Uno, so both are drawn here at that scale.
+
+![HC-SR04 on a breadboard: pins in column E, rows 14–17, 5V and GND on the left rail, D10 to TRIG, D11 to ECHO](../schemdraw-test/img/pictorial-diagram.png)
+
+The module's four pins go into column E, rows 14–17. Holes A–E in one row are already connected, so the pins must not sit side by side in a single row. The red jumper at row 14 hops over the ground rail. The amber wire from D10 lands on TRIG (row 15), and the one from D11 lands on ECHO (row 16).
+
 On an Uno, ECHO goes straight to a digital pin, because the Uno runs at 5 V. On an ESP32, ECHO is too high for 3.3 V logic: 2 kΩ from ECHO to the pin and 1 kΩ from the pin to ground. That divider is not on the figure.
 
 | Arduino Uno | HC-SR04 | Notes |

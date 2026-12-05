@@ -72,6 +72,14 @@ Kolory: **czerwony** to zasilanie, **bursztynowy** to sygnały, **czarny** to ma
 - **D10**, wyjście, idzie do **TRIG**.
 - **D11**, wejście, idzie do **ECHO**.
 
+### Płytka stykowa
+
+To nie jest przełącznik stylu. `schemdraw.pictorial` dokłada płytkę i elementy w rastrze 0,1 cala. Gotowego HC-SR04 ani Uno w bibliotece nie ma, więc oba są dorysowane w tej skali.
+
+![HC-SR04 na płytce stykowej: piny w kolumnie E, wiersze 14–17, 5V i GND na lewej szynie, D10 do TRIG, D11 do ECHO](../schemdraw-test/img/pictorial-diagram.png)
+
+Cztery piny modułu wchodzą w kolumnę E, wiersze 14–17. W jednym wierszu otwory A–E są już połączone, więc piny nie mogą siedzieć obok siebie w jednym rzędzie. Czerwony mostek przy wierszu 14 przeskakuje nad szyną masy. Bursztynowy przewód z D10 dochodzi do TRIG (wiersz 15), z D11 do ECHO (wiersz 16).
+
 Na Uno ECHO wchodzi wprost na pin cyfrowy, bo Uno jest na 5 V. Na ESP32 ECHO jest za wysokie na logikę 3,3 V: 2 kΩ od ECHO do pinu i 1 kΩ z pinu do masy. Dzielnika nie ma na rysunku.
 
 | Arduino Uno | HC-SR04 | Uwagi |
