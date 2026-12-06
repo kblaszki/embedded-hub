@@ -1,0 +1,5 @@
+# Exported meshes. The source is the OpenSCAD.
+*.stl
+*.3mf
+*.amf
+*.off
