@@ -1,89 +1,101 @@
-# Lesson 01 — Chassis Mechanical Assembly
+# Lesson 01 — Chassis
 
-**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also available in:** [Polski](../pl/01-chassis-assembly.md)
+**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also in:** [Polski](../pl/01-chassis-assembly.md)
 
 ## Goal
 
-Assemble the two acrylic decks, four TT gear motors with mounting brackets and tires, brass standoffs, Uno mounting plate, sensor plates, and 4×AA battery holder into a rigid, level 4WD chassis whose wheels spin cleanly and whose wires are routed neatly for Lesson 02. No firmware yet.
+Build the lower deck with four motors and the bridge, and prepare the upper deck without locking it down. Afterwards the car rolls by hand and the cells are still in the bag.
 
 ## Success criteria
 
-- [ ] All four tires touch a flat desk evenly with zero wobble.
-- [ ] All four TT motor shafts spin smoothly by hand without grinding against brackets or deck edges.
-- [ ] Left-side and right-side motor wire pairs are clearly separated, labeled, and routed up through the deck cutouts.
-- [ ] Upper deck has clear clearance above the L298N heatsink, and Arduino Uno's USB port + battery switch are easy to reach.
+- [ ] All four tires touch the table.
+- [ ] Each wheel turns by hand and does not rub the acrylic.
+- [ ] The left lead pair is marked `L`, the right pair `R`, and both run toward the middle.
+- [ ] The upper deck still lifts off. The USB socket faces the side or the rear.
 
 ## Parts
 
-| Qty | Part | `parts.yaml` id | Role in this lesson |
-|-----|------|-----------------|---------------------|
-| 2 | Acrylic chassis plate | `chassis-acrylic-4wd` | Lower deck (motors + L298N) & upper deck (Uno + battery + pan) |
-| 4 | Gear motor TT (3–6 V) | `gear-motor-tt` | 4WD drivetrain (Front-Left, Rear-Left, Front-Right, Rear-Right) |
-| 4 | Motor mounting bracket | `motor-mount-tt` | Acrylic T-brackets clamping motors to lower deck |
-| 4 | Tire (plastic, ~65 mm) | `tire-tt` | Press-fit onto outer flat TT motor shafts |
-| 4 | Speed encoder disc (optional now) | `encoder-disc-tt` | Leave off until Lesson 09 unless installing optical interrupters |
-| 1 | Arduino Uno mounting plate | `uno-mount-plate` | Supports Uno on upper deck |
-| 1 | Sensor board mounting plate | `sensor-board-mount-4wd` | Front mount for 3× IR line modules |
-| 1 | Mounting bracket set | `mounting-bracket-set-4wd` | Front brackets for SG90 + HC-SR04 (keep ready for L05–L06) |
-| 1 | Battery holder 4×AA | `battery-holder-4aa` | Rear power pack mount (leave batteries OUT during assembly!) |
-| 1 | Standoffs, nuts, and screws | `standoff-screw-kit` | M3 fasteners & brass/nylon deck pillars |
-| 1 | 3D assembly drawing sheet | `assembly-drawings-4wd` | Reference for exact slot positions on your acrylic cut |
+| Qty | Part | id |
+| --- | --- | --- |
+| 2 | Acrylic plate | `chassis-acrylic-4wd` |
+| 4 | TT gear motor | `gear-motor-tt` |
+| 4 | Motor bracket | `motor-mount-tt` |
+| 4 | Tire | `tire-tt` |
+| 1 | L298N bridge | `l298n-motor-driver` |
+| 1 | Uno plate | `uno-mount-plate` |
+| 1 | Sensor plate | `sensor-board-mount-4wd` |
+| 1 | Head bracket set | `mounting-bracket-set-4wd` |
+| 1 | 4×AA holder | `battery-holder-4aa` |
+| 1 | Standoffs and screws | `standoff-screw-kit` |
+| 1 | Assembly sheet | `assembly-drawings-4wd` |
 
-## Prerequisites
+Leave `encoder-disc-tt` in the bag. Without a slot sensor the discs only rub the wires. Motor note: [gear-motor-tt](../../../inventory/notes/en/gear-motor-tt.md).
 
-- [Lesson 00 — Kit overview & power architecture](00-kit-overview-and-power.md)
+## Basic information
 
-## Exploded mechanical structure
+The lower deck carries the weight: four motors and the bridge. The upper deck carries the Uno, the holder, and later the head. Leave a path between the decks for the control wires.
 
-![4WD Car Exploded Mechanical Layers](../images/kit-03-4wd-exploded-layers.jpg)
+Each motor shaft points outward. The leads point inward, toward the `OUT` screws.
 
-![Lower Deck vs Upper Deck Layout](../images/01-chassis-layout.svg)
+## Technical specification
 
-## Mechanical & electrical details to watch out for
+| Item | Value |
+| --- | --- |
+| Motor voltage | 3–6 V on the tabs, not on a GPIO pin |
+| Two tabs | no plus mark on the case. Swapping the tabs reverses the shaft |
+| Tire | press onto the flat shaft. Push against the gearbox, not against the acrylic |
+| Acrylic | cracks at a hole when an M3 nut is driven “until it stops” |
 
-1. **Acrylic is brittle!** Peel the brown protective paper off both sides of every acrylic plate *before* tightening screws. Tighten M3 nuts only until snug — over-tightening creates stress cracks around slots.
-2. **Motor solder lugs are fragile!** If your `gear-motor-tt` units do not already have pre-soldered leads, solder ~12–15 cm stranded wires cleanly and secure the wire near the motor body with a tiny zip tie or dab of hot glue. Pulling on a bare motor lug snaps the copper tab right out of the plastic housing!
-3. **Symmetrical wire polarity saves debugging later:**
-   - Look closely at how Front-Left and Rear-Left sit on the lower deck: both shafts face **left**, so both motor bodies face the same way. Pair their top terminals together and bottom terminals together so both left wheels turn in the **exact same direction**.
-   - Repeat symmetrically on the right side (Front-Right + Rear-Right).
-   - **Pro tip:** before bolting the upper deck on, briefly touch a single 1.5 V AA cell across each motor's wires to confirm which wire pair spins the wheel **forward** and mark the `+` lead with a strip of tape!
-4. **Why leave `encoder-disc-tt` off for now?** The slotted black discs press onto the *inner* shaft of each TT motor. Without an optical slot sensor (`optical-break` from Kit 02, covered in Lesson 09), they do nothing except risk rubbing against motor wires or the acrylic edge. Keep them in your kit bag until Lesson 09.
-5. **Center of gravity & access:** Place heavy items (`battery-holder-4aa` and `l298n-motor-driver`) low and near the middle/rear axis so the car turns smoothly without tipping, while keeping the **Arduino Uno USB port** facing sideways or rearward so you can upload code without disassembling anything!
+## Construction and pinout
 
-## Step-by-step assembly
+![Deck plan](../images/01-chassis-layout.svg)
 
-1. **Unpack & peel acrylic:** Peel the protective film from both `chassis-acrylic-4wd` plates, `uno-mount-plate`, `sensor-board-mount-4wd`, and the `motor-mount-tt` pieces.
-2. **Prepare the 4× TT motors:** Check that every motor has firmly attached red/black leads. Keep wire length ~12–15 cm so they reach the center of the lower deck comfortably with slack.
-3. **Bolt motors to the lower deck:**
-   - Insert two `motor-mount-tt` brackets into the lower deck slots for each motor (see `assembly-drawings-4wd`).
-   - Slide each `gear-motor-tt` between its brackets with the **output shaft pointing outward** and motor wires facing **inward** toward the center cutout.
-   - Secure with long M3 bolts + nuts (finger-tight first, then check alignment and gently snug).
-4. **Press on the 4 tires (`tire-tt`):** Align the D-shaped/double-flat hub of each wheel with the motor shaft and press straight on while supporting the opposite side of the gearbox with your thumb (never brace against the acrylic plate!).
-5. **Mount L298N on the lower deck (recommended):** Bolt `l298n-motor-driver` onto the center of the lower deck using 4 short M3 standoffs/nuts so the copper traces on the bottom of the PCB never touch screws or the desk. Orient the blue `OUT1/OUT2` terminals toward the **left** motors and `OUT3/OUT4` toward the **right** motors!
-6. **Install deck standoffs:** Bolt 4–6 tall brass standoffs onto the lower deck corners and mid-points.
-7. **Route wires upward:** Pass the L298N logic jumpers (from Lesson 02) or leave clear cutouts open between the lower and upper decks. Bundle Left motor wires separately from Right motor wires.
-8. **Prepare upper deck (leave loose until Lesson 02–03 wiring is done):**
-   - Bolt `arduino-uno-r3` (using `uno-mount-plate` or nylon standoffs) on the upper deck with the USB port easily accessible.
-   - Mount `battery-holder-4aa` at the rear of the upper deck (or underside rear if your drawing shows it) with its power switch reachable. **Keep batteries OUT.**
-   - Wait to bolt the upper deck permanently until you finish Lesson 02 motor-direction testing — working on the L298N screw terminals is 10× easier with the top lid off!
+![Two tabs of a TT motor](../../../inventory/notes/images/gear-motor-tt-pinout.svg)
 
-## Electrical schematic
+Match the holes to the `assembly-drawings-4wd` sheet. The drawing above says what sits where. It does not replace the holes on your plate.
 
-![Electrical schematic — Lesson 01 — Chassis Mechanical Assembly](../images/schematics/01-chassis-motors-schematic.png)
+## How it works, step by step
 
-## Common mistakes
+1. Peel the protective paper off both faces before any screw goes in.
+2. Two soft leads, about 12–15 cm, on each motor if the factory did not fit them. Strain-relief them at the case with a tie or a drop of glue. A pull on the tab rips the brush contact out.
+3. `motor-mount-tt` brackets in the lower-plate slots. Motor between them, shaft outward.
+4. M3 screws snug, then check symmetry, then a little tighter.
+5. Press each tire on axially. The thumb supports the far side of the yellow case.
+6. Bridge on short standoffs in the middle of the lower plate, solder side up. `OUT1` and `OUT2` toward the left pair, `OUT3` and `OUT4` toward the right pair.
+7. Mark the pairs `L` and `R`. Before the upper deck goes on, touch one AA cell to one motor for a second and tape the lead that makes that wheel roll forward. That is a direction check, not the robot supply.
+8. Long standoffs at the corners. Uno on `uno-mount-plate` with the USB socket reachable. Holder at the rear, **no cells**. Do not lock the upper deck until lesson 02 is finished. The bridge screws have to stay visible.
 
-- **One motor on the same side mounted flipped upside down:** causes Front-Left to spin forward while Rear-Left spins backward — wheels fight each other and stall!
-- **Bolting the Arduino Uno directly onto metal brass standoffs without nylon washers:** metal standoffs can short traces around the Uno mounting holes! Use nylon standoffs or inspect clearance around every hole.
-- **Forgetting to route battery & motor wires before closing the upper deck:** forces you to unscrew all 6 standoffs again.
+## Wiring
+
+Nothing electrical yet. Mechanically:
+
+| Screw, from lesson 02 | Pair |
+| --- | --- |
+| `OUT1` and `OUT2` | front-left and rear-left, in parallel |
+| `OUT3` and `OUT4` | front-right and rear-right, in parallel |
+
+The two motors on one side must spin the same way. One motor mounted upside down makes that side fight itself.
+
+## Sample code
+
+None. Push the lower deck by hand. It should roll straight, with gearbox drag and no clicking.
+
+## What can damage the hardware
+
+- A nut driven until the acrylic turns white at the hole. The plate cracks the next time you tighten it.
+- A ripped motor tab. A new lead will not hold there.
+- Pressing a tire while the other hand braces on the acrylic. The plate cracks at the slot.
+- A metal standoff in an Uno mounting hole with no insulation. The track beside that hole can short to ground. Use nylon, or a gap you can see.
+- Cells in the holder while you are still assembling. A lead catches a screw and shorts.
+- Encoder discs on the inner shaft “for later”. They rub and jam the wheel.
 
 ## Verify
 
-- [ ] Place the lower deck with wheels on a flat table — it rolls straight when pushed gently by hand (with slight gearbox resistance).
-- [ ] Spin each wheel slowly by hand — no plastic clicking, rubbing, or loose bracket bolts.
-- [ ] Left motor pair wires and Right motor pair wires are clearly labeled (`L` / `R`).
-- [ ] Upper deck aligns with all brass standoffs without bending the acrylic.
+- [ ] A push sends the lower deck straight.
+- [ ] All four wheels turn by hand and the nuts do not rattle.
+- [ ] `L` and `R` are marked, the bridge is on standoffs, and the holder is empty.
+- [ ] The upper deck meets the standoffs without bending the plate.
 
 ## Next
 
-[Lesson 02 — TT motors & L298N H-bridge](02-l298n-motor-driver.md)
+[Lesson 02 — First power](02-l298n-motor-driver.md)

@@ -5,22 +5,22 @@
 
 ![Złożony czterokołowy robot 4WD](../images/kit-03-4wd-assembled.jpg)
 
-Ten kurs przeprowadzi Cię krok po kroku od rozpakowania zestawu aż po w pełni działającego, autonomicznego robota 4WD i jego rozbudowę. W każdej lekcji nie tylko podłączysz przewody i wgrasz kod, ale dokładnie zrozumiesz **jak działają poszczególne podzespoły**, jakie mają wejścia i wyjścia, jakiego zasilania potrzebują oraz na jakie pułapki elektryczne musisz uważać, żeby nic nie uszkodzić.
+Ten kurs składa jednego robota. Każda lekcja dokłada jeden element i zostawia poprzednie przewody na miejscu. Na końcu są dwa szkice: omijanie kartonu i jazda po taśmie. Logika jedzie z USB, koła z czterech AA, a pin `+5V` mostka i niebieski zacisk nakładki zostają puste.
 
 ## Spis lekcji (zalecana kolejność)
 
-| # | Lekcja | Czego się nauczysz i co zbudujesz |
-|---|--------|-----------------------------------|
-| 00 | [Przegląd zestawu i architektura zasilania](00-kit-overview-and-power.md) | I/O i parametry każdej części, limity Uno, 4×AA vs USB vs jazda bez kabla, wspólna masa |
-| 01 | [Montaż mechaniczny podwozia 4WD](01-chassis-assembly.md) | Dolny i górny pokład z akrylu, montaż 4× silników TT, kół, dystansów i prowadzenie przewodów |
-| 02 | [Silniki TT i sterownik L298N (mostek H)](02-l298n-motor-driver.md) | Silniki szczotkowe DC, tabela prawdy mostka H, spadek ~2 V, zworka `5V_EN`, test na podstawce |
-| 03 | [Nakładka Sensor Shield V5.0](03-sensor-shield-v5.md) | Rzędy `G–V–S`, pułapka niebieskiego terminala i zworki `SEL`, czyste przepięcie L298N |
-| 04 | [Jazda 4WD i sterowanie prędkością PWM](04-4wd-drive-and-pwm.md) | Sterowanie różnicowe, PWM na `ENA`/`ENB` (`D5`/`D6`), martwa strefa i korekta jazdy na wprost |
-| 05 | [Czujnik ultradźwiękowy HC-SR04](05-ultrasonic-distance.md) | Fizyka fali 40 kHz, przebieg `TRIG`/`ECHO`, stożek 15°, odbicia ukośne, filtr medianowy |
-| 06 | [Serwo SG90 i głowica skanująca (pan)](06-servo-ultrasonic-pan.md) | Sygnał 50 Hz (1–2 ms), centrowanie 90° przed skręceniem, konflikt Timer1, skoki prądu |
-| 07 | [Autonomiczne omijanie przeszkód](07-obstacle-avoidance.md) | Maszyna stanów Sense–Decide–Act, zatrzymanie + skan lewo/prawo, wyjazd ze ślepego zaułka |
-| 08 | [Śledzenie linii (3× czujnik IR)](08-line-following.md) | TCRT5000 + komparator LM393, strojenie potencjometrów, płynne skręty PWM i odzyskiwanie linii |
-| 09 | [Rozbudowa i ulepszenia pojazdu](09-upgrades-and-expansions.md) | Konkretne modyfikacje z Twojego `parts.yaml`: `buck-mp1584`, pilot IR, enkodery, MPU6050, LCD, ESP32 |
+| # | Lekcja | Co dokładujesz do robota |
+|---|--------|----------------------------|
+| 00 | [Zasilanie, zanim cokolwiek podłączysz](00-kit-overview-and-power.md) | Jedyna dozwolona sieć: 4×AA na `+12V`, USB na Uno, wspólna masa. Pin `+5V` mostka i niebieski zacisk zostają puste |
+| 01 | [Podwozie](01-chassis-assembly.md) | Dolny pokład, cztery silniki, mostek, koszyk bez ogniw. Góra jeszcze nie skręcona |
+| 02 | [Pierwszy prąd](02-l298n-motor-driver.md) | Koła w powietrzu. Zworki `ENA`/`ENB` założone. Kierunek poprawiasz na zaciskach |
+| 03 | [Nakładka](03-sensor-shield-v5.md) | Te same cztery sygnały na `S`. `V` puste. Ten sam szkic |
+| 04 | [Pierwsza jazda](04-4wd-drive-and-pwm.md) | Zworki `ENA`/`ENB` schodzą. `D5` i `D6`. Metr po podłodze |
+| 05 | [Odległość](05-ultrasonic-distance.md) | HC-SR04 na sztywno. Szkic nie rusza kół. `cm = us / 58.2` |
+| 06 | [Głowica](06-servo-ultrasonic-pan.md) | SG90 na `D9`. Orczyk dopiero po 90°. Zakres 60°–120° |
+| 07 | [Omijanie](07-obstacle-avoidance.md) | Ten sam kabel. Próg 25 cm, skan, skręt. Pierwszy samodzielny przejazd |
+| 08 | [Linia](08-line-following.md) | Trzy czujniki na `A0`–`A2`. To jest pełne okablowanie zestawu |
+| 09 | [Kompletny robot](09-upgrades-and-expansions.md) | Lista przed każdym włączeniem. Dwa szkice, zero nowych przewodów |
 
 ## Bezkonfliktowa mapa pinów całego kursu
 

@@ -1,173 +1,126 @@
-# Lesson 06 — SG90 Micro Servo & Ultrasonic Pan Head
+# Lesson 06 — Scanning head
 
-**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also available in:** [Polski](../pl/06-servo-ultrasonic-pan.md)
+**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also in:** [Polski](../pl/06-servo-ultrasonic-pan.md)
 
 ## Goal
 
-Understand how a hobby servo works internally (closed-loop potentiometer + 50 Hz pulse-width control), mechanically center the SG90 at 90° **before** bolting on the ultrasonic bracket, wire it to `D9` on Sensor Shield V5, and sweep the HC-SR04 head left, center, and right while printing live distances.
+Wire the SG90 on `D9`, command 90°, and only then screw the horn on with the sensor facing forward. The working sweep is 60°–120°, not a drive into the mechanical stop.
 
 ## Success criteria
 
-- [ ] You can explain how servo PWM (50 Hz pulse width 1.0–2.0 ms = angle) differs from motor speed PWM (duty cycle = speed).
-- [ ] You understand why `Servo.h` on Arduino Uno uses **Timer1** (disabling `analogWrite()` on `D9`/`D10`) — and why placing the servo on `D9` leaves motor PWM on `D5`/`D6` untouched.
-- [ ] You centered the SG90 shaft electrically to `90°` **before** screwing on the pan bracket, so `90°` points straight ahead, `150°` looks left, and `30°` looks right.
-- [ ] The sensor head rotates smoothly without buzzing at end-stops or resetting the Arduino.
+- [ ] After upload, before you touch the horn, the servo sits still and does not buzz.
+- [ ] The horn screwed on in that position aims the sensor forward.
+- [ ] The sketch sweeps 60° to 120° and Serial prints centimetres.
+- [ ] The Uno does not reset while the head moves. If it does, you stop the trial.
 
 ## Parts
 
-| Qty | Part | `parts.yaml` id | Notes |
-|-----|------|-----------------|-------|
-| 1 | Uno + Sensor Shield V5 + HC-SR04 | `arduino-uno-r3`, `sensor-shield-v5`, `ultrasonic-hcsr04` | From Lesson 05 (`TRIG=D10`, `ECHO=D11`) |
-| 1 | Micro servo 9 g (SG90) | `servo-sg90` | 3-pin cable: Brown (`G`), Red (`V`), Orange (`S`) |
-| 1 | Pan/ultrasonic mounting bracket set | `mounting-bracket-set-4wd` | Mounts SG90 at front nose + holds HC-SR04 on horn |
+| Qty | Part | id |
+| --- | --- | --- |
+| 1 | SG90 servo | `servo-sg90` |
+| 1 | HC-SR04 already checked | `ultrasonic-hcsr04` |
+| 1 | Head bracket | `mounting-bracket-set-4wd` |
 
-## Prerequisites
+Note: [SG90](../../../inventory/notes/en/servo-sg90.md). Pulse width: `us = 1000 + angle * 1000 / 180`. Centre is about 1500 µs. The `Servo` library does that sum.
 
-- [Lesson 05 — HC-SR04 ultrasonic distance](05-ultrasonic-distance.md)
+## Technical specification
 
-## How the SG90 micro servo works
+| Lead | Shield `D9` |
+| --- | --- |
+| brown or black | `G` |
+| red | `V` |
+| orange or yellow | `S` |
 
-Unlike a bare DC motor that spins continuously, an SG90 contains a complete **closed-loop position control system** inside its tiny blue case:
-1. A tiny DC motor + high-reduction plastic gear train.
-2. A **potentiometer** coupled to the output shaft that constantly measures the real shaft angle.
-3. A small **control IC** that compares the incoming pulse width against the potentiometer angle and drives the motor forward/reverse until the error reaches zero.
+Servo current comes from `V`, which is Uno 5 V over USB. One light SG90 on the bench usually gets away with that. A stall against the stop, or a horn you are holding, resets the Uno. That is not a reason to pour 6 V from the holder into `V`.
 
-![SG90 50 Hz PWM Pulse Widths & Top-Down Pan Geometry](../images/06-sg90-pan-pwm-geometry.svg)
+`Servo.h` takes Timer1. PWM on `D9` and `D10` then dies. The wheels stayed on `D5` and `D6` for that reason. `TRIG` on `D10` is still a plain `digitalWrite`.
 
-### Servo PWM vs Motor PWM (do not confuse them!)
-- **Motor PWM (`analogWrite` on `D5`/`D6`):** ~980 Hz; the *percentage of time HIGH* (0–100%) sets speed.
-- **Servo PWM (`Servo.h` on `D9`):** fixed **50 Hz** (one pulse every **20 ms**); the exact **pulse duration in milliseconds** sets target angle:
-  - `~1.0 ms` → `0°` (hard right)
-  - `~1.5 ms` → `90°` (dead center / straight ahead)
-  - `~2.0 ms` → `180°` (hard left)
+## Construction and pinout
 
-### Electrical ratings & pitfalls to watch out for
+![Brown, red, orange](../../../inventory/notes/images/servo-sg90-pinout.svg)
 
-| Spec | SG90 typical value | Why it matters |
-|------|--------------------|----------------|
-| Operating voltage | `4.8 – 6.0 V` (nominal **5.0 V**) | Never connect to >6 V or raw 9 V battery! |
-| Idle current | `~10 mA` | Nearly zero when resting unobstructed. |
-| Moving current (light load) | `~100 – 250 mA` | Fine from USB / Uno 5 V when moving alone. |
-| **Startup / stall spike** | **`500 – 750 mA`** | **If the horn hits a hard stop or twists wires, it can brown-out & reset Arduino!** |
-| Plastic gears | Nylon micro gears | **Never force the servo horn by hand** while powered (and avoid forcing it unpowered) — gears strip easily! |
+A cheap servo’s colours wander. The signal is the lead that goes to `S`, not to `V`.
 
-## Signal & power flow
+## How it works, step by step
 
-```mermaid
-flowchart LR
-  UNO["Arduino Uno + Shield V5"] -->|"D9 (S) -> 50 Hz PWM"| SRV["SG90 Pan Servo<br/>servo-sg90"]
-  SRV -->|"Rotates bracket 30..150 deg"| US["HC-SR04<br/>ultrasonic-hcsr04"]
-  UNO -->|"D10 TRIG / D11 ECHO"| US
-```
+1. USB and holder off. Servo plug on `D9`, colours as in the table. No horn yet.
+2. Upload the sketch. It waits in `setup` at 90°. The servo moves there and stops.
+3. Fit the horn so the sensor arm points forward, and fit the small screw.
+4. Move the lesson 05 sensor from the fixed bracket onto that arm. The leads get a loose loop. At 60° and at 120° they are not tight.
+5. Only then let the loop run. Watch that the case does not hit a deck screw. If it buzzes at the end, narrow the angles. Do not push harder.
 
 ## Wiring
 
-The SG90 3-pin plug slides straight onto **column `D9`** of the Sensor Shield V5 — **double-check wire colors against the silkscreen (`G`, `V`, `S`) before plugging in!**
+![SG90 on D9, sensor stays on D10 and D11](../images/06-servo-pan-wiring.svg)
 
-| SG90 wire color | Sensor Shield V5 (`D9` column) | Function |
-|-----------------|--------------------------------|----------|
-| **Brown** (or Black) | **`G`** | Ground (`GND`) |
-| **Red** | **`V`** | +5 V power rail |
-| **Orange** (or Yellow) | **`S`** | Control signal (`D9`, Timer1 via `Servo.h`) |
+| SG90 | `D9` |
+| --- | --- |
+| GND | `G` |
+| +5V | `V` |
+| SIG | `S` |
 
-Keep HC-SR04 wired as in Lesson 05 (`TRIG` = `D10`, `ECHO` = `D11`, `VCC` = `V`, `GND` = `G`), leaving enough slack in the 4 HC-SR04 jumper wires so the head can rotate ±60° without pulling tight!
+Motors, `ENA`, `ENB`, and the HC-SR04 stay as they were.
 
-## Electrical schematic
-
-![Electrical schematic — Lesson 06 — SG90 Micro Servo & Ultrasonic Pan Head](../images/schematics/06-servo-pan-schematic.png)
-
-## Step 1 (CRITICAL): Mechanically center the servo at 90° BEFORE screwing on the horn!
-
-If you bolt the HC-SR04 bracket onto the SG90 shaft at a random angle and then command `90°`, the servo will whip violently into the chassis and strip its gears or stall! Follow this 3-step ritual **every time** you build with a servo:
-
-1. **Leave the white servo horn and HC-SR04 bracket OFF the shaft.**
-2. Plug the SG90 into `D9` (`G–V–S`), upload the sketch below (or comment out `loop()` first), and let `pan.write(90)` move the bare spline to its true center.
-3. Unplug USB, press the horn + ultrasonic bracket onto the shaft pointing **dead straight forward**, and secure the tiny center screw!
-
-## Pan & distance scan sketch
-
-Keep the 4×AA motor battery switch **OFF** for this bench test. Open **Serial Monitor at 9600 baud**.
+## Sample code
 
 ```cpp
-// Lesson 06 - SG90 Ultrasonic Pan Scan
-// Conflict-free pin map: Servo = D9 (Timer1), HC-SR04 TRIG = D10, ECHO = D11
 #include <Servo.h>
 
 const int SERVO_PIN = 9;
-const int TRIG_PIN  = 10;
-const int ECHO_PIN  = 11;
+const int TRIG_PIN = 10;
+const int ECHO_PIN = 11;
+Servo head;
 
-// Stay well inside mechanical end-stops (30..150 instead of 0..180)
-const int ANGLE_RIGHT  = 30;
-const int ANGLE_CENTER = 90;
-const int ANGLE_LEFT   = 150;
-
-Servo pan;
-
-long pingOnceCm() {
+float readCm() {
   digitalWrite(TRIG_PIN, LOW);
   delayMicroseconds(2);
   digitalWrite(TRIG_PIN, HIGH);
   delayMicroseconds(10);
   digitalWrite(TRIG_PIN, LOW);
   unsigned long us = pulseIn(ECHO_PIN, HIGH, 30000UL);
-  return us ? (long)(us / 58UL) : 999;
-}
-
-long readDistanceMedianCm() {
-  long a = pingOnceCm(); delay(60);
-  long b = pingOnceCm(); delay(60);
-  long c = pingOnceCm();
-  if ((a <= b && b <= c) || (c <= b && b <= a)) return b;
-  if ((b <= a && a <= c) || (c <= a && a <= b)) return a;
-  return c;
-}
-
-long lookAndMeasure(int angle) {
-  pan.write(angle);
-  delay(400); // Wait for SG90 to finish moving & settle mechanically
-  return readDistanceMedianCm();
+  if (us == 0) return -1.0f;
+  return us / 58.2f;
 }
 
 void setup() {
   Serial.begin(9600);
   pinMode(TRIG_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
-  digitalWrite(TRIG_PIN, LOW);
-
-  pan.attach(SERVO_PIN);
-  pan.write(ANGLE_CENTER);
-  delay(600);
-  Serial.println("SG90 + HC-SR04 pan scan ready.");
+  head.attach(SERVO_PIN);
+  head.write(90);
+  delay(500);
+  Serial.println("horn on now, sensor forward");
+  delay(4000);
 }
 
 void loop() {
-  long dLeft   = lookAndMeasure(ANGLE_LEFT);
-  long dCenter = lookAndMeasure(ANGLE_CENTER);
-  long dRight  = lookAndMeasure(ANGLE_RIGHT);
-
-  Serial.print("LEFT (150): ");   Serial.print(dLeft);   Serial.print(" cm  |  ");
-  Serial.print("CENTER (90): ");  Serial.print(dCenter); Serial.print(" cm  |  ");
-  Serial.print("RIGHT (30): ");   Serial.print(dRight);  Serial.println(" cm");
-
-  delay(800);
+  for (int angle = 60; angle <= 120; angle += 30) {
+    head.write(angle);
+    delay(250);
+    Serial.print(angle);
+    Serial.print(" ");
+    Serial.println(readCm());
+    delay(60);
+  }
 }
 ```
 
-## Common mistakes
+The four seconds after start are there so you can fit the horn at 90°. On later uploads the horn is already on. Do not call `write(0)` or `write(180)` if you hear the stop.
 
-- **Plugging the SG90 connector upside down** (Brown on `S`, Orange on `G`): servo stays dead and can get warm — always double-check **Brown = `G`**, **Red = `V`**, **Orange = `S`**.
-- **Servo buzzes continuously at `0°` or `180°`:** cheap SG90 clones often have a real physical range of ~15°–165°! Using `30°–150°` avoids slamming into internal plastic stops and keeps current draw low.
-- **Arduino resets every time the servo swings quickly:** weak USB hub or low 9 V battery! Plug directly into a PC motherboard USB port for bench tests, or upgrade to a dedicated 5 V buck supply (`buck-mp1584`) into the shield blue terminal (`SEL` OFF) in Lesson 09.
-- **Left and Right appear swapped in Serial:** depending on whether your servo mounts upright or upside down, `150°` may point right instead of left. Just swap the constants `ANGLE_LEFT` and `ANGLE_RIGHT`!
+## What can damage the hardware
+
+- A horn screwed on before centring, then a `write(90)` that drives into the screw. SG90 gears are plastic and they strip.
+- Holder 6 V on a shield `V` pin, “because the servo resets the Uno”. That kills the 5 V rail. A reset means a lighter move, a smaller angle, or the end of the trial. Not a new voltage.
+- A sensor lead pulled tight at the end of the sweep. It rips an HC-SR04 pin.
+- `tone()` together with `Servo.h` on an Uno. This course does not use `tone()`.
+- The servo on `D5`. Wheel speed would die, and the timer would be shared.
 
 ## Verify
 
-- [ ] At `90°`, the HC-SR04 eyes point cleanly straight ahead.
-- [ ] At `150°` it looks left, at `30°` it looks right, with zero cable tension.
-- [ ] Placing your hand on the left side drops ONLY the `LEFT (150)` distance reading.
-- [ ] Servo stays quiet (no buzzing/chatter) during the 800 ms pause.
+- [ ] At 90° the sensor faces the front of the car.
+- [ ] 60°, 90°, and 120° give three different readings when a hand is on one side.
+- [ ] The Uno stays up through a sweep.
 
 ## Next
 
-[Lesson 07 — Autonomous obstacle avoidance](07-obstacle-avoidance.md)
+[Lesson 07 — Avoiding obstacles](07-obstacle-avoidance.md)

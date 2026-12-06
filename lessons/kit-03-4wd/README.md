@@ -5,7 +5,7 @@
 
 ![Assembled 4WD Smart Robot Car](images/kit-03-4wd-assembled.jpg)
 
-A complete, step-by-step bilingual course taking you from unboxing every part in the kit, understanding how each component works electrically (inputs, outputs, voltages, currents, and hazards), assembling the 4-wheel chassis, driving with PWM speed control, adding ultrasonic obstacle avoidance and 3-sensor line following, and finally upgrading the car with additional parts you already own.
+A step-by-step bilingual build of one 4WD robot: chassis, bridge, shield, first drive, fixed sonar, scanning head, obstacle avoidance, then the line. Lesson 09 is the pre-start list for that finished wiring. It does not add a second power system.
 
 ## Choose your language / Wybierz język
 
@@ -20,16 +20,16 @@ Keep **`en/`** and **`pl/`** in sync with matching `NN-kebab-name.md` filenames.
 
 | # | English (`en/`) | Polski (`pl/`) | Focus |
 |---|-----------------|----------------|-------|
-| 00 | [Kit overview & power architecture](en/00-kit-overview-and-power.md) | [Przegląd zestawu i architektura zasilania](pl/00-kit-overview-and-power.md) | Every part's I/O, voltage/current limits, power & safety |
-| 01 | [Chassis mechanical assembly](en/01-chassis-assembly.md) | [Montaż mechaniczny podwozia 4WD](pl/01-chassis-assembly.md) | Decks, 4× TT motors, tires, standoffs, cable routing |
-| 02 | [TT motors & L298N H-bridge](en/02-l298n-motor-driver.md) | [Silniki TT i sterownik L298N (mostek H)](pl/02-l298n-motor-driver.md) | H-bridge theory, truth table, parallel wiring, bench test |
-| 03 | [Arduino Sensor Shield V5.0](en/03-sensor-shield-v5.md) | [Nakładka Sensor Shield V5.0](pl/03-sensor-shield-v5.md) | G–V–S headers, `SEL` jumper trap, clean signal routing |
-| 04 | [4WD drive & PWM speed control](en/04-4wd-drive-and-pwm.md) | [Jazda 4WD i sterowanie prędkością PWM](pl/04-4wd-drive-and-pwm.md) | Differential steering, `ENA`/`ENB` PWM, straight-line trim |
-| 05 | [HC-SR04 ultrasonic distance](en/05-ultrasonic-distance.md) | [Czujnik ultradźwiękowy HC-SR04](pl/05-ultrasonic-distance.md) | 40 kHz sonar physics, timing diagram, median filtering |
-| 06 | [SG90 servo ultrasonic pan](en/06-servo-ultrasonic-pan.md) | [Serwo SG90 i głowica skanująca (pan)](pl/06-servo-ultrasonic-pan.md) | 50 Hz pulse control, 90° centering, Timer1 rules |
-| 07 | [Autonomous obstacle avoidance](en/07-obstacle-avoidance.md) | [Autonomiczne omijanie przeszkód](pl/07-obstacle-avoidance.md) | Sense–Decide–Act state machine, scan & dead-end escape |
-| 08 | [3-sensor IR line following](en/08-line-following.md) | [Śledzenie linii (3× czujnik IR)](pl/08-line-following.md) | TCRT5000 + LM393 calibration, smooth PWM tracking |
-| 09 | [Upgrades & expansions](en/09-upgrades-and-expansions.md) | [Rozbudowa i ulepszenia pojazdu](pl/09-upgrades-and-expansions.md) | Power buck, IR remote, encoders, IMU, LCD, ESP32 Wi-Fi |
+| 00 | [Power before any wire](en/00-kit-overview-and-power.md) | [Zasilanie, zanim cokolwiek podłączysz](pl/00-kit-overview-and-power.md) | 4×AA on `+12V` only, USB for logic, common ground |
+| 01 | [Chassis](en/01-chassis-assembly.md) | [Podwozie](pl/01-chassis-assembly.md) | Lower deck, four motors, bridge, empty holder |
+| 02 | [First power](en/02-l298n-motor-driver.md) | [Pierwszy prąd](pl/02-l298n-motor-driver.md) | Wheels in the air, `ENA`/`ENB` jumpers on |
+| 03 | [Shield](en/03-sensor-shield-v5.md) | [Nakładka](pl/03-sensor-shield-v5.md) | Same four signals on `S`, `V` left empty |
+| 04 | [First drive](en/04-4wd-drive-and-pwm.md) | [Pierwsza jazda](pl/04-4wd-drive-and-pwm.md) | `D5`/`D6` PWM, one metre on the floor |
+| 05 | [Distance](en/05-ultrasonic-distance.md) | [Odległość](pl/05-ultrasonic-distance.md) | Fixed HC-SR04, wheels stay still |
+| 06 | [Scanning head](en/06-servo-ultrasonic-pan.md) | [Głowica](pl/06-servo-ultrasonic-pan.md) | SG90 on `D9`, horn after 90° |
+| 07 | [Avoiding obstacles](en/07-obstacle-avoidance.md) | [Omijanie](pl/07-obstacle-avoidance.md) | Same wiring, 25 cm stop and turn |
+| 08 | [The line](en/08-line-following.md) | [Linia](pl/08-line-following.md) | Three sensors. Full kit wiring |
+| 09 | [The finished robot](en/09-upgrades-and-expansions.md) | [Kompletny robot](pl/09-upgrades-and-expansions.md) | Pre-start list, two sketches, no new wires |
 
 ## Conflict-free master pin map (Lessons 02–09)
 

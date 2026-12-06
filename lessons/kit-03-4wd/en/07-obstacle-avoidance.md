@@ -1,219 +1,156 @@
-# Lesson 07 — Autonomous Obstacle Avoidance
+# Lesson 07 — Avoiding obstacles
 
-**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also available in:** [Polski](../pl/07-obstacle-avoidance.md)
+**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also in:** [Polski](../pl/07-obstacle-avoidance.md)
 
 ## Goal
 
-Combine everything built in Lessons 01–06 — 4WD PWM drive (`D5`/`D6` + `D4/D7/D8/D12`), HC-SR04 sonar (`D10`/`D11`), and SG90 pan head (`D9`) — into a complete autonomous obstacle-avoiding robot with clean state logic, dead-end escape, and smooth speed control.
+Join the drive from lesson 04 and the head from lesson 06. Drive, and when the front is under 25 cm, stop, look left and right, and turn toward the larger reading. The wiring does not change.
 
 ## Success criteria
 
-- [ ] You understand the **Sense → Decide → Act** finite state machine (FSM) and why scanning happens **only while stopped**.
-- [ ] Both PWM motor speed control (`D5`/`D6`) and `Servo.h` (`D9`) work smoothly together with zero Timer1 conflict!
-- [ ] The car cruises forward at controlled speed, brakes cleanly before a box or wall, looks left and right, turns toward the clearer side, and backs out of dead ends.
+- [ ] In the air, a hand in front stops the wheels, the head looks aside, and the wheels spin toward the empty side.
+- [ ] On the floor a cardboard box stops the car before it hits.
+- [ ] When both sides are close, the car spins in place instead of pushing the wall.
+- [ ] The holder switch is in reach for the first run.
 
 ## Parts
 
-Full car assembled through Lesson 06:
-- `arduino-uno-r3`, `sensor-shield-v5`, `l298n-motor-driver`, 4× `gear-motor-tt`, 4× `tire-tt`, `chassis-acrylic-4wd`, `ultrasonic-hcsr04`, `servo-sg90`, `mounting-bracket-set-4wd`, `battery-holder-4aa`, `jumper-wires`.
-- Recommended for cordless floor runs: `battery-snap-9v` + 9 V battery on Uno DC jack (so motor current spikes on the 4×AA pack never reset the Uno or SG90!).
+The lesson 06 robot. Nothing new is added: `gear-motor-tt`, `l298n-motor-driver`, `servo-sg90`, `ultrasonic-hcsr04`, `sensor-shield-v5`, `battery-holder-4aa`.
 
-## Prerequisites
+## Basic information
 
-- [Lesson 04 — 4WD drive & PWM speed control](04-4wd-drive-and-pwm.md)
-- [Lesson 06 — SG90 servo ultrasonic pan](06-servo-ultrasonic-pan.md)
+The loop is short. Measure the front at 90°. Far: drive. Near: stop, measure 60° and 120°, turn toward the larger number for half a second, return the head to 90°. Treat a missing echo as far, not as zero. Zero would turn you into the empty air or into the wall, depending on the sign.
 
-## How autonomous obstacle avoidance works
+## Technical specification
 
-![Obstacle Avoidance & Line Following Autonomy Modes](../images/kit-03-4wd-autonomy-scenarios.jpg)
+| Threshold | Start | Why |
+| --- | --- | --- |
+| stop | 25 cm | a box, not a curtain |
+| turn | 500 ms at `CRUISE` | shorter and the car stays parallel to the wall |
+| scan | 60° and 120° | 0° and 180° hit the servo stop |
 
-![Top-Down Scan Geometry & Decision Loop](../images/07-obstacle-avoidance-scan.svg)
+Copy `LEFT_TRIM` and `RIGHT_TRIM` from lesson 04. Do not guess them again here.
 
-### Finite State Machine (Sense → Decide → Act)
+## Construction and pinout
 
-```mermaid
-stateDiagram-v2
-  [*] --> CRUISE_FWD
-  CRUISE_FWD --> BRAKE_AND_BACKUP : frontCm <= STOP_DIST_CM
-  CRUISE_FWD --> CRUISE_FWD : frontCm > STOP_DIST_CM
-  BRAKE_AND_BACKUP --> SCAN_SIDES : backed up 180 ms
-  SCAN_SIDES --> ESCAPE_180 : leftCm < STOP_DIST_CM && rightCm < STOP_DIST_CM
-  SCAN_SIDES --> TURN_LEFT : leftCm >= rightCm
-  SCAN_SIDES --> TURN_RIGHT : rightCm > leftCm
-  ESCAPE_180 --> CRUISE_FWD : turned ~180 deg
-  TURN_LEFT --> CRUISE_FWD : turned ~75-90 deg
-  TURN_RIGHT --> CRUISE_FWD : turned ~75-90 deg
-```
+Nothing new. The lesson 06 drawing is this robot.
 
-### Key engineering decisions inside this sketch
-1. **Why stop BEFORE scanning?** Moving while panning smears the ultrasonic beam and causes the car to hit the wall before the servo finishes turning 60°. Stopping + taking a brief 180 ms step backward also gives the front corners clearance to pivot cleanly!
-2. **Why single fast pings while cruising, but median-of-3 while scanning?** While driving forward you want a fast reaction (~65 ms loop). Once stopped, you have time to take 3 median-filtered readings on Left and Right so one stray echo never steers you into a box.
-3. **Why does dead-end escape matter?** Without checking `left < STOP_DIST_CM && right < STOP_DIST_CM`, a robot stuck in a corner oscillates left–right forever. Reversing briefly and pivoting ~180° breaks it out reliably!
-4. **Zero Timer1 conflict in action:** Because our master pin map puts `ENA`/`ENB` on `D5`/`D6` (Timer0) and `Servo` on `D9` (Timer1), `analogWrite(ENA, CRUISE_PWM)` works seamlessly while `pan.attach(9)` is active!
+![Same wiring as lesson 06](../images/06-servo-pan-wiring.svg)
 
-## Wiring check (same as Lessons 04–06)
+## How it works, step by step
 
-| Subsystem | Pins on Sensor Shield V5 |
-|-----------|--------------------------|
-| L298N Left (`ENA`, `IN1`, `IN2`) | `D5` (PWM), `D4`, `D7` (`S` pins) |
-| L298N Right (`ENB`, `IN3`, `IN4`) | `D6` (PWM), `D8`, `D12` (`S` pins) |
-| SG90 Pan Servo | `D9` (`G–V–S`) |
-| HC-SR04 (`TRIG`, `ECHO`) | `D10`, `D11` (`G–V–S`) |
-| Common GND | L298N `GND` ↔ 4×AA `−` ↔ Shield `G` |
+1. Wheels in the air. USB, then the holder.
+2. A hand straight ahead stops the wheels. A hand on the left during the scan should send the turn to the right.
+3. Off the box. One box on an empty floor. Hand on the switch.
+4. If it stops late, raise the threshold to 35. If it spins in the middle of the room, lower the threshold or lengthen the turn. Do not raise `CRUISE` as the first fix.
+5. A curtain returns no echo and the car drives on. That is the sensor, not a missing ground.
 
-## Electrical schematic
+## Wiring
 
-![Electrical schematic — Lesson 07 — Autonomous Obstacle Avoidance](../images/schematics/07-obstacle-avoidance-schematic.png)
+| Function | Pin |
+| --- | --- |
+| wheels | as in lesson 04 |
+| servo | `D9` |
+| TRIG / ECHO | `D10` / `D11` |
 
-## Complete obstacle avoidance sketch
-
-First test on a **bench stand** (wave your hand in front of the HC-SR04 to watch the wheels stop, head scan left/right, and wheels pivot toward the clearer hand!). Then run on a clear floor with solid flat cardboard boxes.
+## Sample code
 
 ```cpp
-// Lesson 07 - Autonomous 4WD Obstacle Avoidance (PWM + Pan + Dead-End Escape)
-// Conflict-free pin map: ENA=5, IN1=4, IN2=7, ENB=6, IN3=8, IN4=12, Servo=9, TRIG=10, ECHO=11
 #include <Servo.h>
 
-// --- Motor pins ---
 const int ENA = 5, IN1 = 4, IN2 = 7;
 const int ENB = 6, IN3 = 8, IN4 = 12;
+const int SERVO_PIN = 9, TRIG_PIN = 10, ECHO_PIN = 11;
+const int CRUISE = 165;
+const float STOP_CM = 25.0f;
+float LEFT_TRIM = 1.00f;
+float RIGHT_TRIM = 1.00f;
+Servo head;
 
-// --- Sensor & servo pins ---
-const int SERVO_PIN = 9;
-const int TRIG_PIN  = 10;
-const int ECHO_PIN  = 11;
-
-// --- Tunable constants for your floor & battery voltage ---
-const float LEFT_TRIM   = 1.00;
-const float RIGHT_TRIM  = 1.00;
-const int   CRUISE_PWM  = 165;  // Smooth indoor cruising speed (0..255)
-const int   TURN_PWM    = 210;  // Higher torque for 4WD skid-steer pivot
-const int   STOP_DIST_CM = 28;  // Trigger obstacle avoidance at <= 28 cm
-const int   TURN_MS     = 420;  // ~75-90 deg turn (tune for your floor!)
-const int   UTURN_MS    = 820;  // ~180 deg dead-end escape
-
-const int ANGLE_RIGHT  = 30;
-const int ANGLE_CENTER = 90;
-const int ANGLE_LEFT   = 150;
-
-Servo pan;
-
-void setMotors(int leftSpeed, int rightSpeed) {
-  leftSpeed  = constrain((int)(leftSpeed  * LEFT_TRIM),  -255, 255);
-  rightSpeed = constrain((int)(rightSpeed * RIGHT_TRIM), -255, 255);
-
-  if (leftSpeed > 0)       { digitalWrite(IN1, HIGH); digitalWrite(IN2, LOW);  analogWrite(ENA, leftSpeed);  }
-  else if (leftSpeed < 0)  { digitalWrite(IN1, LOW);  digitalWrite(IN2, HIGH); analogWrite(ENA, -leftSpeed); }
-  else                     { digitalWrite(IN1, LOW);  digitalWrite(IN2, LOW);  analogWrite(ENA, 255);        }
-
-  if (rightSpeed > 0)      { digitalWrite(IN3, HIGH); digitalWrite(IN4, LOW);  analogWrite(ENB, rightSpeed); }
-  else if (rightSpeed < 0) { digitalWrite(IN3, LOW);  digitalWrite(IN4, HIGH); analogWrite(ENB, -rightSpeed);}
-  else                     { digitalWrite(IN3, LOW);  digitalWrite(IN4, LOW);  analogWrite(ENB, 255);        }
+void drive(int left, int right) {
+  left = constrain((int)(left * LEFT_TRIM), -255, 255);
+  right = constrain((int)(right * RIGHT_TRIM), -255, 255);
+  digitalWrite(IN1, left >= 0 ? HIGH : LOW);
+  digitalWrite(IN2, left >= 0 ? LOW : HIGH);
+  digitalWrite(IN3, right >= 0 ? HIGH : LOW);
+  digitalWrite(IN4, right >= 0 ? LOW : HIGH);
+  analogWrite(ENA, abs(left));
+  analogWrite(ENB, abs(right));
 }
 
-void stopBrake() { setMotors(0, 0); }
-
-long pingOnceCm() {
+float readCm() {
   digitalWrite(TRIG_PIN, LOW);
   delayMicroseconds(2);
   digitalWrite(TRIG_PIN, HIGH);
   delayMicroseconds(10);
   digitalWrite(TRIG_PIN, LOW);
   unsigned long us = pulseIn(ECHO_PIN, HIGH, 30000UL);
-  return us ? (long)(us / 58UL) : 999;
+  if (us == 0) return 400.0f;
+  return us / 58.2f;
 }
 
-long readDistanceMedianCm() {
-  long a = pingOnceCm(); delay(60);
-  long b = pingOnceCm(); delay(60);
-  long c = pingOnceCm();
-  if ((a <= b && b <= c) || (c <= b && b <= a)) return b;
-  if ((b <= a && a <= c) || (c <= a && a <= b)) return a;
-  return c;
-}
-
-long lookAt(int angle) {
-  pan.write(angle);
-  delay(350);
-  return readDistanceMedianCm();
+float look(int angle) {
+  head.write(angle);
+  delay(250);
+  float cm = readCm();
+  delay(60);
+  return cm;
 }
 
 void setup() {
-  Serial.begin(9600);
-  pinMode(ENA, OUTPUT); pinMode(IN1, OUTPUT); pinMode(IN2, OUTPUT);
-  pinMode(ENB, OUTPUT); pinMode(IN3, OUTPUT); pinMode(IN4, OUTPUT);
+  pinMode(ENA, OUTPUT);
+  pinMode(ENB, OUTPUT);
+  pinMode(IN1, OUTPUT);
+  pinMode(IN2, OUTPUT);
+  pinMode(IN3, OUTPUT);
+  pinMode(IN4, OUTPUT);
   pinMode(TRIG_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
-  digitalWrite(TRIG_PIN, LOW);
-
-  stopBrake();
-  pan.attach(SERVO_PIN);
-  pan.write(ANGLE_CENTER);
-  delay(2500); // Time to set car down safely
+  head.attach(SERVO_PIN);
+  head.write(90);
+  drive(0, 0);
+  delay(500);
 }
 
 void loop() {
-  long frontCm = pingOnceCm();
-
-  if (frontCm > STOP_DIST_CM) {
-    setMotors(CRUISE_PWM, CRUISE_PWM);
-    delay(65); // Respect HC-SR04 >= 60 ms ping interval!
+  float front = look(90);
+  if (front > STOP_CM) {
+    drive(CRUISE, CRUISE);
     return;
   }
-
-  // Confirm obstacle with one quick double-check to ignore a single stray echo
-  delay(60);
-  if (pingOnceCm() > STOP_DIST_CM) {
-    return;
-  }
-
-  // 1. Brake & back up slightly for turn clearance
-  stopBrake();
-  delay(120);
-  setMotors(-CRUISE_PWM, -CRUISE_PWM);
-  delay(180);
-  stopBrake();
-  delay(120);
-
-  // 2. Scan left & right while stationary
-  long leftCm  = lookAt(ANGLE_LEFT);
-  long rightCm = lookAt(ANGLE_RIGHT);
-  pan.write(ANGLE_CENTER);
-  delay(250);
-
-  // 3. Decide & execute turn
-  if (leftCm <= STOP_DIST_CM && rightCm <= STOP_DIST_CM) {
-    // Dead-end: reverse a bit more and do a 180-degree escape
-    setMotors(-CRUISE_PWM, -CRUISE_PWM);
-    delay(300);
-    setMotors(-TURN_PWM, TURN_PWM);
-    delay(UTURN_MS);
-  } else if (leftCm >= rightCm) {
-    setMotors(-TURN_PWM, TURN_PWM); // Pivot Left
-    delay(TURN_MS);
+  drive(0, 0);
+  float left = look(60);
+  float right = look(120);
+  head.write(90);
+  if (left < STOP_CM && right < STOP_CM) {
+    drive(-CRUISE, CRUISE);
+    delay(700);
+  } else if (left > right) {
+    drive(-CRUISE, CRUISE);
+    delay(500);
   } else {
-    setMotors(TURN_PWM, -TURN_PWM); // Pivot Right
-    delay(TURN_MS);
+    drive(CRUISE, -CRUISE);
+    delay(500);
   }
-
-  stopBrake();
-  delay(150);
+  drive(0, 0);
 }
 ```
 
-## Tuning & safety checklist
+`readCm` turns a missing echo into 400, which means “far”. In lesson 05 a missing echo was a line to print. Here an empty room means “drive”.
 
-- **If the car hits boxes before stopping:** increase `STOP_DIST_CM` (e.g. `32–35`) or lower `CRUISE_PWM` (e.g. `145`).
-- **If turns are too shallow or spin too far:** adjust `TURN_MS` (longer on carpet / weaker batteries, shorter on smooth tile / fresh batteries).
-- **If the car resets right when the servo moves after braking:** power sag! Ensure Uno has its own 9 V battery on the barrel jack (or jump to the `buck-mp1584` power upgrade in Lesson 09).
-- **Watch out for chair legs and angled furniture:** remember Lesson 05 — thin legs (<3 cm wide) or soft curtains can slip past a single ultrasonic beam!
+## What can damage the hardware
+
+- A first run on the desk. This sketch starts by itself. Box, then floor.
+- Lifting the car by a wheel that is still turning. A finger meets the gearbox, and the bridge sees a stall and heats.
+- A box against the sensor, closer than 2 cm. The HC-SR04 lies and the car does not stop. 25 cm is above that dead zone, as long as the head does not start inside the box.
+- Pushing the horn because the scan “does not look where you want”. Change the angles in the sketch.
 
 ## Verify
 
-- [ ] On the stand, placing a hand within 25 cm stops the wheels, sweeps left & right, and spins the wheels to turn away from the closer side.
-- [ ] On the floor with cardboard boxes, the car approaches smoothly, stops ~25–30 cm away, scans, and steers into the open path.
-- [ ] Trapped in a U-shaped box corner (both left & right blocked), the car backs up and executes a 180° escape!
+- [ ] A hand in the air stops the wheels inside a second.
+- [ ] A box on the floor ends in a turn, not a push.
+- [ ] After a minute you can touch the heatsink.
 
 ## Next
 
-[Lesson 08 — 3-sensor IR line following](08-line-following.md)
+[Lesson 08 — The line](08-line-following.md)

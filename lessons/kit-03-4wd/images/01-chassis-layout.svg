@@ -1,129 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
-  <defs>
-    <style>
-      .bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
-      .title { font: 700 20px Inter, system-ui, sans-serif; fill: #0f172a; }
-      .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #475569; }
-      .hdr { font: 700 14px Inter, system-ui, sans-serif; fill: #0f172a; }
-      .txt { font: 500 12px Inter, system-ui, sans-serif; fill: #334155; }
-      .mono { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
-      .deck { fill: #e0f2fe; fill-opacity: 0.65; stroke: #0284c7; stroke-width: 2; rx: 14; }
-      .motor { fill: #facc15; stroke: #a16207; stroke-width: 2; rx: 4; }
-      .wheel { fill: #1e293b; stroke: #0f172a; stroke-width: 2; rx: 6; }
-      .rim { fill: #eab308; }
-      .l298 { fill: #ef4444; stroke: #991b1b; stroke-width: 2; rx: 5; }
-      .uno { fill: #2563eb; stroke: #1e3a8a; stroke-width: 2; rx: 5; }
-      .batt { fill: #334155; stroke: #0f172a; stroke-width: 2; rx: 5; }
-      .standoff { fill: #d97706; stroke: #78350f; stroke-width: 1.5; }
-      .ir { fill: #0ea5e9; stroke: #0369a1; stroke-width: 1.5; rx: 3; }
-      .note { fill: #fffbeb; stroke: #d97706; stroke-width: 1.8; rx: 8; }
-    </style>
-  </defs>
-
-  <rect x="6" y="6" width="948" height="548" rx="14" class="bg"/>
-  <text x="28" y="38" class="title">Lesson 01 — 4WD Mechanical Layout (Lower Deck vs Upper Deck)</text>
-  <text x="28" y="58" class="sub">Top-down placement blueprint: keep heavy parts centered, route Left/Right motor wires separately.</text>
-
-  <!-- LEFT PANEL: LOWER DECK -->
-  <text x="150" y="92" class="hdr">LOWER DECK (Motors + L298N + IR)</text>
-  <text x="228" y="112" class="mono" fill="#0284c7">^ FRONT ^</text>
-
-  <!-- Wheels Lower -->
-  <rect x="82" y="150" width="34" height="82" class="wheel"/>
-  <rect x="92" y="164" width="14" height="54" class="rim"/>
-  <rect x="404" y="150" width="34" height="82" class="wheel"/>
-  <rect x="414" y="164" width="14" height="54" class="rim"/>
-  <rect x="82" y="308" width="34" height="82" class="wheel"/>
-  <rect x="92" y="322" width="14" height="54" class="rim"/>
-  <rect x="404" y="308" width="34" height="82" class="wheel"/>
-  <rect x="414" y="322" width="14" height="54" class="rim"/>
-
-  <!-- Lower Acrylic Deck -->
-  <rect x="132" y="124" width="256" height="296" class="deck"/>
-
-  <!-- 4x TT Motors -->
-  <rect x="142" y="165" width="76" height="46" class="motor"/>
-  <text x="150" y="192" class="mono">FL TT</text>
-  <rect x="302" y="165" width="76" height="46" class="motor"/>
-  <text x="310" y="192" class="mono">FR TT</text>
-  <rect x="142" y="323" width="76" height="46" class="motor"/>
-  <text x="150" y="350" class="mono">RL TT</text>
-  <rect x="302" y="323" width="76" height="46" class="motor"/>
-  <text x="310" y="350" class="mono">RR TT</text>
-
-  <!-- Motor Shafts -->
-  <line x1="116" y1="188" x2="142" y2="188" stroke="#475569" stroke-width="5"/>
-  <line x1="378" y1="188" x2="404" y2="188" stroke="#475569" stroke-width="5"/>
-  <line x1="116" y1="346" x2="142" y2="346" stroke="#475569" stroke-width="5"/>
-  <line x1="378" y1="346" x2="404" y2="346" stroke="#475569" stroke-width="5"/>
-
-  <!-- 3x IR Modules under front lip -->
-  <rect x="176" y="128" width="32" height="22" class="ir"/>
-  <text x="184" y="143" class="mono" fill="#fff">L</text>
-  <rect x="244" y="128" width="32" height="22" class="ir"/>
-  <text x="252" y="143" class="mono" fill="#fff">C</text>
-  <rect x="312" y="128" width="32" height="22" class="ir"/>
-  <text x="320" y="143" class="mono" fill="#fff">R</text>
-
-  <!-- L298N in center -->
-  <rect x="218" y="226" width="84" height="84" class="l298"/>
-  <rect x="242" y="236" width="36" height="26" fill="#1e293b"/>
-  <text x="233" y="286" class="mono" fill="#ffffff">L298N</text>
-  <text x="228" y="302" class="txt" fill="#fee2e2">Center</text>
-
-  <!-- Brass Standoffs (6x) -->
-  <circle cx="152" cy="144" r="7" class="standoff"/>
-  <circle cx="368" cy="144" r="7" class="standoff"/>
-  <circle cx="152" cy="272" r="7" class="standoff"/>
-  <circle cx="368" cy="272" r="7" class="standoff"/>
-  <circle cx="152" cy="402" r="7" class="standoff"/>
-  <circle cx="368" cy="402" r="7" class="standoff"/>
-
-  <!-- Left/Right channel wiring indicators -->
-  <path d="M 180 211 L 180 268 L 218 268" stroke="#dc2626" stroke-width="2.5" fill="none"/>
-  <path d="M 180 323 L 180 268" stroke="#dc2626" stroke-width="2.5" fill="none"/>
-  <text x="135" y="255" class="mono" fill="#dc2626">CH-A</text>
-  <path d="M 340 211 L 340 268 L 302 268" stroke="#16a34a" stroke-width="2.5" fill="none"/>
-  <path d="M 340 323 L 340 268" stroke="#16a34a" stroke-width="2.5" fill="none"/>
-  <text x="342" y="255" class="mono" fill="#16a34a">CH-B</text>
-
-  <!-- RIGHT PANEL: UPPER DECK -->
-  <text x="585" y="92" class="hdr">UPPER DECK (Uno + Shield + Pan + Battery)</text>
-  <text x="698" y="112" class="mono" fill="#0284c7">^ FRONT ^</text>
-
-  <rect x="602" y="124" width="256" height="296" class="deck"/>
-
-  <!-- SG90 + HC-SR04 at front -->
-  <rect x="688" y="132" width="84" height="32" fill="#38bdf8" stroke="#0369a1" stroke-width="2" rx="4"/>
-  <circle cx="710" cy="148" r="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
-  <circle cx="750" cy="148" r="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
-  <text x="676" y="178" class="mono">SG90 + HC-SR04</text>
-
-  <!-- Arduino Uno + Sensor Shield V5 -->
-  <rect x="646" y="194" width="168" height="114" class="uno"/>
-  <rect x="652" y="218" width="24" height="28" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
-  <text x="684" y="242" class="hdr" fill="#ffffff">Arduino Uno R3</text>
-  <text x="684" y="262" class="txt" fill="#dbeafe">+ Sensor Shield V5</text>
-  <text x="684" y="282" class="mono" fill="#fef08a">USB port -&gt; side/rear</text>
-  <text x="684" y="298" class="txt" fill="#dbeafe">Easy cable access!</text>
-
-  <!-- 4xAA Battery Holder at rear -->
-  <rect x="646" y="328" width="168" height="74" class="batt"/>
-  <text x="678" y="362" class="hdr" fill="#ffffff">4xAA Holder</text>
-  <text x="668" y="382" class="txt" fill="#cbd5e1">Switch accessible at rear</text>
-
-  <!-- Brass standoffs upper -->
-  <circle cx="622" cy="144" r="7" class="standoff"/>
-  <circle cx="838" cy="144" r="7" class="standoff"/>
-  <circle cx="622" cy="272" r="7" class="standoff"/>
-  <circle cx="838" cy="272" r="7" class="standoff"/>
-  <circle cx="622" cy="402" r="7" class="standoff"/>
-  <circle cx="838" cy="402" r="7" class="standoff"/>
-
-  <!-- Bottom Notes Box -->
-  <rect x="28" y="446" width="904" height="90" class="note"/>
-  <text x="46" y="470" class="hdr">Assembly Tips That Prevent Pain Later:</text>
-  <text x="46" y="492" class="txt">1. Peel brown protective paper off acrylic BEFORE bolting parts — and never over-tighten M3 nuts (acrylic cracks easily).</text>
-  <text x="46" y="510" class="txt">2. Wire orientation: orient FL+RL and FR+RR motors symmetrically so both motors on a side spin in the SAME direction.</text>
-  <text x="46" y="528" class="txt">3. Encoder discs (encoder-disc-tt): leave them off for now unless installing optical-break sensors later — they rub if misaligned.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 832 1000" role="img">
+<title>4WD chassis layout</title>
+<desc>Lower deck holds motors and the L298N. Upper deck holds the Uno, battery, and pan head.</desc>
+<rect x="-36" y="-36" width="832" height="1000" fill="#f4f6f8"/>
+<rect x="80" y="80" width="640" height="420" rx="16" fill="#e7e5e4" stroke="#78716c" stroke-width="2"/>
+<text x="400.0" y="70.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">Lower deck</text>
+<text x="110.0" y="110.0" text-anchor="start" fill="#5c6770" font-family="sans-serif" font-size="12" font-weight="700">FRONT</text>
+<rect x="100" y="120" width="90" height="70" rx="6" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+<text x="145.0" y="160.0" text-anchor="middle" fill="#713f12" font-family="sans-serif" font-size="13" font-weight="700">FL</text>
+<rect x="100" y="360" width="90" height="70" rx="6" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+<text x="145.0" y="400.0" text-anchor="middle" fill="#713f12" font-family="sans-serif" font-size="13" font-weight="700">RL</text>
+<rect x="590" y="120" width="90" height="70" rx="6" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+<text x="635.0" y="160.0" text-anchor="middle" fill="#713f12" font-family="sans-serif" font-size="13" font-weight="700">FR</text>
+<rect x="590" y="360" width="90" height="70" rx="6" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+<text x="635.0" y="400.0" text-anchor="middle" fill="#713f12" font-family="sans-serif" font-size="13" font-weight="700">RR</text>
+<rect x="250" y="200" width="300" height="160" rx="8" fill="#b91c1c" stroke="#7f1d1d" stroke-width="2"/>
+<text x="400.0" y="270.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="16" font-weight="700">L298N</text>
+<text x="400.0" y="294.0" text-anchor="middle" fill="#fecaca" font-family="sans-serif" font-size="12" font-weight="700">OUT1/2 to FL+RL</text>
+<text x="400.0" y="312.0" text-anchor="middle" fill="#fecaca" font-family="sans-serif" font-size="12" font-weight="700">OUT3/4 to FR+RR</text>
+<rect x="80" y="560" width="640" height="300" rx="16" fill="#f5f5f4" stroke="#78716c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="400.0" y="550.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="14" font-weight="700">Upper deck</text>
+<rect x="120" y="600" width="200" height="120" rx="8" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<text x="220.0" y="666.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="14" font-weight="700">Uno + shield</text>
+<rect x="420" y="600" width="160" height="90" rx="6" fill="#166534" stroke="#14532d" stroke-width="2"/>
+<text x="500.0" y="652.0" text-anchor="middle" fill="#dcfce7" font-family="sans-serif" font-size="14" font-weight="700">4×AA</text>
+<rect x="300" y="760" width="80" height="50" rx="6" fill="#1d4f91"/>
+<text x="340.0" y="790.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">SG90</text>
+<rect x="400" y="750" width="120" height="60" rx="6" fill="#1e4d86"/>
+<text x="460.0" y="786.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">HC-SR04</text>
+<text x="400.0" y="890.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="700">Line sensors mount on the front edge, a few millimetres above the floor.</text>
+<text x="380.0" y="940.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500">Shafts point outward. OUT1 and OUT2 feed the left pair. OUT3 and OUT4 feed the right pair. USB stays reachable.</text>
 </svg>
+

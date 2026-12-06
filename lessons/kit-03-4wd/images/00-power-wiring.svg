@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 1272 600" role="img">
+<title>Kit 03 power wiring</title>
+<desc>The only power connections for this course.</desc>
+<rect x="-36" y="-36" width="1272" height="600" fill="#f4f6f8"/>
+<rect x="20" y="200" width="500" height="250" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<rect x="28" y="303" width="36" height="44" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="98" cy="414" r="16" fill="#111827"/>
+<rect x="170" y="270" width="150" height="40" rx="3" fill="#111827"/>
+<text x="270.0" y="333.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">UNO</text>
+<rect x="73.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="100.8" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="128.2" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="155.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="182.8" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="210.2" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="237.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="264.8" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="292.2" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="319.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="346.8" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="374.2" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="401.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="428.8" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="456.2" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="483.5" y="184.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="73.5" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="107.7" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="141.9" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="146.4" y="448.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">3V3</text>
+<rect x="176.1" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="180.6" y="440.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">5V</text>
+<rect x="210.3" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="214.8" y="448.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="244.5" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="249.0" y="440.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="278.7" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="312.9" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="347.1" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="381.3" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="415.5" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="449.7" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="483.9" y="450.0" width="9.0" height="16.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="700" y="160" width="460" height="200" rx="8" fill="#b91c1c" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="850" y="188" width="160" height="70" fill="#111827"/>
+<rect x="858" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="876" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="894" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="912" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="930" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="948" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="966" y="196" width="8" height="54" fill="#1f2937"/>
+<rect x="984" y="196" width="8" height="54" fill="#1f2937"/>
+<text x="930.0" y="278.0" text-anchor="middle" fill="#fecaca" font-family="sans-serif" font-size="16" font-weight="700">L298N</text>
+<rect x="745.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="750.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">ENA</text>
+<rect x="742" y="362" width="16" height="10" rx="2" fill="#111827"/>
+<rect x="817.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="822.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">IN1</text>
+<rect x="889.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="894.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">IN2</text>
+<rect x="961.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="966.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">IN3</text>
+<rect x="1033.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1038.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">IN4</text>
+<rect x="1105.5" y="360.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1110.0" y="350.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">ENB</text>
+<rect x="1102" y="362" width="16" height="10" rx="2" fill="#111827"/>
+<rect x="855.5" y="136.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="860.0" y="176.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">+12V</text>
+<rect x="925.5" y="136.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="930.0" y="176.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">GND</text>
+<rect x="995.5" y="136.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1000.0" y="176.0" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">+5V</text>
+<rect x="992" y="152" width="16" height="10" rx="2" fill="#111827"/>
+<text x="1036.0" y="176.0" text-anchor="start" fill="#fecaca" font-family="sans-serif" font-size="11" font-weight="700">5V_EN</text>
+<rect x="676.0" y="213.5" width="24.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="736.0" y="222.0" text-anchor="start" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">OUT1</text>
+<rect x="676.0" y="283.5" width="24.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="736.0" y="292.0" text-anchor="start" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">OUT2</text>
+<rect x="1160.0" y="213.5" width="24.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1124.0" y="222.0" text-anchor="end" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">OUT3</text>
+<rect x="1160.0" y="283.5" width="24.0" height="9.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1124.0" y="292.0" text-anchor="end" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700">OUT4</text>
+<rect x="980" y="20" width="70" height="110" rx="6" fill="#166534" stroke="#14532d" stroke-width="2"/>
+<text x="1015.0" y="60.0" text-anchor="middle" fill="#dcfce7" font-family="sans-serif" font-size="12" font-weight="700">4×AA</text>
+<rect x="997.5" y="130.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<rect x="1023.5" y="130.0" width="9.0" height="24.0" rx="1.5" fill="#d5dbe3" stroke="#7e8b99" stroke-width="1.2"/>
+<text x="1002.0" y="98.0" text-anchor="middle" fill="#fecaca" font-family="sans-serif" font-size="14" font-weight="700">+</text>
+<text x="1028.0" y="98.0" text-anchor="middle" fill="#dcfce7" font-family="sans-serif" font-size="14" font-weight="700">−</text>
+<text x="214.8" y="430.0" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<path d="M 214.8 466.0 L 214.8 520.0 L 640.0 520.0 L 640.0 96.0 L 930.0 96.0 L 930.0 136.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 214.8 466.0 L 214.8 520.0 L 640.0 520.0 L 640.0 96.0 L 930.0 96.0 L 930.0 136.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1002.0 154.0 L 1002.0 136.0 L 860.0 136.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1002.0 154.0 L 1002.0 136.0 L 860.0 136.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1028.0 154.0 L 1028.0 152.0 L 946.0 152.0 L 946.0 136.0 L 930.0 136.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1028.0 154.0 L 1028.0 152.0 L 946.0 152.0 L 946.0 136.0 L 930.0 136.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="540.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13" font-weight="500">4×AA plus to +12V only. Battery minus and Uno GND meet at L298N GND. +5V pin stays open while 5V_EN is on. USB powers the Uno.</text>
+</svg>
+

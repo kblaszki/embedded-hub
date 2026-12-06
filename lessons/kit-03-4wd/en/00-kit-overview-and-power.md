@@ -1,150 +1,115 @@
-# Lesson 00 — Kit Overview, Component Anatomy & Power Architecture
+# Lesson 00 — Power before any wire
 
-**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also available in:** [Polski](../pl/00-kit-overview-and-power.md)
+**Source:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Also in:** [Polski](../pl/00-kit-overview-and-power.md)
 
 ## Goal
 
-Identify every physical and electronic part in Kit 03, understand its inputs, outputs, voltage/current limits, and master the power architecture **before** connecting a single wire so you never damage your Arduino or fight mystery resets.
+Fix the power rules before a battery lead touches a screw. This lesson does not ask you to connect anything.
 
 ## Success criteria
 
-- [ ] You can group every item in the box into **Controller**, **Power**, **Actuators**, **Sensors**, and **Mechanics**.
-- [ ] You know why Arduino Uno GPIO pins cannot drive motors directly (20 mA safe limit vs 1–6 A motor surge).
-- [ ] You can explain the ~2 V L298N voltage drop, why 4×AA (~6 V) is marginal for the L298N onboard 5 V regulator, and how to power the car safely on the bench (USB) vs on the floor.
-- [ ] You know the Sensor Shield V5 `SEL` jumper rule and the **Common Ground (GND)** rule.
+- [ ] You can say what sits on the lower deck and what sits on the upper deck.
+- [ ] You can point to the only place the 4×AA red lead may go: the `+12V` screw on `l298n-motor-driver`.
+- [ ] You know the module `+5V` pin stays empty while the `5V_EN` jumper is on.
+- [ ] You know the shield’s blue terminal stays empty for the whole course.
 
-## Parts in Kit 03
+## Parts
 
-| Qty | Part | `parts.yaml` id | Category | Operating voltage | Typical current |
-|-----|------|-----------------|----------|-------------------|-----------------|
-| 1 | Arduino Uno R3 | `arduino-uno-r3` | Controller | 5 V logic (`7–12 V` on `VIN`/barrel) | ~45 mA idle |
-| 1 | Arduino Sensor Shield V5.0 | `sensor-shield-v5` | Interconnect | 5 V rail (`G–V–S` headers) | Passive (<5 mA LED) |
-| 1 | L298N dual H-bridge driver | `l298n-motor-driver` | Power driver | `VMS` 5–35 V (best 7–12 V), 5 V logic | Up to 2 A/ch peak |
-| 4 | TT gear motor (3–6 V) | `gear-motor-tt` | Actuator | 3–6 V DC | ~180 mA free / ~1.0–1.5 A stall **each** |
-| 1 | Micro servo 9 g (SG90) | `servo-sg90` | Actuator | 4.8–6.0 V DC (5 V nominal) | ~100 mA move / **500–750 mA spike** |
-| 1 | Ultrasonic sensor HC-SR04 | `ultrasonic-hcsr04` | Sensor | 5.0 V DC strictly | ~15 mA |
-| 3 | IR line tracking module | `line-tracker-module` | Sensor | 3.3–5.0 V DC (5 V on Uno) | ~20 mA each (~60 mA total) |
-| 1 | Battery holder 4×AA | `battery-holder-4aa` | Power | ~6.0 V (alkaline) / ~4.8 V (NiMH) | Depends on cells (1–3 A) |
-| 1 | USB cable | `usb-cable-uno` | Power / Data | 5.0 V USB | 500 mA PC port limit |
-| 4 | Plastic tires (~65 mm) | `tire-tt` | Mechanics | — | — |
-| 4 | Slotted speed encoder discs | `encoder-disc-tt` | Mechanics | Passive (needs optical sensor later) | — |
-| 4 | TT motor mounting brackets | `motor-mount-tt` | Mechanics | — | — |
-| 2 | Acrylic chassis plates | `chassis-acrylic-4wd` | Mechanics | — | — |
-| 1 | Uno + sensor plates & brackets | `uno-mount-plate`, `sensor-board-mount-4wd`, `mounting-bracket-set-4wd` | Mechanics | — | — |
-| 1 | Standoffs, screws, jumpers, drawing | `standoff-screw-kit`, `jumper-wires`, `assembly-drawings-4wd` | Hardware | — | — |
+The full list is the [kit-03 manifest](../../../inventory/kits/kit-03-4wd.md). Look, don’t wire yet:
 
-## Prerequisites
+| Qty | Part | id |
+| --- | --- | --- |
+| 1 | Arduino Uno | `arduino-uno-r3` |
+| 1 | Sensor Shield V5 | `sensor-shield-v5` |
+| 1 | L298N bridge | `l298n-motor-driver` |
+| 4 | TT gear motor | `gear-motor-tt` |
+| 1 | 4×AA holder | `battery-holder-4aa` |
+| 1 | SG90 servo | `servo-sg90` |
+| 1 | HC-SR04 | `ultrasonic-hcsr04` |
+| 3 | Line sensor | `line-tracker-module` |
 
-None — start here before touching a screwdriver or jumper wire.
+Notes: [L298N](../../../inventory/notes/en/l298n-motor-driver.md), [holder](../../../inventory/notes/en/battery-holder-4aa.md), [shield](../../../inventory/notes/en/sensor-shield-v5.md), [motor](../../../inventory/notes/en/gear-motor-tt.md), [servo](../../../inventory/notes/en/servo-sg90.md), [HC-SR04](../../../inventory/notes/en/ultrasonic-hcsr04.md), [line sensor](../../../inventory/notes/en/line-tracker-module.md).
 
-## How every subsystem fits together
+## Basic information
 
-![Assembled 4WD Smart Robot Car](../images/kit-03-4wd-assembled.jpg)
+The finished robot has four wheels, the bridge, an Uno with the shield, a head (servo + HC-SR04), and three line sensors. One sketch avoids obstacles. One follows a line. From lesson 04 the pin map only grows. You do not move the old wires.
 
-A robot car is a closed loop of **Sense → Think → Act**, powered by two distinct electrical domains (low-current 5 V **Logic** and high-current **Motor Power**):
+Logic (Uno, sensors, servo signal) comes from USB. Motor current comes from four AA cells and enters only the bridge. The two supplies meet at ground and nowhere else.
 
-```mermaid
-flowchart LR
-  subgraph Power["Power Domains (Shared GND!)"]
-    BAT["4xAA Pack (~6 V)<br/>battery-holder-4aa"]
-    USB["USB 5 V or 9 V VIN<br/>Logic Supply"]
-  end
+## Technical specification
 
-  subgraph Sense["Inputs (Sensors)"]
-    US["HC-SR04<br/>ECHO (D11)"]
-    IR["3x IR Line<br/>DO (A0, A1, A2)"]
-  end
+| Rail | From | To | Do not |
+| --- | --- | --- | --- |
+| Motors | 4×AA alkaline, about 6 V | L298N `+12V` and `GND` | not to `5V`, not to `VIN`, not to the shield’s blue terminal |
+| Logic | USB, 5 V | Uno, then sensors and the servo through the shield | not from the bridge `+5V` pin while its jumper is on |
+| GPIO | 5 V, about 20 mA | bridge inputs, TRIG, servo signal | does not feed a motor or a servo |
 
-  subgraph Think["Controller"]
-    UNO["Arduino Uno R3 +<br/>Sensor Shield V5"]
-  end
+Four stalled TT motors can pull several amps for a moment. An Uno pin will not survive that. The bridge takes that current from the battery.
 
-  subgraph Act["Outputs (Actuators)"]
-    L298["L298N H-Bridge<br/>ENA/ENB + IN1..IN4"]
-    MOT["4x TT Motors<br/>Left // Right"]
-    SRV["SG90 Servo<br/>Pan Head (D9)"]
-  end
+The L298N drops about 2 V. Six volts in leaves about 4 V for the motors. Four NiMH cells are about 4.8 V in, and the car may not start on carpet. Use fresh alkaline cells for this course.
 
-  US --> UNO
-  IR --> UNO
-  UNO -->|"TRIG (D10)"| US
-  UNO -->|"D4,D5,D6,D7,D8,D12"| L298
-  UNO -->|"50 Hz PWM (D9)"| SRV
-  BAT -->|"VMS / GND"| L298
-  L298 -->|"OUT1-4"| MOT
-  USB -->|"5 V Logic"| UNO
-```
+## Construction and pinout
 
-## Component I/O & electrical cheat sheet
+![The only power wiring this course uses](../images/00-power-wiring.svg)
 
-### 1. Arduino Uno R3 (`arduino-uno-r3`) — The Brain
-- **MCU:** ATmega328P running at 16 MHz, **5 V logic** (`LOW` ≈ 0 V, `HIGH` ≈ 5 V).
-- **Digital I/O (`D0`–`D13`):** Each pin can be `INPUT`, `INPUT_PULLUP`, or `OUTPUT`.
-  - **Safe current limit:** **20 mA per pin** (40 mA absolute maximum before permanent silicon damage!), **200 mA total** across all pins combined.
-  - **Hardware PWM (`analogWrite`):** Pins `D3, D5, D6, D9, D10, D11`. Note that `Servo.h` uses Timer1, which **disables PWM on `D9` and `D10`**.
-  - **Hardware Interrupts:** `D2` (`INT0`) and `D3` (`INT1`) — kept free in this course for encoders or IR remote!
-- **Analog Inputs (`A0`–`A5`):** 10-bit ADC (`0`–`1023` for `0`–`5 V`). They also work as normal digital pins! `A4` (`SDA`) and `A5` (`SCL`) are the **I2C bus** — kept free for LCD/IMU upgrades.
-- **Power pins:**
-  - **USB port:** Regulated 5 V (up to ~500 mA protected by a polyfuse).
-  - **Barrel jack / `VIN`:** Feeds an onboard linear 5 V regulator (AMS1117). Requires **7–12 V** input (below 7 V, the 5 V rail drops out!).
-  - **`5V` pin:** Regulated 5 V output (or dangerous direct input — bypasses reverse-polarity protection!). Never feed >5.5 V here.
+![L298N pinout](../../../inventory/notes/images/l298n-motor-driver-pinout.svg)
 
-### 2. Why you NEVER connect motors directly to Arduino pins
-A single `gear-motor-tt` draws ~180 mA spinning freely in the air and **800–1500 mA when stalled** (starting from standstill or pushing against a wall). Four motors starting together briefly pull **3–5 A** — over **100×** what an Uno pin can supply! Plus, spinning motor coils generate high-voltage **inductive flyback spikes** when switched off. The **L298N** acts as a heavy-duty power amplifier with built-in flyback protection diodes.
+The `+12V` label is historical. With four AA cells the red lead still goes there. Black goes to `GND` beside it. The third screw, `+5V`, stays empty in this course.
 
-### 3. Inputs vs Outputs across the whole kit
+## How it works, step by step
 
-| Component | Inputs to component | Outputs from component | Direction wrt Uno |
-|-----------|---------------------|------------------------|-------------------|
-| `l298n-motor-driver` | Power (`VMS`, `GND`), Logic (`ENA`, `ENB`, `IN1–IN4`) | High-current switched DC (`OUT1–OUT4`), optional `+5V` | **Uno → L298N** (Output) |
-| `gear-motor-tt` | 2-wire DC voltage (polarity = spin direction) | Rotational torque on dual flat shaft | **L298N → Motor** |
-| `servo-sg90` | 5 V power + 50 Hz PWM signal (1.0–2.0 ms pulse) | Controlled shaft angle (~0°–180°) | **Uno → Servo** (Output) |
-| `ultrasonic-hcsr04` | 5 V power + 10 µs `TRIG` pulse | `ECHO` pulse HIGH proportional to distance | **Bidirectional** (Out + In) |
-| `line-tracker-module` | 5 V power + reflected IR light from floor | Digital `DO` (HIGH/LOW vs trim-pot threshold) | **Sensor → Uno** (Input) |
-| `sensor-shield-v5` | Uno headers + optional 5 V screw terminal | Organized 3-pin `G–V–S` headers + bus blocks | **Passive bridge** |
+1. The holder feeds the motors through the bridge. The Uno cannot see those signals until the grounds are tied.
+2. USB feeds 5 V to the Uno, the sensors, and the servo signal.
+3. The `5V_EN` jumper feeds the bridge’s own logic from its regulator. At 6 V that regulator is weak, but on a USB bench it is usually enough for the bridge logic alone.
+4. If the bridge LED is on and the `IN` pins are ignored: unplug USB and the battery, **remove** `5V_EN`, and only then connect shield 5 V to the `+5V` pin. Jumper and Uno wire together tie two 5 V sources.
+5. The shield does not raise the 5 V pin’s current limit. The blue `EXT` terminal stays empty. Leave `SEL` so each header `V` comes from the Uno, not from that terminal.
 
-## Power architecture — the #1 source of beginner headaches
+## Wiring
 
-Study this diagram carefully — understanding it solves 90% of all robot car failures:
+Do not tighten any screw yet. The later lessons keep this table.
 
-![Kit 03 Power Architecture & Voltage-Drop Map](../images/00-power-architecture.svg)
+| From | To | For good |
+| --- | --- | --- |
+| holder red | L298N `+12V` | yes |
+| holder black | L298N `GND` | yes |
+| Uno `GND` | L298N `GND` | yes, its own wire |
+| USB | Uno socket | yes, for every bench lesson |
+| L298N `+5V` | nothing | while `5V_EN` is on |
+| shield blue terminal | nothing | the whole course |
 
-### Trap #1: The L298N ~2 V voltage drop + 4×AA reality
-- The L298N uses older bipolar Darlington transistors, which waste **~1.8–2.5 V as heat** inside the chip.
-- With **4× fresh AA alkaline cells (~6.0 V)** on `VMS`, the TT motors receive `6.0 V − 2.0 V ≈ 4.0 V`. That works fine for indoor testing with fresh alkaline batteries, **but**:
-  - **4× rechargeable NiMH AA cells** are only `4 × 1.2 V = 4.8 V` nominal → motors only see `~2.8 V` and may barely move on carpet!
-  - As alkaline cells drain toward 5.0 V, the car gets noticeably sluggish.
+Pin map from lesson 04 onward:
 
-### Trap #2: Why L298N's onboard `+5V` output is unreliable on 4×AA
-- The L298N board has a linear 78M05 5 V regulator (enabled when the `5V_EN` jumper is installed).
-- A 78M05 needs **at least 7.0 V on `VMS`** to output a clean 5.0 V (`~2 V` dropout).
-- When `VMS` is only 6.0 V (from 4×AA), the L298N `+5V` pin drops to **~4.2–4.6 V**, and the moment all 4 motors start, battery voltage sags further → **Arduino Uno resets mid-drive (brown-out)!**
+| Function | Shield pin |
+| --- | --- |
+| Left speed `ENA` | `D5` `S` |
+| Left direction `IN1` / `IN2` | `D4` `S` / `D7` `S` |
+| Right speed `ENB` | `D6` `S` |
+| Right direction `IN3` / `IN4` | `D8` `S` / `D12` `S` |
+| Servo | `D9` `G` `V` `S` |
+| HC-SR04 TRIG / ECHO | `D10` `S` / `D11` `S` |
+| Line left / center / right | `A0` / `A1` / `A2` |
 
-### Trap #3: How to power the Uno safely (Bench vs Floor)
+`D5` and `D6` are Timer0 PWM. `Servo.h` takes Timer1 and kills PWM on `D9` and `D10`. The servo therefore sits on `D9`, and the wheels stay on `D5` and `D6`. `TRIG` on `D10` is a plain pulse, not `analogWrite`.
 
-| Scenario | Motor power (`L298N VMS`) | Arduino Uno + Sensors power | Safety verdict |
-|----------|---------------------------|-----------------------------|----------------|
-| **Bench testing (Lessons 02–06)** | `battery-holder-4aa` (~6 V fresh alkaline) | **USB cable** (`usb-cable-uno`) from PC | **Best for development!** Serial Monitor works, Uno never resets when motors stall. |
-| **Floor testing (Kit-01 + Kit-03 parts)** | `battery-holder-4aa` (~6 V) | **9 V battery** via `battery-snap-9v` into Uno DC barrel jack / `VIN` | **Clean & safe!** Completely isolates Uno logic from motor voltage sag. |
-| **Single-pack upgrade (Lesson 09)** | **2S Li-ion (7.4–8.4 V)** or **6×AA (9 V)** | `buck-mp1584` (from Kit 02) tuned to **5.00 V** → Sensor Shield blue terminal (`SEL` OFF for servos, or Uno `5V`) | **Pro-grade!** Higher motor torque, rock-solid 5.0 V, zero brown-outs. |
-| **Trying to run Uno off L298N `+5V` on 4×AA** | `battery-holder-4aa` (~6 V) | L298N `+5V` → Uno `5V` | **Unreliable** — expect random resets whenever motors or SG90 surge. |
+## Sample code
 
-> **NEVER feed >5.5 V into the Sensor Shield V5 blue screw terminal while the `SEL` jumper is installed!** That terminal connects directly to the Uno `5V` rail when `SEL` is ON, bypassing the Uno voltage regulator and risking instant damage to the ATmega328P and HC-SR04.
+No sketch in this lesson. A meter on the holder, before any screw, should read about 6 V with red as plus. One cell backwards reads about 3 V or less.
 
-### Trap #4: Mandatory Common Ground (GND)
-Electricity only flows in a closed loop. A `HIGH` signal on `D4` means "+5 V **relative to Uno GND**." If the L298N does not share a direct wire between its `GND` terminal and the Uno/Shield `G` pin, the L298N cannot tell whether `IN1` is `HIGH` or `LOW`. Always connect **Battery `−` ↔ L298N `GND` ↔ Uno/Shield `GND`**.
+## What can damage the hardware
 
-## Electrical schematic
+- Battery plus on the Uno `5V` pin or on a shield `V` pin kills the ATmega and the sensors. 6 V is too much for the 5 V rail.
+- Battery plus on the blue terminal while `SEL` is fitted does the same thing, because that terminal is then tied to the 5 V rail.
+- `5V_EN` fitted and a wire from Uno `5V` to the bridge `+5V` pin at the same time. The jumper comes off first.
+- A motor wired straight to a GPIO pin. A stalled TT motor can draw about an amp.
+- A metal desk or a loose M3 screw under the Uno. Acrylic insulates. The screw does not.
+- A short between the holder’s red and black leads. The cells get hot. Disconnect them before you go looking for the smell.
 
-![Electrical schematic — Lesson 00 — Kit Overview, Component Anatomy & Power Architecture](../images/schematics/00-power-schematic.png)
+## Verify
 
-## Pre-build safety checklist
-
-- [ ] **Check every jumper before powering on:** L298N `5V_EN` ON (only while `VMS ≤ 12 V`), Sensor Shield `SEL` ON (and blue terminal empty!).
-- [ ] **Never hot-wire with power connected:** unplug USB and remove one AA battery (or flip the battery switch OFF) before changing wires.
-- [ ] **Protect against short circuits on the desk:** acrylic is an insulator, but loose M3 screws or metal desk surfaces underneath the Uno or L298N can short power pins instantly.
-- [ ] **Use a multimeter if you have one:** measure battery pack voltage (~6.0 V fresh alkaline) and double-check red (`+`) vs black (`−`) polarity before tightening screw terminals.
+- [ ] On the drawing, holder plus enters `+12V` only.
+- [ ] The bridge `+5V` pin has no wire.
+- [ ] You can point at `D5`, `D6`, and `D9` and say why the servo is not on `D5`.
 
 ## Next
 
-[Lesson 01 — Chassis mechanical assembly](01-chassis-assembly.md)
+[Lesson 01 — Chassis](01-chassis-assembly.md)

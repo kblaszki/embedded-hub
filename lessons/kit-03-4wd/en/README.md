@@ -5,22 +5,22 @@
 
 ![Assembled 4WD Smart Robot Car](../images/kit-03-4wd-assembled.jpg)
 
-This course teaches **both** how to build a reliable 4-wheel Arduino robot car step by step **and** how every electrical module works under the hood — power requirements, voltage drops, inputs/outputs, current limits, and the wiring mistakes that destroy boards or cause mystery resets.
+This course builds one robot. Each lesson adds one part and leaves the previous wires where they are. At the end there are two sketches: avoid a box, or follow tape. Logic comes from USB, the wheels from four AA cells, and the bridge `+5V` pin and the shield’s blue terminal stay empty.
 
 ## Recommended order
 
-| # | Lesson | What you will understand & build |
-|---|--------|----------------------------------|
-| 00 | [Kit overview & power architecture](00-kit-overview-and-power.md) | Every kit part's I/O & specs, Uno limits, 4×AA vs USB vs standalone power, common GND |
-| 01 | [Chassis mechanical assembly](01-chassis-assembly.md) | Lower & upper acrylic decks, 4× TT motor orientation, wheels, standoffs, wire routing |
-| 02 | [TT motors & L298N H-bridge](02-l298n-motor-driver.md) | Brushed DC motors, H-bridge truth table, ~2 V drop, `5V_EN` jumper, parallel bench test |
-| 03 | [Arduino Sensor Shield V5.0](03-sensor-shield-v5.md) | G–V–S columns, blue power terminal + `SEL` jumper safety, remapping L298N cleanly |
-| 04 | [4WD drive & PWM speed control](04-4wd-drive-and-pwm.md) | Differential steering, `ENA`/`ENB` PWM (`D5`/`D6`), deadzone & straight-line trim |
-| 05 | [HC-SR04 ultrasonic distance](05-ultrasonic-distance.md) | 40 kHz sonar timing (`TRIG`/`ECHO`), 15° cone, soft/angled walls, median filtering |
-| 06 | [SG90 servo ultrasonic pan](06-servo-ultrasonic-pan.md) | 50 Hz 1–2 ms pulse width, 90° mechanical centering, Timer1 rules, current spike safety |
-| 07 | [Autonomous obstacle avoidance](07-obstacle-avoidance.md) | Sense–Decide–Act FSM, stop-and-scan left/right, dead-end 180° escape, floor tuning |
-| 08 | [3-sensor IR line following](08-line-following.md) | TCRT5000 + LM393 comparator, trim-pot calibration, 8-state PWM steering + recovery |
-| 09 | [Upgrades & expansions](09-upgrades-and-expansions.md) | Real upgrades using your owned `parts.yaml` items: `buck-mp1584`, IR remote, encoders, IMU, LCD, ESP32 |
+| # | Lesson | What you add to the robot |
+|---|--------|----------------------------|
+| 00 | [Power before any wire](00-kit-overview-and-power.md) | The only allowed net: 4×AA on `+12V`, USB on the Uno, common ground. Bridge `+5V` and the blue terminal stay empty |
+| 01 | [Chassis](01-chassis-assembly.md) | Lower deck, four motors, bridge, holder with no cells. Upper deck not locked yet |
+| 02 | [First power](02-l298n-motor-driver.md) | Wheels in the air. `ENA`/`ENB` jumpers on. Direction is fixed at the screws |
+| 03 | [Shield](03-sensor-shield-v5.md) | The same four signals on `S`. `V` empty. The same sketch |
+| 04 | [First drive](04-4wd-drive-and-pwm.md) | `ENA`/`ENB` jumpers off. `D5` and `D6`. One metre on the floor |
+| 05 | [Distance](05-ultrasonic-distance.md) | HC-SR04 fixed. The sketch does not turn the wheels. `cm = us / 58.2` |
+| 06 | [Scanning head](06-servo-ultrasonic-pan.md) | SG90 on `D9`. Horn only after 90°. Sweep 60°–120° |
+| 07 | [Avoiding obstacles](07-obstacle-avoidance.md) | Same wiring. 25 cm stop, scan, turn. First run on its own |
+| 08 | [The line](08-line-following.md) | Three sensors on `A0`–`A2`. This is the full kit wiring |
+| 09 | [The finished robot](09-upgrades-and-expansions.md) | The list before every power-up. Two sketches, no new wires |
 
 ## Conflict-free master pin map
 

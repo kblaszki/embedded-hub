@@ -1,89 +1,101 @@
-# Lekcja 01 — Montaż mechaniczny podwozia 4WD
+# Lekcja 01 — Podwozie
 
 **Źródło:** [4WD Kit (AliExpress)](https://pl.aliexpress.com/item/1005006682320516.html) · **Dostępne też:** [English](../en/01-chassis-assembly.md)
 
 ## Cel
 
-Złożyć dwie akrylowe płyty podwozia, cztery silniki z przekładnią TT, uchwyty, koła, mosiężne dystanse, płytkę pod Arduino Uno oraz koszyk na baterie 4×AA w sztywną, równą bazę 4WD z czysto poprowadzonymi przewodami. Na tym etapie jeszcze bez wgrywania kodu.
+Złożyć dolny pokład z czterema silnikami i mostkiem oraz przygotować górny, jeszcze bez przykręcenia na stałe. Po tej lekcji auto toczy się ręką, a baterie leżą obok.
 
 ## Kryteria sukcesu
 
-- [ ] Wszystkie cztery opony równomiernie dotykają płaskiego stołu (podwozie się nie buja).
-- [ ] Wszystkie cztery koła obracają się ręką płynnie (z naturalnym oporem przekładni), bez ocierania o uchwyty ani o akryl.
-- [ ] Przewody lewej i prawej pary silników są rozdzielone, opisane i wyprowadzone w stronę środka podwozia.
-- [ ] Górny pokład ma luz nad radiatorem L298N, a port USB Arduino Uno oraz wyłącznik koszyka baterii są łatwo dostępne.
+- [ ] Cztery opony dotykają stołu naraz.
+- [ ] Każde koło kręci się ręką i nie ociera o akryl.
+- [ ] Lewa para przewodów jest opisana `L`, prawa `R`, obie idą do środka.
+- [ ] Górny pokład da się zdjąć bez wyginania akrylu. Port USB jest z boku albo z tyłu.
 
 ## Części
 
-| Ilość | Część | `parts.yaml` id | Rola w tej lekcji |
-|-------|-------|-----------------|-------------------|
-| 2 | Płyta podwozia z akrylu | `chassis-acrylic-4wd` | Dolny pokład (silniki + L298N) i górny (Uno + baterie + głowica) |
-| 4 | Silnik z przekładnią TT (3–6 V) | `gear-motor-tt` | Napęd 4WD (Przód-Lewy, Tył-Lewy, Przód-Prawy, Tył-Prawy) |
-| 4 | Uchwyt montażowy silnika TT | `motor-mount-tt` | Akrylowe uchwyty typu T mocujące silniki do dolnej płyty |
-| 4 | Koło z oponą (~65 mm) | `tire-tt` | Wciskane na zewnętrzne spłaszczone wały silników TT |
-| 4 | Tarcza enkodera (opcjonalna teraz) | `encoder-disc-tt` | Zostaw w woreczku aż do Lekcji 09 (chyba że montujesz transoptory) |
-| 1 | Płytka montażowa Arduino Uno | `uno-mount-plate` | Podstawa pod Uno na górnym pokładzie |
-| 1 | Płytka montażowa czujników | `sensor-board-mount-4wd` | Przednie mocowanie dla 3× czujników linii IR |
-| 1 | Zestaw uchwytów montażowych | `mounting-bracket-set-4wd` | Uchwyty serwa SG90 + HC-SR04 (przygotuj na Lekcje 05–06) |
-| 1 | Koszyk na baterie 4×AA | `battery-holder-4aa` | Montowany z tyłu (**zostaw baterie WYJĘTE podczas montażu!**) |
-| 1 | Dystanse, śrubki i nakrętki | `standoff-screw-kit` | Śrubki M3 i słupki dystansowe między pokładami |
-| 1 | Papierowy rysunek złożeniowy 3D | `assembly-drawings-4wd` | Wzór rozkładu otworów dokładnie dla Twojej wersji płyt akrylowych |
+| Ilość | Część | id |
+| --- | --- | --- |
+| 2 | Płyta akrylowa | `chassis-acrylic-4wd` |
+| 4 | Silnik TT | `gear-motor-tt` |
+| 4 | Uchwyt silnika | `motor-mount-tt` |
+| 4 | Opona | `tire-tt` |
+| 1 | Mostek L298N | `l298n-motor-driver` |
+| 1 | Płytka pod Uno | `uno-mount-plate` |
+| 1 | Płytka czujników | `sensor-board-mount-4wd` |
+| 1 | Zestaw uchwytów głowicy | `mounting-bracket-set-4wd` |
+| 1 | Koszyk 4×AA | `battery-holder-4aa` |
+| 1 | Dystanse i śruby | `standoff-screw-kit` |
+| 1 | Kartka złożeniowa | `assembly-drawings-4wd` |
 
-## Wymagania wstępne
+Tarcze `encoder-disc-tt` zostaw w woreczku. Bez czujnika szczelinowego tylko ocierają o przewody. Notatka silnika: [gear-motor-tt](../../../inventory/notes/pl/gear-motor-tt.md).
 
-- [Lekcja 00 — Przegląd zestawu i architektura zasilania](00-kit-overview-and-power.md)
+## Podstawowe informacje
 
-## Budowa mechaniczna — warstwy i rozmieszczenie
+Dolny pokład nosi ciężar: cztery silniki i mostek. Górny nosi Uno, koszyk i później głowicę. Między pokładami zostawiasz przejście na przewody sterujące.
 
-![Rozstrzelony widok warstw mechanicznych robota 4WD](../images/kit-03-4wd-exploded-layers.jpg)
+Wał napędowy każdego silnika wychodzi na zewnątrz. Przewody wychodzą do środka, w stronę zacisków `OUT`.
 
-![Plan rozmieszczenia elementów: dolny vs górny pokład](../images/pl/01-chassis-layout.svg)
+## Specyfikacja techniczna
 
-## Na co uważać przy montażu mechanicznym
+| Rzecz | Wartość |
+| --- | --- |
+| Napięcie silnika | 3–6 V na blaszkach, nie na GPIO |
+| Dwie blaszki | nie ma plusa na obudowie. Zamiana blach odwraca kierunek |
+| Opona | wcisk na spłaszczony wał. Siła idzie w obudowę przekładni, nie w akryl |
+| Akryl | pęka przy otworze, gdy nakrętka M3 jest dociągana „do oporu” |
 
-1. **Akryl jest kruchy!** Zdejmij brązową folię/papier ochronny z obu stron każdej płytki *zanim* przykręcisz śruby. Nakrętki M3 dokręcaj z wyczuciem — zbyt mocne dokręcenie wywołuje pęknięcia wokół wycięć.
-2. **Blaszki lutownicze silników TT łatwo wyrwać!** Jeśli Twoje silniki `gear-motor-tt` nie mają jeszcze fabrycznie przylutowanych przewodów, przylutuj miękkie przewody ~12–15 cm i odciąż je małą opaską zaciskową (trytytką) albo kroplą kleju na gorąco przy obudowie. Pociągnięcie za samą blaszkę wyrywa styk ze szczotkotrzymacza!
-3. **Symetryczna polaryzacja par silników oszczędza nerwy:**
-   - Spójrz na parę po lewej stronie (Przód-Lewy i Tył-Lewy): oba wały wychodzą w **lewo**, więc oba silniki są ustawione tak samo. Połącz ich górne styki razem i dolne razem, aby oba lewe koła kręciły się w **tę samą stronę**.
-   - Zrób symetrycznie to samo po prawej stronie (Przód-Prawy + Tył-Prawy).
-   - **Pro tip:** zanim przykręcisz górny pokład, przyłóż na sekundę pojedynczą baterię 1,5 V AA do przewodów każdego silnika — od razu sprawdzisz, przy której polaryzacji koło kręci się **do przodu**, i oznaczysz przewód `+` kawałkiem taśmy!
-4. **Dlaczego tarcze `encoder-disc-tt` zostawiamy na razie luzem?** Czarne tarcze szczelinowe wciska się na *wewnętrzny* wał silnika TT. Bez czujnika szczelinowego (`optical-break` z Kit 02, omówionego w Lekcji 09) nie spełniają żadnej funkcji, a potrafią ocierać o przewody lub krawędź płyty. Schowaj je do pudełka do Lekcji 09.
-5. **Środek ciężkości i wygoda serwisowa:** Ciężkie elementy (`battery-holder-4aa` oraz `l298n-motor-driver`) umieszczaj nisko i blisko osi środka/tyłu, a **port USB Arduino Uno** skieruj na bok lub do tyłu, abyś mógł wgrywać nowe szkice bez rozkręcania pojazdu!
+## Budowa i pinout
 
-## Montaż krok po kroku
+![Plan pokładów](../images/01-chassis-layout.svg)
 
-1. **Rozpakuj i obierz akryl:** Zdejmij papier ochronny z obu płyt `chassis-acrylic-4wd`, `uno-mount-plate`, `sensor-board-mount-4wd` oraz uchwytów `motor-mount-tt`.
-2. **Przygotuj 4 silniki TT:** Upewnij się, że wszystkie przewody trzymają się pewnie. Długość ~12–15 cm wystarczy, by wygodnie sięgnąć do środka dolnego pokładu.
-3. **Przykręć silniki do dolnego pokładu:**
-   - Włóż po dwa uchwyty `motor-mount-tt` w wycięcia dolnej płyty dla każdego silnika (porównaj z `assembly-drawings-4wd`).
-   - Wsuń każdy `gear-motor-tt` między uchwyty tak, aby **wał napędowy wystawał na zewnątrz**, a przewody wychodziły **do środka** podwozia.
-   - Zabezpiecz długimi śrubami M3 z nakrętkami (najpierw lekko, sprawdź symetrię, potem delikatnie dociągnij).
-4. **Załóż 4 koła (`tire-tt`):** Dopasuj spłaszczony otwór piasty do wału silnika i wciskaj osiowo, podpierając kciukiem **przeciwną stronę obudowy przekładni** (nigdy nie opieraj siły o akrylową płytę!).
-5. **Zamocuj L298N na środku dolnego pokładu (zalecane):** Przykręć `l298n-motor-driver` na 4 krótkich dystansach M3, aby luty pod płytką nie dotykały śrub ani stołu. Ustaw niebieskie zaciski `OUT1/OUT2` w stronę **lewych** silników, a `OUT3/OUT4` w stronę **prawych**!
-6. **Wkręć długie słupki dystansowe:** Przykręć 4–6 mosiężnych dystansów w narożnikach i po bokach dolnego pokładu.
-7. **Uporządkuj przewody:** Zostaw wolne przelotki między pokładami na przewody sterujące L298N (Lekcja 02). Spięcie przewodów lewej i prawej strony osobno zapobiega pomyłkom.
-8. **Przygotuj górny pokład (nie skręcaj na stałe przed Lekcją 02–03!):**
-   - Zamocuj `arduino-uno-r3` (na `uno-mount-plate` lub nylonowych dystansach) z wygodnym dostępem do gniazda USB.
-   - Zamontuj `battery-holder-4aa` z tyłu górnego pokładu z dostępem do wyłącznika. **Baterie zostaw wyjęte.**
-   - Z finalnym przykręceniem górnego pokładu wstrzymaj się aż sprawdzisz kierunek obrotów silników w Lekcji 02 — dostęp do zacisków śrubowych L298N jest 10× wygodniejszy przy zdjętej pokrywie!
+![Dwie blaszki silnika TT](../../../inventory/notes/images/gear-motor-tt-pinout.svg)
 
-## Schemat ideowy
+Otwory porównaj z kartką `assembly-drawings-4wd`. Rysunek powyżej mówi, co gdzie stoi, nie zastępuje otworów twojej płyty.
 
-![Schemat ideowy — Lekcja 01 — Montaż mechaniczny podwozia 4WD](../images/schematics/pl/01-chassis-motors-schematic.png)
+## Zasada działania, krok po kroku
 
-## Częste błędy
+1. Zdejmij papier ochronny z obu stron akrylu, zanim wkręcisz śrubę.
+2. Do każdego silnika dwa miękkie przewody, około 12–15 cm, jeśli fabryka ich nie dała. Odciąż je przy obudowie opaską albo kroplą kleju. Pociągnięcie za blaszkę wyrywa styk ze szczotki.
+3. Uchwyty `motor-mount-tt` w wycięcia dolnej płyty. Silnik między nimi, wał na zewnątrz.
+4. Śruby M3 najpierw lekko, sprawdź symetrię, potem z wyczuciem.
+5. Oponę wciśnij osiowo. Kciuk podpiera drugą stronę żółtej obudowy.
+6. Mostek na krótkich dystansach na środku dolnej płyty, lutami do góry. `OUT1` i `OUT2` w stronę lewej pary, `OUT3` i `OUT4` w stronę prawej.
+7. Oznacz pary `L` i `R`. Zanim zakręcisz górę, przyłóż na sekundę jedną baterię AA do przewodów jednego silnika i taśmą oznacz żyłę, przy której koło jedzie do przodu. To nie jest zasilanie robota. To próba kierunku, sekundowa.
+8. Długie dystanse w narożnikach. Uno na płytce `uno-mount-plate`, USB dostępne. Koszyk z tyłu, **bez ogniw**. Górnego pokładu nie skręcaj na stałe do końca lekcji 02. Zaciski mostka mają być widoczne.
 
-- **Jeden z silników po tej samej stronie zamontowany „do góry nogami”:** Przód-Lewy kręci do przodu, a Tył-Lewy do tyłu — koła walczą ze sobą i blokują napęd!
-- **Przykręcenie Arduino Uno bezpośrednio metalowymi dystansami bez podkładek izolacyjnych:** metalowy dystans może zewrzeć ścieżki przy otworach montażowych płytki! Używaj nylonowych dystansów/podkładek albo dokładnie sprawdź prześwit.
-- **Zamknięcie górnego pokładu przed przeciągnięciem przewodów baterii i silników:** zmusza do ponownego odkręcania wszystkich 6 słupków.
+## Schemat podłączenia
+
+Elektrycznie jeszcze nic. Mechanicznie:
+
+| Zacisk, od lekcji 02 | Para |
+| --- | --- |
+| `OUT1` i `OUT2` | przód-lewy i tył-lewy, równolegle |
+| `OUT3` i `OUT4` | przód-prawy i tył-prawy, równolegle |
+
+Dwa silniki po jednej stronie mają kręcić w tę samą stronę. Gdy jeden jest założony „do góry nogami”, koła tej strony walczą ze sobą.
+
+## Przykładowy kod
+
+Nie ma. Ręką popchnij dolny pokład. Ma jechać prosto, z oporem przekładni, bez trzasków.
+
+## Co może uszkodzić sprzęt
+
+- Dociągnięcie nakrętki, aż akryl zbielał przy otworze. Płyta pęka przy następnym dokręceniu.
+- Wyrwana blaszka silnika. Nowy przewód już się tam nie trzyma.
+- Wciskanie opony, gdy druga ręka opiera się o akryl. Płyta pęka przy wycięciu.
+- Metalowy dystans w otwór Uno bez izolacji. Ścieżka przy otworze montażowym potrafi się zewrzeć do masy. Nylon albo prześwit, który sprawdzisz wzrokiem.
+- Ogniwa w koszyku podczas skręcania. Przewód zahacza o śrubę i robi zwarcie.
+- Tarcze enkodera na wewnętrznym wale „na zapas”. Ocierają i klinują koło.
 
 ## Weryfikacja
 
-- [ ] Postaw dolny pokład z kołami na płaskim stole — pchnięty lekko ręką toczy się prosto (z lekkim oporem przekładni).
-- [ ] Obróć każde koło powoli ręką — brak trzasków, ocierania i luźnych nakrętek.
-- [ ] Pary przewodów lewych i prawych silników są wyraźnie oznaczone (`L` / `R`).
-- [ ] Górny pokład pasuje do wszystkich mosiężnych dystansów bez wyginania akrylu.
+- [ ] Pchnięty dolny pokład toczy się prosto.
+- [ ] Cztery koła kręcą się ręką, nakrętki nie stukają.
+- [ ] `L` i `R` są opisane, mostek stoi na dystansach, ogniw nie ma w koszyku.
+- [ ] Górny pokład trafia na dystanse bez wyginania płyty.
 
 ## Dalej
 
-[Lekcja 02 — Silniki TT i sterownik L298N (mostek H)](02-l298n-motor-driver.md)
+[Lekcja 02 — Pierwszy prąd](02-l298n-motor-driver.md)
