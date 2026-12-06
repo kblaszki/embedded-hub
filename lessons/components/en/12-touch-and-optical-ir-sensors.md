@@ -48,7 +48,7 @@ Master four LM393-comparator digital/analog sensor modules — capacitive metal 
 
 ## Wiring
 
-![Touch, Optical Slot & IR Proximity/Line Sensor Schematic](../images/wiring/12-touch-and-optical-ir-sensors.jpg)
+![Touch, Optical Slot & IR Proximity/Line Sensor Schematic](../images/wiring/12-touch-and-optical-ir-sensors.svg)
 
 | Arduino Uno | Sensor / Part | Notes |
 |-------------|---------------|-------|

@@ -51,7 +51,7 @@ Zrozumieć działanie **dzielnika napięcia** (goły `photoresistor` + `resistor
 
 ## Okablowanie
 
-![Schemat: dzielnik LDR oraz czujniki płomienia i dźwięku na A0/D2 z LED D8 i buzzerem D9](../images/wiring/21-light-flame-and-sound-sensors.jpg)
+![Schemat: dzielnik LDR oraz czujniki płomienia i dźwięku na A0/D2 z LED D8 i buzzerem D9](../images/wiring/21-light-flame-and-sound-sensors.svg)
 
 | Arduino Uno | Czujnik / Wyjście | Uwagi |
 |-------------|-------------------|-------|

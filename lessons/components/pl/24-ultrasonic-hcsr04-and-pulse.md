@@ -57,7 +57,7 @@ Mierzyć bezdotykowo odległość (`2–400 cm`) sonarem `ultrasonic-hcsr04` (za
 
 ## Okablowanie
 
-![Schemat: czujnik ultradźwiękowy HC-SR04 na D10/D11, pulsometr na A0 i LED zbliżeniowa na D8](../images/wiring/24-ultrasonic-hcsr04-and-pulse.jpg)
+![Schemat: czujnik ultradźwiękowy HC-SR04 na D10/D11, pulsometr na A0 i LED zbliżeniowa na D8](../images/wiring/24-ultrasonic-hcsr04-and-pulse.svg)
 
 | Arduino Uno | Moduł | Uwagi |
 |-------------|-------|-------|

@@ -54,7 +54,7 @@ Wykrywa ruch ciepłych obiektów (ludzi/zwierząt) poprzez zmianę promieniowani
 
 ## Okablowanie
 
-![Schemat: sonda wody/gleby zasilana z D7 na A0, czujnik ruchu PIR na D2 i LED alarmowa na D8](../images/wiring/23-water-soil-and-pir-sensors.jpg)
+![Schemat: sonda wody/gleby zasilana z D7 na A0, czujnik ruchu PIR na D2 i LED alarmowa na D8](../images/wiring/23-water-soil-and-pir-sensors.svg)
 
 | Arduino Uno | Czujnik / Wyjście | Uwagi |
 |-------------|-------------------|-------|

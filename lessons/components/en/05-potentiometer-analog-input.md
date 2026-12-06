@@ -52,7 +52,7 @@ Inside a `potentiometer` is a curved resistive track (typically **10 kΩ**) betw
 
 ## Wiring
 
-![Potentiometer Analog Input & PWM LED Dimmer Schematic](../images/wiring/05-potentiometer-analog-input.jpg)
+![Potentiometer Analog Input & PWM LED Dimmer Schematic](../images/wiring/05-potentiometer-analog-input.svg)
 
 | Arduino Uno | Component pin | Notes |
 |-------------|---------------|-------|

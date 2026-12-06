@@ -46,7 +46,7 @@ Without a driver, 64 LEDs would require 16 Arduino pins, 8 resistors, and consta
 
 ## Wiring
 
-![8x8 MAX7219 LED Matrix 3-Wire SPI Wiring Schematic](../images/wiring/19-led-matrix-8x8-max7219.jpg)
+![8x8 MAX7219 LED Matrix 3-Wire SPI Wiring Schematic](../images/wiring/19-led-matrix-8x8-max7219.svg)
 
 | Arduino Uno | `led-matrix-8x8` (**INPUT side!**) | Notes |
 |-------------|------------------------------------|-------|

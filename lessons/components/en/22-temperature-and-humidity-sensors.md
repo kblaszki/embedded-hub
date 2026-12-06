@@ -49,7 +49,7 @@ Compare all **five** temperature/humidity sensors in your inventory across three
 
 ## Wiring
 
-![Temperature & Humidity Sensors Wiring Schematic](../images/wiring/22-temperature-and-humidity-sensors.jpg)
+![Temperature & Humidity Sensors Wiring Schematic](../images/wiring/22-temperature-and-humidity-sensors.svg)
 
 | Sensor | Uno `VCC` | Uno `GND` | Uno Signal Pin | Extra Component |
 |--------|-----------|-----------|----------------|-----------------|

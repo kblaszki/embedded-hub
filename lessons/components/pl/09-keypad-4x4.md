@@ -46,7 +46,7 @@ Zrozumieć, jak pasywna klawiatura matrycowa 4×4 mieści 16 klawiszy na zaledwi
 
 ## Okablowanie
 
-![Schemat: klawiatura matrycowa 4x4 (D2-D9) z diodami dostępu (D10-D11)](../images/wiring/09-keypad-4x4.jpg)
+![Schemat: klawiatura matrycowa 4x4 (D2-D9) z diodami dostępu (D10-D11)](../images/wiring/09-keypad-4x4.svg)
 
 | Arduino Uno | `keypad-4x4` / Część | Uwagi |
 |-------------|----------------------|-------|

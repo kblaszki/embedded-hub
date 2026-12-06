@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 176.0 1396.0 684.0" role="img">
+<title>Buck converter and rails</title>
+<desc>A 9 V battery feeds the MP1584. The 5 V output feeds the rail, the LED, and a 2:1 divider to A0.</desc>
+<rect x="0.0" y="176.0" width="1396.0" height="684.0" fill="#f4f6f8"/>
+<rect x="36" y="220" width="500" height="250" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<rect x="44" y="323" width="36" height="44" rx="3" fill="#d1d5db" stroke="#6b7280"/>
+<circle cx="114" cy="434" r="16" fill="#111827"/>
+<rect x="186" y="290" width="150" height="40" rx="3" fill="#111827"/>
+<text x="286" y="338" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">UNO</text>
+<rect x="89.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="116.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="144.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="171.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="198.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="226.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="253.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="280.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="308.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="335.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="362.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="390.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="417.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="444.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="472.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="89.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="123.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="157.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="192.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="226.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="230.7" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="260.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="294.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="328.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="333.2" y="452" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">A0</text>
+<rect x="362.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="397.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="431.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="465.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="620" y="230" width="110" height="110" rx="8" fill="#1f2937" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="636" y="266" width="78" height="46" rx="4" fill="#111827"/><rect x="702" y="278" width="8" height="16" fill="#ef4444"/>
+<text x="675.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">9 V</text>
+<rect x="647.0" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="651.5" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">+</text>
+<rect x="694.0" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="698.5" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">−</text>
+<rect x="766" y="230" width="200" height="110" rx="8" fill="#166534" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="780" y="266" width="22" height="16" fill="#d1d5db"/><rect x="926" y="264" width="18" height="22" fill="#2563eb"/>
+<text x="866.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">MP1584</text>
+<rect x="792.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="797.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">IN+</text>
+<rect x="838.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="843.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">IN−</text>
+<rect x="884.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="889.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">OUT+</text>
+<rect x="930.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="935.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">OUT−</text>
+<rect x="1002" y="230" width="220" height="110" rx="8" fill="#f8fafc" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="1010" y="260" width="204" height="10" fill="#dc2626"/><rect x="1010" y="312" width="204" height="10" fill="#1d4ed8"/>
+<text x="1112.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Breadboard</text>
+<rect x="1056.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1061.0" y="332.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">+</text>
+<rect x="1158.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1163.0" y="332.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">−</text>
+<rect x="1258" y="230" width="90" height="90" rx="8" fill="#fef3c7" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="1303" cy="278" r="18" fill="#e5e7eb" stroke="#94a3b8"/>
+<text x="1303.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">LED</text>
+<rect x="1280.0" y="320.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1284.5" y="312.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">A</text>
+<rect x="1317.0" y="320.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1321.5" y="312.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">K</text>
+<path d="M 333.2 486.0 L 349.2 486.0 L 349.2 790.0 L 1211.0 790.0 L 1211.0 384.0 L 1163.0 384.0 L 1163.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1061.0 368.0 L 1045.0 368.0 L 1045.0 758.0 L 333.2 758.0 L 333.2 486.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1061.0 368.0 L 1045.0 368.0 L 1045.0 758.0 L 333.2 758.0 L 333.2 486.0" fill="none" stroke="#1e7a46" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1321.5 348.0 L 1321.5 726.0 L 1147.0 726.0 L 1147.0 368.0 L 1163.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1321.5 348.0 L 1321.5 726.0 L 1147.0 726.0 L 1147.0 368.0 L 1163.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1061.0 368.0 L 1077.0 368.0 L 1077.0 694.0 L 1284.5 694.0 L 1284.5 348.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1061.0 368.0 L 1077.0 368.0 L 1077.0 694.0 L 1284.5 694.0 L 1284.5 348.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 662.0 L 1179.0 662.0 L 1179.0 368.0 L 1163.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 662.0 L 1179.0 662.0 L 1179.0 368.0 L 1163.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 935.0 368.0 L 935.0 630.0 L 1163.0 630.0 L 1163.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 935.0 368.0 L 935.0 630.0 L 1163.0 630.0 L 1163.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 889.0 368.0 L 889.0 598.0 L 1061.0 598.0 L 1061.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 889.0 368.0 L 889.0 598.0 L 1061.0 598.0 L 1061.0 368.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 698.5 368.0 L 698.5 566.0 L 843.0 566.0 L 843.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 698.5 368.0 L 698.5 566.0 L 843.0 566.0 L 843.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 651.5 368.0 L 651.5 534.0 L 797.0 534.0 L 797.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 651.5 368.0 L 651.5 534.0 L 797.0 534.0 L 797.0 368.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1160.8" y="689.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="1168.8" y="689.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="1176.8" y="689.0" width="3" height="10" fill="#c9a227"/>
+<rect x="1184.8" y="689.0" width="3" height="10" fill="#1f2937"/>
+<rect x="669.1" y="753.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="677.1" y="753.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="685.1" y="753.0" width="3" height="10" fill="#c9a227"/>
+<rect x="693.1" y="753.0" width="3" height="10" fill="#1f2937"/>
+<rect x="760.1" y="785.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="768.1" y="785.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="776.1" y="785.0" width="3" height="10" fill="#c9a227"/>
+<rect x="784.1" y="785.0" width="3" height="10" fill="#1f2937"/>
+<text x="698.0" y="840.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13">Tune the MP1584 to 5.00 V before connecting the rail. Common ground with the Uno.</text>
+</svg>

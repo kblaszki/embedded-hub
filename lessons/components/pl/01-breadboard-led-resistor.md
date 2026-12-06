@@ -65,7 +65,7 @@ Rezystor **220 Ω** (`resistor-220`) to bezpieczny domyślny wybór z kitu. Bez 
 
 ## Okablowanie
 
-![Schemat: płytka stykowa, LED 5 mm i rezystor 220 Ohm](../images/wiring/01-breadboard-led-resistor.jpg)
+![Schemat: płytka stykowa, LED 5 mm i rezystor 220 Ohm](../images/wiring/01-breadboard-led-resistor.svg)
 
 | Źródło | Część | Uwagi |
 |--------|-------|-------|

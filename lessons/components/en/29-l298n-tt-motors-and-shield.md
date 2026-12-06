@@ -57,7 +57,7 @@ Understand how the dual H-bridge **`l298n-motor-driver`** controls both **direct
 
 ## Wiring
 
-![L298N Dual H-Bridge & TT Gear Motors Wiring Schematic](../images/wiring/29-l298n-tt-motors-and-shield.jpg)
+![L298N Dual H-Bridge & TT Gear Motors Wiring Schematic](../images/wiring/29-l298n-tt-motors-and-shield.svg)
 
 | Arduino Uno *(or `sensor-shield-v5`)* | `l298n-motor-driver` | Function |
 |---------------------------------------|----------------------|----------|

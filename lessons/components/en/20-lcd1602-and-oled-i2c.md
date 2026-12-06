@@ -51,7 +51,7 @@ Understand the **I2C 2-wire shared bus** (`A4 = SDA`, `A5 = SCL`), discover devi
 
 ## Wiring
 
-![I2C LCD 1602 and OLED 128x32 Shared Bus Wiring Schematic](../images/wiring/20-lcd1602-and-oled-i2c.jpg)
+![I2C LCD 1602 and OLED 128x32 Shared Bus Wiring Schematic](../images/wiring/20-lcd1602-and-oled-i2c.svg)
 
 | Arduino Uno | `lcd1602-i2c` | `lcd128x32-i2c` (OLED) | Notes |
 |-------------|---------------|------------------------|-------|

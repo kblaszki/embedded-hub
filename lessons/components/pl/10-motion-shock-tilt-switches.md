@@ -53,7 +53,7 @@ Poznać budowę pięciu mechanicznych czujników ruchu i wstrząsów z inwentarz
 
 ## Okablowanie
 
-![Schemat: alarm przechyłu / wibracji / stuknięcia na D2 z LED (D8) i buzzerem (D9)](../images/wiring/10-motion-shock-tilt-switches.jpg)
+![Schemat: alarm przechyłu / wibracji / stuknięcia na D2 z LED (D8) i buzzerem (D9)](../images/wiring/10-motion-shock-tilt-switches.svg)
 
 | Arduino Uno | Czujnik / Wyjście | Uwagi |
 |-------------|-------------------|-------|

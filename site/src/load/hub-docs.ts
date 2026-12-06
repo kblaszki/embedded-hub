@@ -785,7 +785,7 @@ function escapeMd(value: string): string {
 function assertRewrites(pages: SourcePage[]) {
   const component = pages.find((page) => page.id === 'en/components/01-breadboard-led-resistor');
   const kit = pages.find((page) => page.id === 'en/kits/kit-01/01-blinking-led');
-  if (!component?.body.includes('/repo/lessons/components/images/wiring/01-breadboard-led-resistor.jpg')) {
+  if (!component?.body.includes('/repo/lessons/components/images/wiring/01-breadboard-led-resistor.svg')) {
     throw new Error('Component lesson image was not rewritten to /repo/');
   }
   if (!kit?.body.includes('/repo/lessons/kit-01-uno/images/wiring/01-blinking-led.jpg')) {

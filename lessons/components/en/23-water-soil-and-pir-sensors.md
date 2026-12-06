@@ -53,7 +53,7 @@ Detects moving warm bodies (humans/pets) via infrared heat change across its Fre
 
 ## Wiring
 
-![Water Level, Soil Moisture (Power-Gated on D7) & PIR Motion Schematic](../images/wiring/23-water-soil-and-pir-sensors.jpg)
+![Water Level, Soil Moisture (Power-Gated on D7) & PIR Motion Schematic](../images/wiring/23-water-soil-and-pir-sensors.svg)
 
 | Arduino Uno | Sensor / Output | Notes |
 |-------------|-----------------|-------|

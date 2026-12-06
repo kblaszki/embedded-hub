@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 -216.0 1880.0 1332.0" role="img">
+<title>RC522 and SD on SPI</title>
+<desc>Shared SCK, MOSI, and MISO. Separate chip selects. RC522 stays on 3.3 V.</desc>
+<rect x="0.0" y="-216.0" width="1880.0" height="1332.0" fill="#f4f6f8"/>
+<rect x="36" y="220" width="500" height="250" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<rect x="44" y="323" width="36" height="44" rx="3" fill="#d1d5db" stroke="#6b7280"/>
+<circle cx="114" cy="434" r="16" fill="#111827"/>
+<rect x="186" y="290" width="150" height="40" rx="3" fill="#111827"/>
+<text x="286" y="338" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">UNO</text>
+<rect x="89.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="116.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="144.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="171.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="198.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="203.3" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D4</text>
+<rect x="226.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="253.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="258.0" y="242" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D6</text>
+<rect x="280.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="285.3" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D7</text>
+<rect x="308.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="335.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="340.0" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D9</text>
+<rect x="362.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="367.3" y="242" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D10</text>
+<rect x="390.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="394.7" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D11</text>
+<rect x="417.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="422.0" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D12</text>
+<rect x="444.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="449.3" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D13</text>
+<rect x="472.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="476.7" y="242" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="499.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="89.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="123.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="157.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="162.3" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">3.3V</text>
+<rect x="192.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="196.5" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">5V</text>
+<rect x="226.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="230.7" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="260.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="264.8" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="294.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="328.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="362.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="397.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="431.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="465.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="1004" y="230" width="320" height="150" rx="8" fill="#1e3a8a" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="1022" y="264" width="284" height="80" fill="none" stroke="#d97706" stroke-width="3"/>
+<text x="1164.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">RC522</text>
+<rect x="1029.2" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1033.7" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">SDA</text>
+<rect x="1072.6" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1077.1" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">SCK</text>
+<rect x="1116.1" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1120.6" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">MOSI</text>
+<rect x="1159.5" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1164.0" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">MISO</text>
+<rect x="1202.9" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1207.4" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">GND</text>
+<rect x="1246.4" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1250.9" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">RST</text>
+<rect x="1289.8" y="380.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1294.3" y="372.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">3.3V</text>
+<rect x="1360" y="230" width="260" height="120" rx="8" fill="#1e3a8a" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="1380" y="266" width="220" height="36" rx="2" fill="#d1d5db" stroke="#6b7280"/>
+<text x="1490.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">SD</text>
+<rect x="1383.8" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1388.3" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">CS</text>
+<rect x="1424.5" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1429.0" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">SCK</text>
+<rect x="1465.2" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1469.7" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">MOSI</text>
+<rect x="1505.8" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1510.3" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">MISO</text>
+<rect x="1546.5" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1551.0" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">VCC</text>
+<rect x="1587.2" y="350.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1591.7" y="342.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">GND</text>
+<rect x="1656" y="230" width="70" height="70" rx="8" fill="#dcfce7" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="1691" cy="278" r="18" fill="#e5e7eb" stroke="#94a3b8"/>
+<text x="1691.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Green</text>
+<rect x="1673.0" y="300.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1677.5" y="292.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">A</text>
+<rect x="1700.0" y="300.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1704.5" y="292.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">K</text>
+<rect x="1762" y="230" width="70" height="70" rx="8" fill="#fee2e2" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="1797" cy="278" r="18" fill="#e5e7eb" stroke="#94a3b8"/>
+<text x="1797.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Red</text>
+<rect x="1779.0" y="300.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1783.5" y="292.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">A</text>
+<rect x="1806.0" y="300.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1810.5" y="292.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">K</text>
+<path d="M 1810.5 328.0 L 1810.5 1046.0 L 246.7 1046.0 L 246.7 486.0 L 230.7 486.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 258.0 204.0 L 258.0 -188.0 L 948.0 -188.0 L 948.0 1014.0 L 1783.5 1014.0 L 1783.5 328.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 258.0 204.0 L 258.0 -188.0 L 948.0 -188.0 L 948.0 1014.0 L 1783.5 1014.0 L 1783.5 328.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1704.5 328.0 L 1704.5 982.0 L 916.0 982.0 L 916.0 -156.0 L 476.7 -156.0 L 476.7 204.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1704.5 328.0 L 1704.5 982.0 L 916.0 982.0 L 916.0 -156.0 L 476.7 -156.0 L 476.7 204.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.3 204.0 L 285.3 -124.0 L 884.0 -124.0 L 884.0 950.0 L 1677.5 950.0 L 1677.5 328.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.3 204.0 L 285.3 -124.0 L 884.0 -124.0 L 884.0 950.0 L 1677.5 950.0 L 1677.5 328.0" fill="none" stroke="#1d5c99" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203.3 204.0 L 203.3 -92.0 L 852.0 -92.0 L 852.0 918.0 L 1388.3 918.0 L 1388.3 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203.3 204.0 L 203.3 -92.0 L 852.0 -92.0 L 852.0 918.0 L 1388.3 918.0 L 1388.3 378.0" fill="none" stroke="#1e7a46" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 264.8 486.0 L 264.8 886.0 L 1591.7 886.0 L 1591.7 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 264.8 486.0 L 264.8 886.0 L 1591.7 886.0 L 1591.7 378.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 486.0 L 196.5 854.0 L 1551.0 854.0 L 1551.0 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 486.0 L 196.5 854.0 L 1551.0 854.0 L 1551.0 378.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 204.0 L 340.0 -60.0 L 820.0 -60.0 L 820.0 822.0 L 1250.9 822.0 L 1250.9 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 204.0 L 340.0 -60.0 L 820.0 -60.0 L 820.0 822.0 L 1250.9 822.0 L 1250.9 408.0" fill="none" stroke="#1e40af" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 367.3 204.0 L 367.3 -28.0 L 788.0 -28.0 L 788.0 790.0 L 1033.7 790.0 L 1033.7 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 367.3 204.0 L 367.3 -28.0 L 788.0 -28.0 L 788.0 790.0 L 1033.7 790.0 L 1033.7 408.0" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 204.0 L 438.0 204.0 L 438.0 4.0 L 756.0 4.0 L 756.0 758.0 L 1510.3 758.0 L 1510.3 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 204.0 L 438.0 204.0 L 438.0 4.0 L 756.0 4.0 L 756.0 758.0 L 1510.3 758.0 L 1510.3 378.0" fill="none" stroke="#9d174d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 204.0 L 422.0 36.0 L 724.0 36.0 L 724.0 726.0 L 1164.0 726.0 L 1164.0 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422.0 204.0 L 422.0 36.0 L 724.0 36.0 L 724.0 726.0 L 1164.0 726.0 L 1164.0 408.0" fill="none" stroke="#0f766e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 204.0 L 410.7 204.0 L 410.7 68.0 L 692.0 68.0 L 692.0 694.0 L 1469.7 694.0 L 1469.7 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 204.0 L 410.7 204.0 L 410.7 68.0 L 692.0 68.0 L 692.0 694.0 L 1469.7 694.0 L 1469.7 378.0" fill="none" stroke="#6b3fa0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 204.0 L 394.7 100.0 L 660.0 100.0 L 660.0 662.0 L 1120.6 662.0 L 1120.6 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394.7 204.0 L 394.7 100.0 L 660.0 100.0 L 660.0 662.0 L 1120.6 662.0 L 1120.6 408.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 204.0 L 465.3 204.0 L 465.3 132.0 L 628.0 132.0 L 628.0 630.0 L 1429.0 630.0 L 1429.0 378.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 204.0 L 465.3 204.0 L 465.3 132.0 L 628.0 132.0 L 628.0 630.0 L 1429.0 630.0 L 1429.0 378.0" fill="none" stroke="#1d5c99" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 204.0 L 449.3 164.0 L 596.0 164.0 L 596.0 598.0 L 1077.1 598.0 L 1077.1 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 449.3 204.0 L 449.3 164.0 L 596.0 164.0 L 596.0 598.0 L 1077.1 598.0 L 1077.1 408.0" fill="none" stroke="#1e7a46" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 566.0 L 1207.4 566.0 L 1207.4 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 566.0 L 1207.4 566.0 L 1207.4 408.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.3 486.0 L 162.3 534.0 L 1294.3 534.0 L 1294.3 408.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.3 486.0 L 162.3 534.0 L 1294.3 534.0 L 1294.3 408.0" fill="none" stroke="#e67e22" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1260.8" y="945.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="1268.8" y="945.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="1276.8" y="945.0" width="3" height="10" fill="#c9a227"/>
+<rect x="1284.8" y="945.0" width="3" height="10" fill="#1f2937"/>
+<rect x="1345.8" y="1009.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="1353.8" y="1009.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="1361.8" y="1009.0" width="3" height="10" fill="#c9a227"/>
+<rect x="1369.8" y="1009.0" width="3" height="10" fill="#1f2937"/>
+<text x="940.0" y="1096.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13">RC522 SDA is D10, RST is D9, 3.3 V only. SD CS is D4 and VCC is 5 V.</text>
+</svg>

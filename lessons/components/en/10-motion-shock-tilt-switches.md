@@ -52,7 +52,7 @@ Understand how five mechanical orientation/shock switch modules in your inventor
 
 ## Wiring
 
-![Tilt, Vibration, Knock & Impact Alarm Schematic](../images/wiring/10-motion-shock-tilt-switches.jpg)
+![Tilt, Vibration, Knock & Impact Alarm Schematic](../images/wiring/10-motion-shock-tilt-switches.svg)
 
 | Arduino Uno | Sensor / Output | Notes |
 |-------------|-----------------|-------|

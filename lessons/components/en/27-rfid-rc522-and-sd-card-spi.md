@@ -51,7 +51,7 @@ Unlike 2-wire I2C (address-based), **SPI** uses 3 shared clock/data wires plus *
 
 ## Wiring
 
-![RFID RC522 (3.3 V) & SD Card Shared SPI Bus Schematic](../images/wiring/27-rfid-rc522-and-sd-card-spi.jpg)
+![RFID RC522 (3.3 V) & SD Card Shared SPI Bus Schematic](../images/wiring/27-rfid-rc522-and-sd-card-spi.svg)
 
 | Arduino Uno | `rfid-rc522` (**3.3 V!**) | `sd-card-module` *(optional shared SPI)* |
 |-------------|---------------------------|------------------------------------------|

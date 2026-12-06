@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 104.0 1048.0 660.0" role="img">
+<title>Reed and Hall sensors</title>
+<desc>Digital output on D2 and analog output on A0.</desc>
+<rect x="0.0" y="104.0" width="1048.0" height="660.0" fill="#f4f6f8"/>
+<rect x="36" y="220" width="500" height="250" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<rect x="44" y="323" width="36" height="44" rx="3" fill="#d1d5db" stroke="#6b7280"/>
+<circle cx="114" cy="434" r="16" fill="#111827"/>
+<rect x="186" y="290" width="150" height="40" rx="3" fill="#111827"/>
+<text x="286" y="338" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">UNO</text>
+<rect x="89.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="116.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="144.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="148.7" y="242" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D2</text>
+<rect x="171.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="198.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="226.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="253.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="280.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="308.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="335.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="340.0" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D9</text>
+<rect x="362.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="390.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="417.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="444.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="472.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="89.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="123.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="157.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="192.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="196.5" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">5V</text>
+<rect x="226.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="230.7" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="260.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="264.8" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="294.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="328.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="333.2" y="452" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">A0</text>
+<rect x="362.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="397.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="431.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="465.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="684" y="230" width="200" height="110" rx="8" fill="#1e3a8a" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="770" y="266" width="28" height="20" fill="#111827"/>
+<text x="784.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Hall / reed</text>
+<rect x="710.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="715.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">VCC</text>
+<rect x="756.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="761.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">GND</text>
+<rect x="802.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="807.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">DO</text>
+<rect x="848.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="853.0" y="332.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">AO</text>
+<rect x="920" y="230" width="80" height="80" rx="8" fill="#fef3c7" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="960" cy="278" r="18" fill="#e5e7eb" stroke="#94a3b8"/>
+<text x="960.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">LED</text>
+<rect x="939.5" y="310.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="944.0" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">A</text>
+<rect x="971.5" y="310.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="976.0" y="302.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">K</text>
+<path d="M 976.0 338.0 L 976.0 694.0 L 264.8 694.0 L 264.8 486.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 204.0 L 340.0 132.0 L 628.0 132.0 L 628.0 662.0 L 944.0 662.0 L 944.0 338.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.0 204.0 L 340.0 132.0 L 628.0 132.0 L 628.0 662.0 L 944.0 662.0 L 944.0 338.0" fill="none" stroke="#b86e00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 333.2 486.0 L 333.2 630.0 L 853.0 630.0 L 853.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 333.2 486.0 L 333.2 630.0 L 853.0 630.0 L 853.0 368.0" fill="none" stroke="#1d5c99" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 148.7 204.0 L 148.7 164.0 L 596.0 164.0 L 596.0 598.0 L 807.0 598.0 L 807.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 148.7 204.0 L 148.7 164.0 L 596.0 164.0 L 596.0 598.0 L 807.0 598.0 L 807.0 368.0" fill="none" stroke="#1e7a46" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 566.0 L 761.0 566.0 L 761.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 486.0 L 230.7 566.0 L 761.0 566.0 L 761.0 368.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 486.0 L 196.5 534.0 L 715.0 534.0 L 715.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 196.5 486.0 L 196.5 534.0 L 715.0 534.0 L 715.0 368.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="766.0" y="657.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="774.0" y="657.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="782.0" y="657.0" width="3" height="10" fill="#c9a227"/>
+<rect x="790.0" y="657.0" width="3" height="10" fill="#1f2937"/>
+<text x="524.0" y="744.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13">DO to D2, AO to A0. D9 dims the LED with field strength.</text>
+</svg>

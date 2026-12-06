@@ -52,7 +52,7 @@ Decode 38 kHz infrared remote control buttons (`ir-remote` → `ir-receiver`), u
 
 ## Wiring
 
-![IR Receiver, Remote & Laser Module Wiring Schematic](../images/wiring/17-laser-and-ir-remote.jpg)
+![IR Receiver, Remote & Laser Module Wiring Schematic](../images/wiring/17-laser-and-ir-remote.svg)
 
 | Arduino Uno | Module | Notes |
 |-------------|--------|-------|

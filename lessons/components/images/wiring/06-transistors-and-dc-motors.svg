@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 136.0 1132.0 596.0" role="img">
+<title>S8050 low-side motor switch</title>
+<desc>D5 drives the base through 1 kohm. The motor supply is external 5 V.</desc>
+<rect x="0.0" y="136.0" width="1132.0" height="596.0" fill="#f4f6f8"/>
+<rect x="36" y="220" width="500" height="250" rx="14" fill="#1d4f91" stroke="#0f2f5c" stroke-width="2"/>
+<rect x="44" y="323" width="36" height="44" rx="3" fill="#d1d5db" stroke="#6b7280"/>
+<circle cx="114" cy="434" r="16" fill="#111827"/>
+<rect x="186" y="290" width="150" height="40" rx="3" fill="#111827"/>
+<text x="286" y="338" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">UNO</text>
+<rect x="89.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="116.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="144.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="171.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="198.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="226.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="230.7" y="254" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">D5</text>
+<rect x="253.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="280.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="308.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="335.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="362.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="390.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="417.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="444.8" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="472.2" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="204.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="89.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="123.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="157.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="192.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="226.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="230.7" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="260.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="264.8" y="440" text-anchor="middle" fill="#dbeafe" font-family="sans-serif" font-size="9" font-weight="700">GND</text>
+<rect x="294.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="328.7" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="362.8" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="397.0" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="431.2" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="465.3" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="499.5" y="470.0" width="9" height="16" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<rect x="652" y="230" width="120" height="100" rx="8" fill="#111827" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="712" cy="276" r="16" fill="#111827"/>
+<text x="712.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">S8050</text>
+<rect x="672.8" y="330.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="677.3" y="322.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">E</text>
+<rect x="707.5" y="330.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="712.0" y="322.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">B</text>
+<rect x="742.2" y="330.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="746.7" y="322.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">C</text>
+<rect x="808" y="230" width="120" height="110" rx="8" fill="#d1d5db" stroke="#0f2f5c" stroke-width="1.6"/>
+<circle cx="868" cy="293" r="26" fill="#d1d5db" stroke="#6b7280"/><rect x="864" y="254" width="8" height="20" fill="#9ca3af"/>
+<text x="868.0" y="252" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Motor</text>
+<rect x="837.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="842.0" y="332.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">+</text>
+<rect x="889.5" y="340.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="894.0" y="332.0" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="11" font-weight="700">−</text>
+<rect x="964" y="230" width="120" height="90" rx="8" fill="#166534" stroke="#0f2f5c" stroke-width="1.6"/>
+<rect x="978" y="266" width="22" height="16" fill="#d1d5db"/><rect x="1044" y="264" width="18" height="22" fill="#2563eb"/>
+<text x="1024.0" y="252" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Ext 5 V</text>
+<rect x="993.5" y="320.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="998.0" y="312.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">+</text>
+<rect x="1045.5" y="320.0" width="9" height="28" rx="1.5" fill="#d5dbe3" stroke="#7e8b99"/>
+<text x="1050.0" y="312.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="700">−</text>
+<path d="M 1050.0 348.0 L 1050.0 662.0 L 264.8 662.0 L 264.8 486.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 998.0 348.0 L 998.0 630.0 L 842.0 630.0 L 842.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 998.0 348.0 L 998.0 630.0 L 842.0 630.0 L 842.0 368.0" fill="none" stroke="#c0392b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 746.7 358.0 L 746.7 598.0 L 894.0 598.0 L 894.0 368.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 746.7 358.0 L 746.7 598.0 L 894.0 598.0 L 894.0 368.0" fill="none" stroke="#1d5c99" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 677.3 358.0 L 677.3 566.0 L 230.7 566.0 L 230.7 486.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 677.3 358.0 L 677.3 566.0 L 230.7 566.0 L 230.7 486.0" fill="none" stroke="#1c2430" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 204.0 L 230.7 164.0 L 596.0 164.0 L 596.0 534.0 L 712.0 534.0 L 712.0 358.0" fill="none" stroke="#f4f6f8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 230.7 204.0 L 230.7 164.0 L 596.0 164.0 L 596.0 534.0 L 712.0 534.0 L 712.0 358.0" fill="none" stroke="#1e7a46" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="393.4" y="159.0" width="40" height="10" rx="2" fill="#f3e6c8" stroke="#a89070" stroke-width="1"/>
+<rect x="401.4" y="159.0" width="3" height="10" fill="#8b1e3f"/>
+<rect x="409.4" y="159.0" width="3" height="10" fill="#c9a227"/>
+<rect x="417.4" y="159.0" width="3" height="10" fill="#1f2937"/>
+<text x="566.0" y="712.0" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="13">Emitter and the external supply share GND with the Uno. Collector sinks the motor.</text>
+</svg>

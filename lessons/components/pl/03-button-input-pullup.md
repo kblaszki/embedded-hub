@@ -60,7 +60,7 @@ Styki mechaniczne „brzęczą” przez kilka milisekund przy wciśnięciu/puszc
 
 ## Okablowanie
 
-![Schemat: przycisk taktowy i key-switch z INPUT_PULLUP](../images/wiring/03-button-input-pullup.jpg)
+![Schemat: przycisk taktowy i key-switch z INPUT_PULLUP](../images/wiring/03-button-input-pullup.svg)
 
 | MCU | Część | Uwagi |
 |-----|-------|-------|

@@ -47,7 +47,7 @@ Bez sterownika 64 diody wymagałyby 16 pinów Arduino, 8 rezystorów i ręcznego
 
 ## Okablowanie
 
-![Schemat: matryca LED 8x8 MAX7219 podłączona przez D11 DIN, D10 CS, D13 CLK](../images/wiring/19-led-matrix-8x8-max7219.jpg)
+![Schemat: matryca LED 8x8 MAX7219 podłączona przez D11 DIN, D10 CS, D13 CLK](../images/wiring/19-led-matrix-8x8-max7219.svg)
 
 | Arduino Uno | `led-matrix-8x8` (**strona WEJŚCIOWA!**) | Uwagi |
 |-------------|------------------------------------------|-------|

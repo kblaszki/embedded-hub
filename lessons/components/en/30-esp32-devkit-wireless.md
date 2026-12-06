@@ -57,7 +57,7 @@ Understand every critical electrical and architectural difference between your 5
 
 ## Wiring
 
-![ESP32 DevKit 3.3 V GPIO, I2C, ADC1 & 1k/2k 5 V Level-Shifter Schematic](../images/wiring/30-esp32-devkit-wireless.jpg)
+![ESP32 DevKit 3.3 V GPIO, I2C, ADC1 & 1k/2k 5 V Level-Shifter Schematic](../images/wiring/30-esp32-devkit-wireless.svg)
 
 | `esp32-devkit` Pin | Component / Role | Notes |
 |--------------------|------------------|-------|

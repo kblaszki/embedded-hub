@@ -59,7 +59,7 @@ Mechanical contacts chatter for a few milliseconds when pressed/released. A sing
 
 ## Wiring
 
-![Tactile Button & Key Switch with INPUT_PULLUP Schematic](../images/wiring/03-button-input-pullup.jpg)
+![Tactile Button & Key Switch with INPUT_PULLUP Schematic](../images/wiring/03-button-input-pullup.svg)
 
 | MCU | Part | Notes |
 |-----|------|-------|

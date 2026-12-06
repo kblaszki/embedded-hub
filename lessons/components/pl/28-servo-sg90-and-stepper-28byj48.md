@@ -55,7 +55,7 @@ Wewnątrz niebieskiej obudowy znajduje się silnik DC, przekładnia, potencjomet
 
 ## Okablowanie
 
-![Schemat: serwo SG90 na D9 i silnik krokowy 28BYJ-48 ze sterownikiem ULN2003 na D4..D7 z zewnętrznym 5 V](../images/wiring/28-servo-sg90-and-stepper-28byj48.jpg)
+![Schemat: serwo SG90 na D9 i silnik krokowy 28BYJ-48 ze sterownikiem ULN2003 na D4..D7 z zewnętrznym 5 V](../images/wiring/28-servo-sg90-and-stepper-28byj48.svg)
 
 | Arduino Uno | `servo-sg90` | `uln2003-stepper-driver` | Zewnętrzna szyna 5 V |
 |-------------|--------------|--------------------------|----------------------|

@@ -49,7 +49,7 @@ Zrozumieć, jak kwadraturowy enkoder obrotowy (`rotary-encoder`, klasa KY-040) w
 
 ## Okablowanie
 
-![Schemat: enkoder obrotowy na D2/D3/D4 i dioda PWM na D9](../images/wiring/08-rotary-encoder.jpg)
+![Schemat: enkoder obrotowy na D2/D3/D4 i dioda PWM na D9](../images/wiring/08-rotary-encoder.svg)
 
 | Arduino Uno | `rotary-encoder` / Część | Uwagi |
 |-------------|--------------------------|-------|

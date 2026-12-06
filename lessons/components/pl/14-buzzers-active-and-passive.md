@@ -51,7 +51,7 @@ Odróżnić w kilka sekund buzzer aktywny (`buzzer-active`) od pasywnego (`buzze
 
 ## Okablowanie
 
-![Schemat: buzzer na D8 wyzwalany przyciskiem na D2](../images/wiring/14-buzzers-active-and-passive.jpg)
+![Schemat: buzzer na D8 wyzwalany przyciskiem na D2](../images/wiring/14-buzzers-active-and-passive.svg)
 
 | Arduino Uno | Buzzer / Przycisk | Uwagi |
 |-------------|-------------------|-------|

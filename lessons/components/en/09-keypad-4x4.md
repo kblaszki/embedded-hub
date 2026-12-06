@@ -45,7 +45,7 @@ Understand how a passive 4×4 matrix keypad packs 16 buttons onto only 8 pins (4
 
 ## Wiring
 
-![4x4 Matrix Membrane Keypad & Access LEDs Schematic](../images/wiring/09-keypad-4x4.jpg)
+![4x4 Matrix Membrane Keypad & Access LEDs Schematic](../images/wiring/09-keypad-4x4.svg)
 
 | Arduino Uno | `keypad-4x4` / Part | Notes |
 |-------------|---------------------|-------|

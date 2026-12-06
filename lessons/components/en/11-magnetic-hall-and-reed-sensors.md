@@ -51,7 +51,7 @@ Understand all six magnetic sensor modules in your inventory — fragile glass r
 
 ## Wiring
 
-![Magnetic Reed Switch & Hall Effect Sensor Schematic](../images/wiring/11-magnetic-hall-and-reed-sensors.jpg)
+![Magnetic Reed Switch & Hall Effect Sensor Schematic](../images/wiring/11-magnetic-hall-and-reed-sensors.svg)
 
 | Arduino Uno | Sensor / Part | Notes |
 |-------------|---------------|-------|

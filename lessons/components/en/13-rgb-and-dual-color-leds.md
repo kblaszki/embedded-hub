@@ -52,7 +52,7 @@ Understand all six multi-color and special LED parts in your inventory — discr
 
 ## Wiring
 
-![RGB & Dual-Color LED PWM Mixing Schematic](../images/wiring/13-rgb-and-dual-color-leds.jpg)
+![RGB & Dual-Color LED PWM Mixing Schematic](../images/wiring/13-rgb-and-dual-color-leds.svg)
 
 | Arduino Uno | `rgb-led-cc` / Module | Notes |
 |-------------|-----------------------|-------|

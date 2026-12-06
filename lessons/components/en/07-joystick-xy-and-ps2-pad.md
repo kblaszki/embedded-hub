@@ -53,7 +53,7 @@ Understand how a 2-axis thumbstick (`joystick-xy`) combines two 10 kΩ potentiom
 
 ## Wiring
 
-![2-Axis XY Joystick & Indicator LED Schematic](../images/wiring/07-joystick-xy-and-ps2-pad.jpg)
+![2-Axis XY Joystick & Indicator LED Schematic](../images/wiring/07-joystick-xy-and-ps2-pad.svg)
 
 | Arduino Uno | Module / Part | Notes |
 |-------------|---------------|-------|
