@@ -22,10 +22,10 @@ translate([0, plate_l / 2 + 16, ride + plate_t + deck_gap + 20])
 
 // Tires on the outer shafts, slotted discs on the inner shafts.
 for (sx = [-1, 1], sy = [-1, 1]) {
-    %translate([sx * (slot_x + 36), sy * wheelbase / 2, wheel_d / 2])
+    %translate([sx * (plate_w / 2 + 28), sy * wheelbase / 2, wheel_d / 2])
         rotate([0, 90, 0])
             cylinder(h = 26, d = wheel_d, center = true, $fn = 40);
-    %translate([sx * (slot_x + 16), sy * wheelbase / 2, wheel_d / 2])
+    %translate([sx * (plate_w / 2 + 8), sy * wheelbase / 2, wheel_d / 2])
         rotate([0, 90, 0])
             cylinder(h = 3, d = encoder_d, center = true, $fn = 40);
 }

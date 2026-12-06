@@ -1,12 +1,12 @@
 # Printed chassis for the 4WD kit
 
-Flat plates, in the same spirit as the acrylic decks in the kit. The stock `motor-mount-tt` brackets screw through slots in the lower plate. The tire stays on the outer shaft. The slotted disc stays on the inner shaft, in the open gap beside the plate, as it does on the acrylic.
+Flat plates, in the same spirit as the acrylic decks in the kit. The motors screw to the brackets you already have. The lower plate only has an edge notch for each foot. The tire stays on the outer shaft. The slotted disc stays on the inner shaft, beside the plate.
 
 Each file is one printed part. `assembly.scad` only stacks them for a preview.
 
 | File | What it is |
 | --- | --- |
-| `lower.scad` | Lower deck. Four motor slots, four L298N holes, four post holes, a cable hole, a short front lip |
+| `lower.scad` | Lower deck. Four edge notches for the motor brackets, four L298N holes, four post holes, a cable hole, a short front lip |
 | `upper.scad` | Upper deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
 | `standoff.scad` | One post. Print four. An M3 nut presses into each end |
 | `hanger.scad` | Line-sensor bar. Prints flat, bolts to the front lip. Slots set the height |
@@ -34,13 +34,15 @@ openscad -o /tmp/kit03-sonar.stl sonar.scad
 
 Print four standoffs. Do not commit the STL files.
 
-## Motor slots
+## Motor brackets
 
-On the kit plate each motor bracket sits in an elongated slot so the screw can slide. These plates do the same: one stadium slot per corner, 30 mm along the car and 5 mm across, centred on the axle line. The bracket you already have screws through that slot. An M3 nut goes under the plate.
+The motors screw to the brackets you already have. The lower plate only has a notch for each foot.
 
-If the foot of your bracket does not match, change `slot_l`, `slot_w`, and `slot_x` in `params.scad`. The gauge has one copy of the same slot.
+The foot is 12.5 mm along the side and 3.6 mm wide. The notch is that rectangle set on the outer edge, so half the width, 1.8 mm, is cut into the plate and the notch is open outward. There is one on the left and one on the right, at each axle. The gauge has the same notch on its right edge.
 
-The inner shaft is left clear on purpose. A cheek across it would stop the encoder disc.
+`mount_l`, `mount_w`, and `mount_bite` in `params.scad` are those three numbers. `mount_bite` is half of `mount_w`.
+
+The inner shaft stays clear of the plate, so the encoder disc can spin beside it.
 
 ## Other holes
 

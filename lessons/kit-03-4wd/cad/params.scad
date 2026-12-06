@@ -10,11 +10,11 @@ ride = 17;       // plate bottom above the floor
 wheelbase = 120; // front axle to rear axle
 wheel_d = 65;
 
-// One slot per motor, as on the kit's lower acrylic plate.
-// The stock motor-mount-tt bracket screws through the slot.
-slot_l = 30;
-slot_w = 5;
-slot_x = 48;     // slot centre, left or right of the car centre
+// Foot of the stock motor bracket: 12.5 mm along the side, 3.6 mm wide.
+// The rectangle sits on the outer edge, so only half the width enters the plate.
+mount_l = 12.5;
+mount_w = 3.6;
+mount_bite = mount_w / 2; // 1.8 mm in from the outside edge
 
 l298_pitch = 37;
 l298_y = 0;

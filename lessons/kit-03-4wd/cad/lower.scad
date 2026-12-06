@@ -1,4 +1,4 @@
-// Lower deck. Flat plate: four motor slots, bridge holes, posts, a short front lip.
+// Lower deck. Flat plate: four edge notches for the motor brackets, bridge holes, posts, a short front lip.
 include <params.scad>
 use <shapes.scad>
 
@@ -9,9 +9,11 @@ module lower() {
             translate([-46, plate_l / 2 - 4, plate_t])
                 cube([92, 4, 12]);
         }
+        // 12.5 mm along the side. The 3.6 mm width is centred on the outer
+        // edge, so the plate loses 1.8 mm and the notch stays open outward.
         for (sx = [-1, 1], sy = [-1, 1])
-            translate([sx * slot_x, sy * wheelbase / 2, plate_t / 2])
-                slot_y(slot_l, slot_w, plate_t + 2);
+            translate([sx * (plate_w / 2 - mount_bite / 2 + 0.5), sy * wheelbase / 2, plate_t / 2])
+                cube([mount_bite + 1, mount_l, plate_t + 2], center = true);
         for (sx = [-1, 1], sy = [-1, 1])
             translate([sx * l298_pitch / 2, l298_y + sy * l298_pitch / 2, plate_t / 2])
                 hole_z(m3, plate_t + 2);
