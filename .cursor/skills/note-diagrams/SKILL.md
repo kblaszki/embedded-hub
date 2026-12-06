@@ -4,8 +4,8 @@ description: >-
   Draws inventory note SVGs for part construction and pinout
   (inventory/notes/images/*-pinout.svg) and the wiring schematic
   (*-wiring.svg). Use when the user asks for a pinout, a wiring diagram,
-  "budowa i pinout", "schemat podłączenia", or to add or fix those figures
-  on an inventory note.
+  "budowa i pinout", "schemat podłączenia", overlapping pin labels, or to
+  add or fix those figures on an inventory note.
 ---
 
 # Note pinout and wiring diagrams
@@ -39,7 +39,13 @@ The checker exits non-zero when two wires share a collinear run.
 
 Show the part alone, large enough to read every pin label. A DIP notch or dot sits at pin 1; left side counts down, right side counts up. A 7-segment display is the front view with the decimal point at the lower right.
 
-Pin labels never overlap, and a label never sits on the pin or on a wire. When the pins are closer than the words, move each label into a free spot and draw a short leader in that pin's color from the pin to its own label.
+## Close pins
+
+Labels never overlap, and a label never sits on a pin or on a wire. When the pins are closer than the words, do not center the words on the pins.
+
+On a pinout, fan the labels into free space and connect each with its own leader in that wire's color (about 1.6 px, round caps). The side labels sit on one line; the middle label sits lower so its straight leader clears them. The function name (`GND`, `+5V`, `SIG`) is 14 px bold in the wire color. The wire color name (`brown`, `red`, `orange`) is 11 px `#5c6770` directly under it. See [servo-sg90-pinout.svg](../../../inventory/notes/images/servo-sg90-pinout.svg).
+
+On a wiring diagram, the lanes already fill the space under the connector. Put a column beside the part instead of another set of leaders: a 16×8 chip in the wire color, then the function name. The chips are in the same order as the physical wires. See [servo-sg90-wiring.svg](../../../inventory/notes/images/servo-sg90-wiring.svg).
 
 ## Wiring schematic
 
