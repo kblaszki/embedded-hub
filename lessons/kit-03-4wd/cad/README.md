@@ -7,6 +7,7 @@ Each file is one printed part. `assembly.scad` only stacks them for a preview.
 | File | What it is |
 | --- | --- |
 | `lower.scad` | Lower deck. Four edge notches for the motor brackets, four L298N holes, four post holes, a cable hole, a short front lip |
+| `lower-plate.svg` | Dimensioned drawing of that deck: top view, front view, one station enlarged |
 | `upper.scad` | Upper deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
 | `standoff.scad` | One post. Print four. An M3 nut presses into each end |
 | `hanger.scad` | Line-sensor bar. Prints flat, bolts to the front lip. Slots set the height |
