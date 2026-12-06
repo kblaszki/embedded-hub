@@ -13,9 +13,11 @@ module gauge() {
         for (sx = [-1, 1], sy = [-1, 1])
             translate([108 + sx * l298_pitch / 2, 30 + sy * l298_pitch / 2, -1])
                 cylinder(h = 6, d = m3, $fn = 20);
-        // Same notch as the deck, on the right edge: 12.5 x 1.8 mm.
+        // Same pair as the deck: edge notch, then the inner foot 19 mm inboard.
         translate([156 - mount_bite / 2 + 0.5, 78, 1.5])
             cube([mount_bite + 1, mount_l, 6], center = true);
+        translate([156 - mount_span, 78, 1.5])
+            cube([mount_w, mount_l, 6], center = true);
         translate([58, 96, -1]) cylinder(h = 6, d = 2.4, $fn = 16);
         translate([58 + sg90_pitch, 96, -1]) cylinder(h = 6, d = 2.4, $fn = 16);
         translate([100, 96, -1]) cylinder(h = 6, d = m2, $fn = 16);

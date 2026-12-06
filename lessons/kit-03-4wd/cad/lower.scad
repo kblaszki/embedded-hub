@@ -11,9 +11,13 @@ module lower() {
         }
         // 12.5 mm along the side. The 3.6 mm width is centred on the outer
         // edge, so the plate loses 1.8 mm and the notch stays open outward.
-        for (sx = [-1, 1], sy = [-1, 1])
+        for (sx = [-1, 1], sy = [-1, 1]) {
             translate([sx * (plate_w / 2 - mount_bite / 2 + 0.5), sy * wheelbase / 2, plate_t / 2])
                 cube([mount_bite + 1, mount_l, plate_t + 2], center = true);
+            // Other side of the motor: a closed 12.5 x 3.6 mm hole, 19 mm inboard.
+            translate([sx * (plate_w / 2 - mount_span), sy * wheelbase / 2, plate_t / 2])
+                cube([mount_w, mount_l, plate_t + 2], center = true);
+        }
         for (sx = [-1, 1], sy = [-1, 1])
             translate([sx * l298_pitch / 2, l298_y + sy * l298_pitch / 2, plate_t / 2])
                 hole_z(m3, plate_t + 2);

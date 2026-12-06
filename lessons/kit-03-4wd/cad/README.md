@@ -38,9 +38,9 @@ Print four standoffs. Do not commit the STL files.
 
 The motors screw to the brackets you already have. The lower plate only has a notch for each foot.
 
-The foot is 12.5 mm along the side and 3.6 mm wide. The notch is that rectangle set on the outer edge, so half the width, 1.8 mm, is cut into the plate and the notch is open outward. There is one on the left and one on the right, at each axle. The gauge has the same notch on its right edge.
+Each bracket has two feet, 12.5 mm along the side and 3.6 mm wide, 19 mm apart centre to centre. The outer foot sits on the edge of the plate, so only half its width, 1.8 mm, is cut into the plate and the notch stays open outward. The inner foot, on the other side of the motor, is a closed 12.5 × 3.6 mm hole. Left and right, at each axle. The gauge has the same pair on its right edge.
 
-`mount_l`, `mount_w`, and `mount_bite` in `params.scad` are those three numbers. `mount_bite` is half of `mount_w`.
+`mount_l`, `mount_w`, `mount_bite`, and `mount_span` in `params.scad` are those sizes. `mount_bite` is half of `mount_w`. `mount_span` is the 19 mm between foot centres.
 
 The inner shaft stays clear of the plate, so the encoder disc can spin beside it.
 
