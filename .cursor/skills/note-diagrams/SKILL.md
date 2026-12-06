@@ -39,6 +39,8 @@ The checker exits non-zero when two wires share a collinear run.
 
 Show the part alone, large enough to read every pin label. A DIP notch or dot sits at pin 1; left side counts down, right side counts up. A 7-segment display is the front view with the decimal point at the lower right.
 
+Pin labels never overlap, and a label never sits on the pin or on a wire. When the pins are closer than the words, move each label into a free spot and draw a short leader in that pin's color from the pin to its own label.
+
 ## Wiring schematic
 
 Uno, when present, is a top view with USB on the left. Board fill `#1d4f91`, stroke `#0f2f5c`. Digital header along the top, left to right: D0–D13, GND, AREF. Power header along the bottom, left to right: IOREF, RESET, 3.3V, 5V, GND, GND, VIN, A0–A5. Used-pin names sit inside the board in `#dbeafe`, 9px.
@@ -59,6 +61,7 @@ The wiring must name the same pins as the note's wiring table.
 
 - [ ] Shape, color, and pin positions match the real part
 - [ ] Every pin is labeled; nothing is merged into a range
+- [ ] Labels do not overlap each other, a pin, or a wire
 - [ ] Each wire has its own lane and enters only its own pin
 - [ ] Crossings are perpendicular, with the halo on the upper wire
 - [ ] `check-wire-lanes.py` prints `ok` for every wiring SVG you touched
