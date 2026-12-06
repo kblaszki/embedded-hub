@@ -6,7 +6,7 @@ The model is a lower deck (four TT motors and the L298N), an upper deck (Uno, 4�
 
 ## Coordinate frame
 
-X is left–right, Y is forward, Z is up. Z = 0 is the floor. The origin is the centre of the decks. Shafts point outward. Wire tabs point away from the centre, front pair forward and rear pair backward, and the leads are dressed inward to the bridge screws. `OUT1`/`OUT2` face the left pair, `OUT3`/`OUT4` the right pair.
+X is left–right, Y is forward, Z is up. Z = 0 is the floor. The origin is the centre of the decks. Each TT gearbox has a shaft on both faces: the tire is on the outer end, and the slotted disc (`encoder-disc-tt`) is on the inner end. Wire tabs point away from the centre, front pair forward and rear pair backward, and the leads are dressed inward to the bridge screws. `OUT1`/`OUT2` face the left pair, `OUT3`/`OUT4` the right pair.
 
 OpenSCAD is not installed here. Export needs a local install:
 
@@ -47,7 +47,7 @@ Hole positions that are already fixed from the Uno R3 board file (lower-left of 
 
 ## What each part does
 
-- **lower** — 4 mm deck. A cradle at each corner holds the yellow TT gearbox: the motor drops in from above, the shaft clears the outer face, and two M3 screws come from the inboard side. The nut pockets are square chutes: the upper nut drops in from the top of the cheek, the lower nut slides in from the shaft end. The nut can turn in the chute until the screw bites. The L298N sits on 6 mm bosses, heatsink up, screw terminals open. A front tab takes the hanger.
+- **lower** — 4 mm deck. A cradle at each corner holds the yellow TT gearbox. The motor drops in from above. The outer shaft is clear for the tire. The inner shaft passes through a round window in the cheek, sized for the slotted disc (`encoder_d`, default 25.75 mm) plus `encoder_clear` of radial air. The two M3 screws sit beside that window, on the can side of the shaft, and come from the inboard side. The nut pockets are square chutes: the upper nut drops in from the top of the cheek, the lower nut slides in from the shaft end. The nut can turn in the chute until the screw bites. The L298N sits on 6 mm bosses, heatsink up, screw terminals open. A front tab takes the hanger.
 - **upper** — same outline, high enough that the bridge heatsink is in open air (`deck_gap`, default 38 mm). A window over the bridge leaves the screws reachable. Uno mounting bosses use the real R3 holes; USB points backward and hangs off the rear edge. The 4×AA holder is strapped on the rear right, switch reachable from behind. SG90 ears screw down at the front, body through a slot, shaft up, sweep left open.
 - **standoff** — tube for the gap between the decks. Press an M3 nut into each end. One M3×10 from above, one from below.
 - **hanger** — prints flat. Bolt it to the front tab so it hangs ahead of the decks. Three pairs of vertical slots set the line-sensor height. The modules need to sit a few millimetres above the floor; slide them and tighten.
@@ -76,9 +76,12 @@ Ground clearance of the deck is `wheel_d / 2 - tt_shaft_above_bottom - plate_t` 
 | `tt_gearbox_len` | 37 mm | gearbox only, can is extra |
 | `tt_shaft_from_joint` | 25.8 mm | can joint to the shaft |
 | `tt_hole_pitch` | 17.6 mm | the two M3 holes through the gearbox |
+| `encoder_d` | 25.75 mm | slotted disc on the inner shaft. Measure yours |
+| `encoder_t` | 3.5 mm | disc thickness, taken at the thick end of the usual range |
+| `shaft_stickout` | 10 mm | inner shaft past the gearbox face |
 | `l298_pitch` | 37 mm | red module, often 37 or 37.5 |
 | `sg90_pitch` | 27.2 mm | ear centres |
 | `hcsr04_pitch` | 41 mm | the two holes on the 45 × 20 mm board |
 | `deck_gap` | 38 mm | air above the L298N heatsink |
 
-The motor this cradle fits is the usual yellow TT: the D-shaft leaves the side face of the gearbox, and the can with the two tabs is perpendicular to that shaft. A straight cylindrical motor whose shaft is on the body axis will not sit in these cheeks.
+The motor this cradle fits is the usual yellow TT. A D-shaft leaves both side faces of the gearbox: the tire on the outer face, the slotted disc on the inner face. The can with the two tabs is perpendicular to that shaft. A straight cylindrical motor whose shaft is on the body axis will not sit in these cheeks.

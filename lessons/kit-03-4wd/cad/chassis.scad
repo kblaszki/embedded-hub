@@ -30,6 +30,12 @@ tt_hole_from_shaft = 20.8;    // shaft centre to the M3 pair, toward the tabs
 tt_hole_pitch = 17.6;         // vertical, one hole above the other
 tt_gap = 0.4;                 // cheek-to-body air, closed by the proud nut
 cheek_t = 7;
+// The gearbox shaft exits both faces. The tire is on the outer end.
+// The inner end carries the slotted disc (encoder-disc-tt).
+encoder_d = 25.75;
+encoder_t = 3.5;
+encoder_clear = 3;            // radial air around the disc
+shaft_stickout = 10;
 
 /* [Bridge, servo, sonar] */
 l298_pitch = 37;
@@ -141,6 +147,12 @@ module cradle_voids(sx, sy) {
     box_motor(sx, sy,
         [face - 0.2, y0 - 0.8, -tt_hole_pitch / 2 - 3.6],
         [face + 2.0, hy + 3.6, -tt_hole_pitch / 2 + 3.6]);
+    // Window for the inner shaft and the encoder disc. The tire stays
+    // on the outer shaft, so this cut runs inboard from the inner face.
+    translate([wx(sx, tt_thick / 2 - 0.4), wy(sy, 0), shaft_z])
+        rotate([0, sx > 0 ? -90 : 90, 0])
+            cylinder(h = shaft_stickout + encoder_t + 4,
+                d = encoder_d + 2 * encoder_clear, $fn = 48);
 }
 
 module l298_bosses() {
@@ -338,6 +350,12 @@ module ghosts() {
         %translate([sx * (track / 2 + tt_thick / 2 + 14), sy * wheelbase / 2, shaft_z])
             rotate([0, 90, 0])
                 cylinder(h = 26, d = wheel_d, center = true, $fn = 48);
+        %translate([wx(sx, tt_thick / 2 + shaft_stickout / 2), wy(sy, 0), shaft_z])
+            rotate([0, 90, 0])
+                cylinder(h = shaft_stickout, d = 5.5, center = true, $fn = 16);
+        %translate([wx(sx, tt_thick / 2 + encoder_t / 2 + 0.8), wy(sy, 0), shaft_z])
+            rotate([0, 90, 0])
+                cylinder(h = encoder_t, d = encoder_d, center = true, $fn = 40);
     }
     %translate([0, l298_y, plate_top + boss_h + 1])
         cube([l298_board, l298_board, 2], center = true);
