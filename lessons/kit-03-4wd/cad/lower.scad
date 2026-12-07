@@ -14,8 +14,9 @@ module lower() {
         for (sx = [-1, 1], sy = [-1, 1]) {
             translate([sx * (plate_w / 2 - mount_bite / 2 + 0.5), sy * wheelbase / 2, plate_t / 2])
                 cube([mount_bite + 1, mount_l, plate_t + 2], center = true);
-            // Other side of the motor: a closed 12.5 x 3.6 mm hole, 19 mm inboard.
-            translate([sx * (plate_w / 2 - mount_span), sy * wheelbase / 2, plate_t / 2])
+            // Other side of the motor: a closed 12.5 x 3.6 mm hole.
+            // 19 mm of plate stays between this hole and the inner face of the notch.
+            translate([sx * (plate_w / 2 - mount_inner), sy * wheelbase / 2, plate_t / 2])
                 cube([mount_w, mount_l, plate_t + 2], center = true);
         }
         for (sx = [-1, 1], sy = [-1, 1])
