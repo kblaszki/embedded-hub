@@ -1,4 +1,4 @@
-// Lower deck. Flat plate: four edge notches for the motor brackets, bridge holes, posts, a short front lip.
+// Lower deck. Flat plate: motor-bracket feet, encoder windows, bridge holes, posts, lips.
 include <params.scad>
 use <shapes.scad>
 
@@ -18,6 +18,9 @@ module lower() {
             // 19 mm of plate stays between this hole and the inner face of the notch.
             translate([sx * (plate_w / 2 - mount_inner), sy * wheelbase / 2, plate_t / 2])
                 cube([mount_w, mount_l, plate_t + 2], center = true);
+            // Disc on the inner shaft. The window is inboard of that foot.
+            translate([sx * encoder_x, sy * wheelbase / 2, plate_t / 2])
+                hole_z(encoder_win, plate_t + 2);
         }
         for (sx = [-1, 1], sy = [-1, 1])
             translate([sx * l298_pitch / 2, l298_y + sy * l298_pitch / 2, plate_t / 2])
@@ -30,6 +33,10 @@ module lower() {
         for (x = [-hanger_hole_x, hanger_hole_x])
             translate([x, plate_l / 2 - 2, plate_t + 6])
                 rotate([-90, 0, 0]) hole_z(m3, 12);
+        // Rear HC-SR04 bar bolts here. The module itself is on rear-sonar.scad.
+        for (x = [-rear_sonar_x, rear_sonar_x])
+            translate([x, rear_sonar_y, plate_t / 2])
+                hole_z(m3, plate_t + 2);
     }
 }
 

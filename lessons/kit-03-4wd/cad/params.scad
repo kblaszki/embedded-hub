@@ -52,4 +52,13 @@ hanger_bottom_z = 3;
 line_span = 28;
 line_hole = 6;
 
-encoder_d = 25.75; // ghost only: disc on the inner shaft
+encoder_d = 25.75;   // slotted disc on the inner shaft
+encoder_win = encoder_d + 2; // through hole, 1 mm clearance all round
+encoder_web = 2;             // plate left between the window and the inner foot
+// Centre of the window, inboard of the inner foot.
+encoder_x = plate_w / 2 - mount_inner - mount_w / 2 - encoder_web - encoder_win / 2;
+
+// Rear HC-SR04. Two M3 holes in the lower plate; the bar carries the module.
+rear_sonar_x = hanger_hole_x;       // ±28, same bolt span as the front lip
+rear_sonar_y = -plate_l / 2 + 8;    // -87, in from the rear edge
+rear_sonar_pitch = 18;              // bolt line to the module holes, on the bar
