@@ -49,10 +49,14 @@
 <path d="M487.75,575.00 H502.25 M495.00,567.75 V582.25" fill="none" stroke="#5c6770" stroke-width="0.6"/>
 <circle cx="495.00" cy="145.00" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <path d="M487.75,145.00 H502.25 M495.00,137.75 V152.25" fill="none" stroke="#5c6770" stroke-width="0.6"/>
-<circle cx="345.69" cy="210.00" r="34.69" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<circle cx="434.31" cy="210.00" r="34.69" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<circle cx="345.69" cy="510.00" r="34.69" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<circle cx="434.31" cy="510.00" r="34.69" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
+<rect x="310.00" y="185.00" width="17.50" height="50.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
+<rect x="452.50" y="185.00" width="17.50" height="50.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
+<rect x="310.00" y="485.00" width="17.50" height="50.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
+<rect x="452.50" y="485.00" width="17.50" height="50.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
+<path d="M470.00,185.00 V164.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<path d="M535.00,185.00 V164.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<path d="M470.00,168.00 H535.00" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
+<text x="502.50" y="164.00" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">26</text>
 <circle cx="320.00" cy="577.50" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <circle cx="460.00" cy="577.50" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <rect x="370.00" y="340.00" width="40.00" height="40.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
@@ -228,9 +232,9 @@
 <text x="640" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">dia 3.4, 6 above the plate</text>
 <rect x="44" y="982" width="820" height="20" fill="#ffffff"/>
 <text x="48" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">Encoder window</text>
-<text x="250" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 17.7</text>
+<text x="250" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28.5</text>
 <text x="470" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 60</text>
-<text x="640" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">dia 27.8, 4 off</text>
+<text x="640" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">7 x 20, 4 off</text>
 <rect x="44" y="1002" width="820" height="20" fill="#f4f6f8"/>
 <text x="48" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">Rear sonar</text>
 <text x="250" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28</text>
@@ -239,5 +243,5 @@
 <text x="48" y="1042" fill="#5c6770" font-family="sans-serif" font-size="11">+X to the right, +Y toward FRONT. The left side and the rear repeat the right-hand and front-hand figures.</text>
 <text x="48" y="1060" fill="#5c6770" font-family="sans-serif" font-size="11">Clear gap between the facing edges of the front and rear feet: 77.5. The feet sit 15 mm toward the centre from the axle. Side edge to a post: 16. End to a post: 9. End to an axle: 35.</text>
 <text x="48" y="1078" fill="#5c6770" font-family="sans-serif" font-size="11">Plate 116 x 190 x 4, corners R4. The outer foot is centred on the side edge, so 1.8 of its 3.6 width is in the plate.</text>
-<text x="48" y="1096" fill="#5c6770" font-family="sans-serif" font-size="11">Encoder windows use the catalog disc, 25.75 mm, plus 1 mm clearance. Shift them when the real shaft is measured.</text>
+<text x="48" y="1096" fill="#5c6770" font-family="sans-serif" font-size="11">Encoder slots are 7 mm across and 20 mm along, centred on the axle. The outer face is 26 mm from the side edge, so 1.6 mm of plate stays before the inner foot.</text>
 </svg>

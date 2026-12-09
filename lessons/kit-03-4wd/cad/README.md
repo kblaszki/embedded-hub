@@ -45,7 +45,7 @@ Each bracket has two feet, 12.5 mm along the side and 3.6 mm wide. The outer foo
 
 `mount_l`, `mount_w`, `mount_bite`, and `mount_span` in `params.scad` are those sizes. `mount_bite` is half of `mount_w`. `mount_span` is that 19 mm clear gap. `mount_inner` is the side edge to the centre of the inner foot, 22.6 mm.
 
-Each inner shaft has a through window, dia 27.8 mm, centred at ±17.7 mm and ±60 mm. That is the catalog disc (25.75 mm) plus 1 mm clearance, placed 2 mm inboard of the inner foot. Move `encoder_x` when the real shaft is measured.
+Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, centred on the axle at ±60 mm. The outer face is 26 mm from the side edge (`encoder_from_edge`). 25 mm would leave 0.6 mm of plate before the inner foot.
 
 ## Other holes
 

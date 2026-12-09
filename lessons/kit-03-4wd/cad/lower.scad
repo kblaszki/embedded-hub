@@ -20,9 +20,9 @@ module lower() {
             // 19 mm of plate stays between this hole and the inner face of the notch.
             translate([sx * (plate_w / 2 - mount_inner), mount_y, plate_t / 2])
                 cube([mount_w, mount_l, plate_t + 2], center = true);
-            // Disc on the inner shaft. The window is inboard of that foot.
+            // Disc on the inner shaft. A 7 x 20 mm slot, centred on the axle.
             translate([sx * encoder_x, sy * wheelbase / 2, plate_t / 2])
-                hole_z(encoder_win, plate_t + 2);
+                cube([encoder_w, encoder_l, plate_t + 2], center = true);
         }
         for (sx = [-1, 1], sy = [-1, 1])
             translate([sx * l298_pitch / 2, l298_y + sy * l298_pitch / 2, plate_t / 2])
