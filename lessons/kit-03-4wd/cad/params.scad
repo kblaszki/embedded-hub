@@ -17,6 +17,7 @@ mount_w = 3.6;
 mount_bite = mount_w / 2; // 1.8 mm in from the outside edge
 mount_span = 19;           // clear gap between the facing edges of the two feet
 mount_inner = mount_bite + mount_span + mount_w / 2; // side edge to centre of the inner foot, 22.6
+mount_off = 15; // feet sit this far toward the centre of the car from the axle
 
 l298_pitch = 37;
 l298_y = 0;

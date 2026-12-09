@@ -41,7 +41,7 @@ Print four standoffs. Do not commit the STL files.
 
 The motors screw to the brackets you already have. The lower plate only has a notch for each foot.
 
-Each bracket has two feet, 12.5 mm along the side and 3.6 mm wide. The outer foot sits on the edge of the plate, so only half its width, 1.8 mm, is cut into the plate and the notch stays open outward. The inner foot, on the other side of the motor, is a closed 12.5 × 3.6 mm hole. 19 mm of plate stays between the inner face of that notch and the outer face of the closed hole. Left and right, at each axle. The gauge has the same pair on its right edge.
+Each bracket has two feet, 12.5 mm along the side and 3.6 mm wide. The outer foot sits on the edge of the plate, so only half its width, 1.8 mm, is cut into the plate and the notch stays open outward. The inner foot, on the other side of the motor, is a closed 12.5 × 3.6 mm hole. 19 mm of plate stays between the inner face of that notch and the outer face of the closed hole. Left and right. The feet are not on the axle: `mount_off` (15 mm) puts them toward the centre of the car, so the shaft stays at ±60 mm. The gauge has the same pair on its right edge.
 
 `mount_l`, `mount_w`, `mount_bite`, and `mount_span` in `params.scad` are those sizes. `mount_bite` is half of `mount_w`. `mount_span` is that 19 mm clear gap. `mount_inner` is the side edge to the centre of the inner foot, 22.6 mm.
 

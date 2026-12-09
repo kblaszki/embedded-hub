@@ -12,11 +12,13 @@ module lower() {
         // 12.5 mm along the side. The 3.6 mm width is centred on the outer
         // edge, so the plate loses 1.8 mm and the notch stays open outward.
         for (sx = [-1, 1], sy = [-1, 1]) {
-            translate([sx * (plate_w / 2 - mount_bite / 2 + 0.5), sy * wheelbase / 2, plate_t / 2])
+            // The bracket feet are not on the axle. They sit mount_off toward the centre.
+            mount_y = sy * (wheelbase / 2 - mount_off);
+            translate([sx * (plate_w / 2 - mount_bite / 2 + 0.5), mount_y, plate_t / 2])
                 cube([mount_bite + 1, mount_l, plate_t + 2], center = true);
             // Other side of the motor: a closed 12.5 x 3.6 mm hole.
             // 19 mm of plate stays between this hole and the inner face of the notch.
-            translate([sx * (plate_w / 2 - mount_inner), sy * wheelbase / 2, plate_t / 2])
+            translate([sx * (plate_w / 2 - mount_inner), mount_y, plate_t / 2])
                 cube([mount_w, mount_l, plate_t + 2], center = true);
             // Disc on the inner shaft. The window is inboard of that foot.
             translate([sx * encoder_x, sy * wheelbase / 2, plate_t / 2])
