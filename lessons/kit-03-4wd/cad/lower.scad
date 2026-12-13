@@ -32,6 +32,10 @@ module lower() {
         for (sx = [-1, 1], sy = [-1, 1])
             translate([sx * l298_pitch / 2, l298_y + sy * l298_pitch / 2, plate_t / 2])
                 hole_z(m3, plate_t + 2);
+        // 8 x 4 mm, one each side of the module, 1 mm clear of a 43 mm board.
+        for (sx = [-1, 1])
+            translate([sx * l298_slot_x, l298_y, plate_t / 2])
+                cube([l298_slot_w, l298_slot_l, plate_t + 2], center = true);
         for (s = standoff_xy)
             translate([s[0], s[1], plate_t / 2])
                 hole_z(m3, plate_t + 2);

@@ -21,6 +21,11 @@ mount_off = 21; // feet sit this far toward the centre of the car from the axle
 
 l298_pitch = 37;
 l298_y = 0;
+l298_board = 43; // module outline, centred on the hole square
+l298_gap = 1;    // clear air between the board edge and the side slots
+l298_slot_l = 8; // along the board edge
+l298_slot_w = 4; // away from the board
+l298_slot_x = l298_board / 2 + l298_gap + l298_slot_w / 2;
 
 m3 = 3.4;
 m2 = 2.2;

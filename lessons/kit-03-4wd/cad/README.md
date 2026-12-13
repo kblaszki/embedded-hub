@@ -49,7 +49,7 @@ Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, 
 
 ## Other holes
 
-- L298N: four holes on a 37 mm square. Change `l298_pitch` if a screw misses (37 or 37.5 are both common).
+- L298N: four holes on a 37 mm square. Change `l298_pitch` if a screw misses (37 or 37.5 are both common). Two 4 × 8 mm slots sit one each side of the module, 8 mm along the board and 4 mm away from it, 1 mm clear of a 43 mm board (`l298_board`).
 - Uno: the four R3 holes, which are not a rectangle. Nylon screws, so a steel screw does not short the ground ring.
 - Posts: M3 through both plates. `deck_gap` (default 38 mm) is the air between them, so the bridge heatsink stays open. The upper window is there so the bridge screws can still be turned.
 - Line sensors: three pairs of slots on the hanger, about 4–18 mm above the floor once the plate sits at `ride` (default 17 mm).
