@@ -4,8 +4,8 @@ plate_w = 116;
 plate_l = 190;
 plate_t = 4;
 corner_r = 4;
-// Lower deck only. Each end grows by end_ext, and that added band is end_widen
-// wider than the middle (half of that on each side). The upper deck is unchanged.
+// Both decks. Each end grows by end_ext, and that added band is end_widen
+// wider than the middle (half of that on each side).
 end_ext = 30;
 end_widen = 50;
 deck_gap = 38;   // clear air between the two plates
@@ -34,6 +34,16 @@ l298_gap = 1;    // clear air between the board edge and the side slots
 l298_slot_l = 8; // along the board edge
 l298_slot_w = 4; // away from the board
 l298_slot_x = l298_board / 2 + l298_gap + l298_slot_w / 2;
+l298_t = 1.6;
+l298_sink = [16, 24, 22]; // heatsink on the preview, x by y by height
+
+// Preview only, in assembly.scad. A typical yellow TT body, not a measured sample.
+// tt_x fits in the 19 mm post gap. The axle is tt_nose in from the outer end.
+tt_x = 18;
+tt_y = 64;
+tt_z = 22;
+tt_nose = 12;
+tt_shaft_d = 5.5;
 
 m3 = 3.4;
 m2 = 2.2;

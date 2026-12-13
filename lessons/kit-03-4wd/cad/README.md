@@ -14,7 +14,7 @@ Each file is one printed part. `assembly.scad` only stacks them for a preview.
 | `sonar.scad` | HC-SR04 strap for the servo horn |
 | `rear-sonar.scad` | HC-SR04 bar. Not mounted yet; the lower deck has no rear bolts |
 | `gauge.scad` | Small test plate. Print this before the decks |
-| `assembly.scad` | All of the above, in place. Not for export |
+| `assembly.scad` | All of the above, in place, plus ghost TT motors and the L298N. Not for export |
 | `params.scad` | Every size, shared |
 
 OpenSCAD is not installed here. Export needs a local install:
@@ -54,4 +54,4 @@ Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, 
 - Side ears: the lower plate sticks out 25 mm past each side edge, 35 mm along the car, centred midway between the axles. Same 4 mm thickness as the deck. The upper deck has no ears.
 - Battery holder: it does not fit on the lower plate between the motors and the bridge. The strap slots on the upper deck are the pocket. A tray waits until the holder is measured.
 
-`ride` is the plate height in the preview. The plates themselves are flat.
+`ride` is the plate height in the preview. The plates themselves are flat. The preview also draws four TT gearboxes in the post gaps and the L298N on its holes. `tt_x`, `tt_y`, `tt_z`, and `tt_nose` are a typical yellow body, and the heatsink size is `l298_sink`. None of that is printed.
