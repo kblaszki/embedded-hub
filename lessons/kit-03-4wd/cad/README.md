@@ -39,7 +39,7 @@ Print four standoffs. Do not commit the STL files.
 
 ## Motor posts
 
-Each motor has two posts on the top of the lower plate, 12.5 mm along the car, standing 23 mm above the plate. The inner post is 3.6 mm thick. The outer post is 2.5 mm thick and stands 0.5 mm past the side edge, so 2 mm of it stays on the plate. The clear gap between the facing faces is 20.6 mm, and the motor sits in that gap. The posts are not on the axle: `mount_off` (21 mm) puts them toward the centre of the car, so the shaft stays at ±60 mm.
+Each motor has two posts on the top of the lower plate, 12.5 mm along the car, standing 23 mm above the plate. The inner post is 3.6 mm thick. The outer post is 2.5 mm thick and stands 0.5 mm past the side edge, so 2 mm of it stays on the plate. The clear gap between the facing faces is 19 mm, and the motor sits in that gap. The posts are not on the axle: `mount_off` (21 mm) puts them toward the centre of the car, so the shaft stays at ±60 mm.
 
 Two M3 holes, dia 3.2 mm, go through each post across the car. Their centres are 2.5 mm and 19.5 mm above the plate.
 

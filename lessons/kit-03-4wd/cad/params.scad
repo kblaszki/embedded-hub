@@ -12,7 +12,7 @@ wheel_d = 65;
 
 // Motor post. Two per motor, 12.5 mm along the car, 23 mm above the plate.
 // The inner post is 3.6 mm thick. The outer one is 2.5 mm thick and stands 0.5 mm past the side edge.
-// mount_span is the gap that belonged to the old 3.6 mm outer post. With the thinner post it is 20.6 mm.
+// mount_span is the clear gap between the facing faces of one pair.
 mount_l = 12.5;
 mount_t = 3.6;
 mount_outer_t = 2.5;
