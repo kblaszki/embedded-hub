@@ -6,13 +6,13 @@ Each file is one printed part. `assembly.scad` only stacks them for a preview.
 
 | File | What it is |
 | --- | --- |
-| `lower.scad` | Lower deck. Bracket feet, four encoder windows, L298N holes, two side ears, posts, a cable hole, a front lip, two rear sonar bolts |
+| `lower.scad` | Lower deck. Bracket feet, four encoder windows, L298N holes, two side ears, posts, a cable hole. Both ends are the same |
 | `lower-plate.svg` | Dimensioned drawing of that deck: top view, front view, one station enlarged |
 | `upper.scad` | Upper deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
 | `standoff.scad` | One post. Print four. An M3 nut presses into each end |
-| `hanger.scad` | Line-sensor bar. Prints flat, bolts to the front lip. Slots set the height |
+| `hanger.scad` | Line-sensor bar. Prints flat. Not mounted yet; the lower deck has no lip |
 | `sonar.scad` | HC-SR04 strap for the servo horn |
-| `rear-sonar.scad` | HC-SR04 bar for the rear. Bolts under the lower plate |
+| `rear-sonar.scad` | HC-SR04 bar. Not mounted yet; the lower deck has no rear bolts |
 | `gauge.scad` | Small test plate. Print this before the decks |
 | `assembly.scad` | All of the above, in place. Not for export |
 | `params.scad` | Every size, shared |
@@ -52,9 +52,8 @@ Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, 
 - L298N: four holes on a 37 mm square. Change `l298_pitch` if a screw misses (37 or 37.5 are both common). Two 4 × 8 mm slots sit one each side of the module, 8 mm along the board and 4 mm away from it, 1 mm clear of a 43 mm board (`l298_board`).
 - Uno: the four R3 holes, which are not a rectangle. Nylon screws, so a steel screw does not short the ground ring.
 - Posts: M3 through both plates. `deck_gap` (default 38 mm) is the air between them, so the bridge heatsink stays open. The upper window is there so the bridge screws can still be turned.
-- Line sensors: three pairs of slots on the hanger, about 4–18 mm above the floor once the plate sits at `ride` (default 17 mm).
-- Rear sonar: two M3 holes at ±28 mm, 8 mm in from the rear edge. `rear-sonar.scad` bolts there and holds an HC-SR04 looking back, 41 mm between its holes.
+- Ends: the lower deck is the same at the front and the rear. The lip, the hanger, and the rear sonar bolts are off the plate for now. `hanger.scad` and `rear-sonar.scad` are still in the folder.
 - Side ears: the plate itself sticks out 25 mm past each side edge, 35 mm along the car, centred midway between the axles. Same 4 mm thickness as the deck.
 - Battery holder: it does not fit on the lower plate between the motors and the bridge. The strap slots on the upper deck are the pocket. A tray waits until the holder is measured.
 
-`ride` is only used by the hanger length and the preview. The plates themselves are flat.
+`ride` is the plate height in the preview. The plates themselves are flat.

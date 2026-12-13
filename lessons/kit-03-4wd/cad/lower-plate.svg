@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1160" role="img">
 <title>Lower deck, dimensioned</title>
-<desc>Top view, enlarged motor-bracket station, and front view of the lip. All numbers are millimetres and match params.scad and lower.scad.</desc>
+<desc>Top view and an enlarged motor-bracket station. All numbers are millimetres and match params.scad and lower.scad.</desc>
 <rect width="1480" height="1160" fill="#f4f6f8"/>
 <defs>
   <marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
@@ -16,7 +16,6 @@
 <rect x="245.00" y="122.50" width="290.00" height="475.00" rx="10.00" fill="#eceae6" stroke="#3f3f46" stroke-width="1.5"/>
 <path d="M245.00,316.25 H182.50 V403.75 H245.00" fill="#eceae6" stroke="#3f3f46" stroke-width="1.5"/>
 <path d="M535.00,316.25 H597.50 V403.75 H535.00" fill="#eceae6" stroke="#3f3f46" stroke-width="1.5"/>
-<rect x="275.00" y="122.50" width="230.00" height="10.00" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.1"/>
 <g fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="8 3 1.5 3">
   <path d="M390.00,129.50 V276.00"/>
   <path d="M390.00,304.00 V593.50"/>
@@ -60,8 +59,6 @@
 <path d="M535.00,185.00 V164.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
 <path d="M470.00,168.00 H535.00" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
 <text x="502.50" y="164.00" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">26</text>
-<circle cx="320.00" cy="577.50" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<circle cx="460.00" cy="577.50" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <rect x="370.00" y="340.00" width="40.00" height="40.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <rect x="323.75" y="350.00" width="10.00" height="20.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <rect x="446.25" y="350.00" width="10.00" height="20.00" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
@@ -93,7 +90,7 @@
 <text x="161.00" y="546.50" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 161.00 542.50)">26</text>
 <path d="M173.00,575.00 V597.50" fill="none" stroke="#1d4f91" stroke-width="1"/>
 <text x="165.00" y="590.25" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">9</text>
-<text x="186" y="628" fill="#5c6770" font-family="sans-serif" font-size="11">from the front edge</text>
+<text x="186" y="628" fill="#5c6770" font-family="sans-serif" font-size="11">from either end</text>
 <path d="M343.75,293.75 H436.25" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
 <text x="390.00" y="287.75" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">37</text>
 <path d="M343.75,308.75 L343.75,289.75" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
@@ -173,35 +170,6 @@
 <path d="M1241.40,371.25 L1241.40,403.25" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
 <text x="1079.9" y="427.2" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11">clear gap between the facing edges</text>
 <text x="830.0" y="526.0" fill="#1d4f91" font-family="sans-serif" font-size="11">Dashed: the whole 3.6 foot. Half of it is off the plate, so the notch is 1.8 deep and open outward.</text>
-<text x="1046" y="568" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15" font-weight="700">Front view</text>
-<text x="1046" y="586" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="12">Looking at the lip. These holes do not show on the top view.</text>
-<rect x="860.0" y="687.2" width="371.2" height="12.8" fill="#eceae6" stroke="#3f3f46" stroke-width="1.3"/>
-<rect x="898.4" y="648.8" width="294.4" height="38.4" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.2"/>
-<circle cx="956.0" cy="668.0" r="5.44" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<path d="M946.6,668.0 H965.4 M956.0,658.6 V677.4" fill="none" stroke="#5c6770" stroke-width="0.6"/>
-<circle cx="1135.2" cy="668.0" r="5.44" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
-<path d="M1125.8,668.0 H1144.6 M1135.2,658.6 V677.4" fill="none" stroke="#5c6770" stroke-width="0.6"/>
-<path d="M898.40,632.80 H1192.80" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
-<text x="1045.60" y="626.80" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">92</text>
-<path d="M898.40,648.80 L898.40,628.80" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M1192.80,648.80 L1192.80,628.80" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M956.00,720.00 H1135.20" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
-<text x="1045.60" y="736.00" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">56</text>
-<path d="M956.00,668.00 L956.00,726.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M1135.20,668.00 L1135.20,726.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<text x="1046" y="676" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="12">dia 3.4</text>
-<path d="M1208.80,648.80 V687.20" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
-<text x="1222.80" y="672.00" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 1222.80 668.00)">12</text>
-<path d="M1192.80,648.80 L1214.80,648.80" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M1192.80,687.20 L1214.80,687.20" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M838.00,668.00 V687.20" fill="none" stroke="#1d4f91" stroke-width="1"/>
-<text x="824.00" y="681.60" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 824.00 677.60)">6</text>
-<path d="M948.00,668.00 L832.00,668.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M860.00,687.20 L832.00,687.20" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M1253.20,687.20 V700.00" fill="none" stroke="#1d4f91" stroke-width="1"/>
-<text x="1267.20" y="697.60" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 1267.20 693.60)">4</text>
-<path d="M1231.20,687.20 L1259.20,687.20" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M1231.20,700.00 L1259.20,700.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
 <text x="48" y="820" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Coordinates, from the centre of the top view</text>
 <rect x="44" y="822" width="820" height="20" fill="#e7eef6"/>
 <text x="48" y="836" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700">Feature</text>
@@ -234,37 +202,22 @@
 <text x="470" y="936" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 86</text>
 <text x="640" y="936" fill="#1c2430" font-family="sans-serif" font-size="12">dia 3.4</text>
 <rect x="44" y="942" width="820" height="20" fill="#ffffff"/>
-<text x="48" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">Front lip</text>
-<text x="250" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">-46 to 46</text>
-<text x="470" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">91 to 95</text>
-<text x="640" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">4 along Y, 12 tall</text>
+<text x="48" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">Encoder window</text>
+<text x="250" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28.5</text>
+<text x="470" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 60</text>
+<text x="640" y="956" fill="#1c2430" font-family="sans-serif" font-size="12">7 x 20, 4 off</text>
 <rect x="44" y="962" width="820" height="20" fill="#f4f6f8"/>
-<text x="48" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">Lip hole</text>
-<text x="250" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28</text>
-<text x="470" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">93</text>
-<text x="640" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">dia 3.4, 6 above the plate</text>
+<text x="48" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">Side ear</text>
+<text x="250" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 70.5</text>
+<text x="470" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">0</text>
+<text x="640" y="976" fill="#1c2430" font-family="sans-serif" font-size="12">25 out x 35, 2 off</text>
 <rect x="44" y="982" width="820" height="20" fill="#ffffff"/>
-<text x="48" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">Encoder window</text>
-<text x="250" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28.5</text>
-<text x="470" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 60</text>
-<text x="640" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">7 x 20, 4 off</text>
-<rect x="44" y="1002" width="820" height="20" fill="#f4f6f8"/>
-<text x="48" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">Rear sonar</text>
-<text x="250" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 28</text>
-<text x="470" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">-87</text>
-<text x="640" y="1016" fill="#1c2430" font-family="sans-serif" font-size="12">dia 3.4, bar bolts here</text>
-<rect x="44" y="1022" width="820" height="20" fill="#ffffff"/>
-<text x="48" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">Side ear</text>
-<text x="250" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 70.5</text>
-<text x="470" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">0</text>
-<text x="640" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">25 out x 35, 2 off</text>
-<rect x="44" y="1042" width="820" height="20" fill="#f4f6f8"/>
-<text x="48" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">L298N side slot</text>
-<text x="250" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 24.5</text>
-<text x="470" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">0</text>
-<text x="640" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">4 x 8, 1 mm off the board</text>
-<text x="48" y="1082" fill="#5c6770" font-family="sans-serif" font-size="11">+X to the right, +Y toward FRONT. The left side and the rear repeat the right-hand and front-hand figures.</text>
-<text x="48" y="1100" fill="#5c6770" font-family="sans-serif" font-size="11">Clear gap between the facing edges of the front and rear feet: 65.5. The feet sit 21 mm toward the centre from the axle. Side edge to a post: 16. End to a post: 9. End to an axle: 35.</text>
-<text x="48" y="1118" fill="#5c6770" font-family="sans-serif" font-size="11">Plate 116 x 190 x 4, corners R4. The outer foot is centred on the side edge, so 1.8 of its 3.6 width is in the plate.</text>
-<text x="48" y="1136" fill="#5c6770" font-family="sans-serif" font-size="11">Encoder slots are 7 mm across and 20 mm along, centred on the axle. The outer face is 26 mm from the side edge, so 1.6 mm of plate stays before the inner foot.</text>
+<text x="48" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">L298N side slot</text>
+<text x="250" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 24.5</text>
+<text x="470" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">0</text>
+<text x="640" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">4 x 8, 1 mm off the board</text>
+<text x="48" y="1022" fill="#5c6770" font-family="sans-serif" font-size="11">+X to the right, +Y toward FRONT. Both ends of the plate match, and the left repeats the right.</text>
+<text x="48" y="1040" fill="#5c6770" font-family="sans-serif" font-size="11">Clear gap between the facing edges of the front and rear feet: 65.5. The feet sit 21 mm toward the centre from the axle. Side edge to a post: 16. End to a post: 9. End to an axle: 35.</text>
+<text x="48" y="1058" fill="#5c6770" font-family="sans-serif" font-size="11">Plate 116 x 190 x 4, corners R4. The outer foot is centred on the side edge, so 1.8 of its 3.6 width is in the plate.</text>
+<text x="48" y="1076" fill="#5c6770" font-family="sans-serif" font-size="11">Encoder slots are 7 mm across and 20 mm along, centred on the axle. The outer face is 26 mm from the side edge, so 1.6 mm of plate stays before the inner foot.</text>
 </svg>

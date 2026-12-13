@@ -1,4 +1,4 @@
-// Lower deck. Flat plate: motor-bracket feet, encoder windows, bridge holes, posts, lips.
+// Lower deck. Flat plate, the same at both ends.
 include <params.scad>
 use <shapes.scad>
 
@@ -6,8 +6,6 @@ module lower() {
     difference() {
         union() {
             plate(plate_w, plate_l, plate_t, corner_r);
-            translate([-46, plate_l / 2 - 4, plate_t])
-                cube([92, 4, 12]);
             // 25 mm out past the side edge, 35 mm along the car, centred between the axles.
             // The extra 0.2 mm overlaps the plate so the ear joins it.
             for (sx = [-1, 1])
@@ -41,13 +39,6 @@ module lower() {
                 hole_z(m3, plate_t + 2);
         translate([0, l298_y, plate_t / 2])
             cube([16, 16, plate_t + 2], center = true);
-        for (x = [-hanger_hole_x, hanger_hole_x])
-            translate([x, plate_l / 2 - 2, plate_t + 6])
-                rotate([-90, 0, 0]) hole_z(m3, 12);
-        // Rear HC-SR04 bar bolts here. The module itself is on rear-sonar.scad.
-        for (x = [-rear_sonar_x, rear_sonar_x])
-            translate([x, rear_sonar_y, plate_t / 2])
-                hole_z(m3, plate_t + 2);
     }
 }
 
