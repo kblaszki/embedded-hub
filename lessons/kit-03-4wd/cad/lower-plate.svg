@@ -159,7 +159,7 @@
 <path d="M900,163 H962.5" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
 <text x="890" y="269" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">2.5</text>
 <text x="890" y="167" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">19.5</text>
-<text x="1000" y="330" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11">12.5 along the car. Inner posts are 3.6 thick, outer posts are 2.5 thick and stand 0.5 mm past the edge. Holes dia 3.2.</text>
+<text x="1000" y="330" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11">12.5 along the car. Inner posts are 3.6 thick, outer posts are 2.5 thick and stand 0.5 mm past the edge from the bottom of the plate. Holes dia 3.2.</text>
 <text x="48" y="940" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Coordinates, from the centre of the top view</text>
 <rect x="44" y="942" width="820" height="20" fill="#e7eef6"/>
 <text x="48" y="956" fill="#1c2430" font-family="sans-serif" font-size="12" font-weight="700">Feature</text>
@@ -185,7 +185,7 @@
 <text x="48" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">Outer motor post</text>
 <text x="250" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 57.25</text>
 <text x="470" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 39</text>
-<text x="640" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">2.5 x 12.5, 0.5 past the edge</text>
+<text x="640" y="1036" fill="#1c2430" font-family="sans-serif" font-size="12">2.5 x 12.5, 0.5 past the edge from the bottom</text>
 <rect x="44" y="1042" width="820" height="20" fill="#f4f6f8"/>
 <text x="48" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">Post</text>
 <text x="250" y="1056" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 42</text>

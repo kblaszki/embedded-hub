@@ -11,7 +11,8 @@ module lower() {
             for (sx = [-1, 1])
                 translate([sx * (plate_w / 2 + side_w / 2 - 0.1), side_y, plate_t / 2])
                     cube([side_w + 0.2, side_l, plate_t], center = true);
-            // Posts stand on the plate. The 0.2 mm overlap joins each one to it.
+            // Inner posts overlap the plate by 0.2 mm so they join it.
+            // The outer post's 0.5 mm past the edge runs from the bottom of the plate.
             for (sx = [-1, 1], sy = [-1, 1]) {
                 mount_y = sy * (wheelbase / 2 - mount_off);
                 outer_x = sx > 0
@@ -19,8 +20,8 @@ module lower() {
                     : -plate_w / 2 - mount_overhang;
                 gap_face = plate_w / 2 + mount_overhang - mount_outer_t - mount_span;
                 inner_x = sx > 0 ? gap_face - mount_t : -gap_face;
-                translate([outer_x, mount_y - mount_l / 2, plate_t - 0.2])
-                    cube([mount_outer_t, mount_l, mount_h + 0.2]);
+                translate([outer_x, mount_y - mount_l / 2, 0])
+                    cube([mount_outer_t, mount_l, plate_t + mount_h]);
                 translate([inner_x, mount_y - mount_l / 2, plate_t - 0.2])
                     cube([mount_t, mount_l, mount_h + 0.2]);
             }

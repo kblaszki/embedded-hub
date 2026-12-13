@@ -15,7 +15,7 @@ wheelbase = 120; // front axle to rear axle
 wheel_d = 65;
 
 // Motor post. Two per motor, 12.5 mm along the car, 23 mm above the plate.
-// The inner post is 3.6 mm thick. The outer one is 2.5 mm thick and stands 0.5 mm past the side edge.
+// The inner post is 3.6 mm thick. The outer one is 2.5 mm thick and stands 0.5 mm past the side edge, from the bottom of the plate.
 // mount_span is the clear gap between the facing faces of one pair.
 mount_l = 12.5;
 mount_t = 3.6;
