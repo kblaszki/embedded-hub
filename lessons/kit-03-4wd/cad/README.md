@@ -6,7 +6,7 @@ Each file is one printed part. `assembly.scad` only stacks them for a preview.
 
 | File | What it is |
 | --- | --- |
-| `lower.scad` | Lower deck. Bracket feet, four encoder windows, L298N holes, two side openings, posts, a cable hole, a front lip, two rear sonar bolts |
+| `lower.scad` | Lower deck. Bracket feet, four encoder windows, L298N holes, two side ears, posts, a cable hole, a front lip, two rear sonar bolts |
 | `lower-plate.svg` | Dimensioned drawing of that deck: top view, front view, one station enlarged |
 | `upper.scad` | Upper deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
 | `standoff.scad` | One post. Print four. An M3 nut presses into each end |
@@ -54,7 +54,7 @@ Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, 
 - Posts: M3 through both plates. `deck_gap` (default 38 mm) is the air between them, so the bridge heatsink stays open. The upper window is there so the bridge screws can still be turned.
 - Line sensors: three pairs of slots on the hanger, about 4–18 mm above the floor once the plate sits at `ride` (default 17 mm).
 - Rear sonar: two M3 holes at ±28 mm, 8 mm in from the rear edge. `rear-sonar.scad` bolts there and holds an HC-SR04 looking back, 41 mm between its holes.
-- Side openings: two 25 × 35 mm holes, 25 mm across the car and 35 mm along it. Centres at ±39 mm and y = 0, midway between the axles. About 6 mm of plate stays to the side edge and to the L298N holes.
+- Side ears: the plate itself sticks out 25 mm past each side edge, 35 mm along the car, centred midway between the axles. Same 4 mm thickness as the deck.
 - Battery holder: it does not fit on the lower plate between the motors and the bridge. The strap slots on the upper deck are the pocket. A tray waits until the holder is measured.
 
 `ride` is only used by the hanger length and the preview. The plates themselves are flat.

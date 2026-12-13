@@ -8,6 +8,11 @@ module lower() {
             plate(plate_w, plate_l, plate_t, corner_r);
             translate([-46, plate_l / 2 - 4, plate_t])
                 cube([92, 4, 12]);
+            // 25 mm out past the side edge, 35 mm along the car, centred between the axles.
+            // The extra 0.2 mm overlaps the plate so the ear joins it.
+            for (sx = [-1, 1])
+                translate([sx * (plate_w / 2 + side_w / 2 - 0.1), side_y, plate_t / 2])
+                    cube([side_w + 0.2, side_l, plate_t], center = true);
         }
         // 12.5 mm along the side. The 3.6 mm width is centred on the outer
         // edge, so the plate loses 1.8 mm and the notch stays open outward.
@@ -32,10 +37,6 @@ module lower() {
                 hole_z(m3, plate_t + 2);
         translate([0, l298_y, plate_t / 2])
             cube([16, 16, plate_t + 2], center = true);
-        // 35 mm along the car, 25 mm across, centred between the axles.
-        for (sx = [-1, 1])
-            translate([sx * side_x, side_y, plate_t / 2])
-                cube([side_w, side_l, plate_t + 2], center = true);
         for (x = [-hanger_hole_x, hanger_hole_x])
             translate([x, plate_l / 2 - 2, plate_t + 6])
                 rotate([-90, 0, 0]) hole_z(m3, 12);

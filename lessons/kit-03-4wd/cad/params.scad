@@ -61,12 +61,10 @@ encoder_l = 20;
 encoder_from_edge = 26;
 encoder_x = plate_w / 2 - encoder_from_edge - encoder_w / 2;
 
-// Two openings, one each side, midway between the axles.
-// 35 mm along the car, 25 mm across. The centre sits in the bay
-// between the bridge holes and the side edge, leaving about 6 mm each way.
+// Ears of the plate, one each side, midway between the axles.
+// 35 mm along the car, 25 mm sticking out past the side edge.
 side_l = 35;
 side_w = 25;
-side_x = 39;
 side_y = 0;
 
 // Rear HC-SR04. Two M3 holes in the lower plate; the bar carries the module.
