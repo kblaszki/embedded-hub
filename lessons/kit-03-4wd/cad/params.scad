@@ -10,16 +10,16 @@ ride = 17;       // plate bottom above the floor
 wheelbase = 120; // front axle to rear axle
 wheel_d = 65;
 
-// Motor post. Two per motor, 12.5 mm along the car, 3.6 mm thick, 20 mm above the plate.
+// Motor post. Two per motor, 12.5 mm along the car, 3.6 mm thick, 23 mm above the plate.
 // The outer post sits fully on the plate, its outer face on the side edge.
 // 19 mm of clear air stays between the facing faces. Screws go across the car.
 mount_l = 12.5;
 mount_t = 3.6;
-mount_h = 20;
+mount_h = 23;
 mount_span = 19;
 mount_off = 21;          // posts sit this far toward the centre of the car from the axle
 mount_hole = 3.2;        // M3 clearance
-mount_hole_z = [2, 17];  // hole centres, above the plate top
+mount_hole_z = [2.5, 19.5]; // hole centres, above the plate top
 
 l298_pitch = 37;
 l298_y = 0;

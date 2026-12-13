@@ -116,7 +116,7 @@
 <text x="571.0" y="141.0" fill="#1c2430" font-family="sans-serif" font-size="12">post, 4 off</text>
 <text x="571.0" y="155.0" fill="#5c6770" font-family="sans-serif" font-size="11">dia 3.4, at +/- 42, +/- 86</text>
 <text x="571.0" y="284.0" fill="#1c2430" font-family="sans-serif" font-size="12">motor post, detail A</text>
-<text x="571.0" y="298.0" fill="#5c6770" font-family="sans-serif" font-size="11">3.6 x 12.5, 20 tall, at +/- 39</text>
+<text x="571.0" y="298.0" fill="#5c6770" font-family="sans-serif" font-size="11">3.6 x 12.5, 23 tall, at +/- 39</text>
 <text x="654.0" y="324.0" fill="#1c2430" font-family="sans-serif" font-size="12">L298N, 4 off</text>
 <text x="654.0" y="338.0" fill="#5c6770" font-family="sans-serif" font-size="11">dia 3.4, on a 37 square</text>
 <path d="M436.25,412.25 L436.25,647.50" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
@@ -138,17 +138,17 @@
 <text x="1068" y="28" text-anchor="middle" fill="#1c2430" font-family="sans-serif" font-size="15" font-weight="700">Detail A</text>
 <text x="1068" y="46" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="12">One motor post, from the side. All eight match. 6 px per mm.</text>
 <rect x="900" y="280" width="200" height="24" fill="#eceae6" stroke="#3f3f46" stroke-width="1.3"/>
-<rect x="962.5" y="160" width="75" height="120" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.4"/>
-<circle cx="1000" cy="268" r="9.6" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.2"/>
-<circle cx="1000" cy="178" r="9.6" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.2"/>
-<path d="M1055,160 V280" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
-<text x="1068" y="224" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 1068 220)">20</text>
-<path d="M1037.5,160 L1059,160" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<rect x="962.5" y="142" width="75" height="138" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.4"/>
+<circle cx="1000" cy="265" r="9.6" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.2"/>
+<circle cx="1000" cy="163" r="9.6" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.2"/>
+<path d="M1055,142 V280" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
+<text x="1068" y="211" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-90 1068 211)">23</text>
+<path d="M1037.5,142 L1059,142" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
 <path d="M1037.5,280 L1059,280" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M900,268 H962.5" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<path d="M900,178 H962.5" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
-<text x="890" y="272" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">2</text>
-<text x="890" y="182" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">17</text>
+<path d="M900,265 H962.5" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<path d="M900,163 H962.5" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<text x="890" y="269" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">2.5</text>
+<text x="890" y="167" text-anchor="end" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">19.5</text>
 <text x="1000" y="330" text-anchor="middle" fill="#5c6770" font-family="sans-serif" font-size="11">12.5 along the car, 3.6 thick. Holes dia 3.2, heights above the plate.</text>
 <text x="48" y="820" fill="#1c2430" font-family="sans-serif" font-size="13" font-weight="700">Coordinates, from the centre of the top view</text>
 <rect x="44" y="822" width="820" height="20" fill="#e7eef6"/>
@@ -170,7 +170,7 @@
 <text x="48" y="896" fill="#1c2430" font-family="sans-serif" font-size="12">Inner motor post</text>
 <text x="250" y="896" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 33.6</text>
 <text x="470" y="896" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 39</text>
-<text x="640" y="896" fill="#1c2430" font-family="sans-serif" font-size="12">3.6 x 12.5, 20 tall</text>
+<text x="640" y="896" fill="#1c2430" font-family="sans-serif" font-size="12">3.6 x 12.5, 23 tall</text>
 <rect x="44" y="902" width="820" height="20" fill="#ffffff"/>
 <text x="48" y="916" fill="#1c2430" font-family="sans-serif" font-size="12">Outer motor post</text>
 <text x="250" y="916" fill="#1c2430" font-family="sans-serif" font-size="12">+/- 56.2</text>
@@ -198,6 +198,6 @@
 <text x="640" y="996" fill="#1c2430" font-family="sans-serif" font-size="12">4 x 8, 1 mm off the board</text>
 <text x="48" y="1022" fill="#5c6770" font-family="sans-serif" font-size="11">+X to the right, +Y toward FRONT. Both ends of the plate match, and the left repeats the right.</text>
 <text x="48" y="1040" fill="#5c6770" font-family="sans-serif" font-size="11">Clear gap between the facing edges of the front and rear feet: 65.5. The feet sit 21 mm toward the centre from the axle. Side edge to a post: 16. End to a post: 9. End to an axle: 35.</text>
-<text x="48" y="1058" fill="#5c6770" font-family="sans-serif" font-size="11">Plate 116 x 190 x 4, corners R4. Motor posts stand 20 mm above it. Screw holes, dia 3.2, are 2 mm and 17 mm above the plate.</text>
+<text x="48" y="1058" fill="#5c6770" font-family="sans-serif" font-size="11">Plate 116 x 190 x 4, corners R4. Motor posts stand 23 mm above it. Screw holes, dia 3.2, are 2.5 mm and 19.5 mm above the plate.</text>
 <text x="48" y="1076" fill="#5c6770" font-family="sans-serif" font-size="11">Encoder slots are 7 mm across and 20 mm along, centred on the axle. The outer face is 26 mm from the side edge, so 1.6 mm of plate stays before the inner foot.</text>
 </svg>
