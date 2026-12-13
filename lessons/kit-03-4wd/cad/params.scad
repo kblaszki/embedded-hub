@@ -7,7 +7,7 @@ corner_r = 4;
 // Lower deck only. Each end grows by end_ext, and that added band is end_widen
 // wider than the middle (half of that on each side). The upper deck is unchanged.
 end_ext = 30;
-end_widen = 25;
+end_widen = 50;
 deck_gap = 38;   // clear air between the two plates
 ride = 17;       // plate bottom above the floor
 
