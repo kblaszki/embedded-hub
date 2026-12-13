@@ -32,6 +32,10 @@ module lower() {
                 hole_z(m3, plate_t + 2);
         translate([0, l298_y, plate_t / 2])
             cube([16, 16, plate_t + 2], center = true);
+        // 35 mm along the car, 25 mm across, centred between the axles.
+        for (sx = [-1, 1])
+            translate([sx * side_x, side_y, plate_t / 2])
+                cube([side_w, side_l, plate_t + 2], center = true);
         for (x = [-hanger_hole_x, hanger_hole_x])
             translate([x, plate_l / 2 - 2, plate_t + 6])
                 rotate([-90, 0, 0]) hole_z(m3, 12);
