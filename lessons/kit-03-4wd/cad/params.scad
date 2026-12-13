@@ -10,14 +10,16 @@ ride = 17;       // plate bottom above the floor
 wheelbase = 120; // front axle to rear axle
 wheel_d = 65;
 
-// Foot of the stock motor bracket: 12.5 mm along the side, 3.6 mm wide.
-// The rectangle sits on the outer edge, so only half the width enters the plate.
+// Motor post. Two per motor, 12.5 mm along the car, 3.6 mm thick, 20 mm above the plate.
+// The outer post sits fully on the plate, its outer face on the side edge.
+// 19 mm of clear air stays between the facing faces. Screws go across the car.
 mount_l = 12.5;
-mount_w = 3.6;
-mount_bite = mount_w / 2; // 1.8 mm in from the outside edge
-mount_span = 19;           // clear gap between the facing edges of the two feet
-mount_inner = mount_bite + mount_span + mount_w / 2; // side edge to centre of the inner foot, 22.6
-mount_off = 21; // feet sit this far toward the centre of the car from the axle
+mount_t = 3.6;
+mount_h = 20;
+mount_span = 19;
+mount_off = 21;          // posts sit this far toward the centre of the car from the axle
+mount_hole = 3.2;        // M3 clearance
+mount_hole_z = [2, 17];  // hole centres, above the plate top
 
 l298_pitch = 37;
 l298_y = 0;
