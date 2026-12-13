@@ -31,6 +31,10 @@
 <rect x="526.00" y="441.88" width="9.00" height="31.25" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.1"/>
 <rect x="469.50" y="246.88" width="9.00" height="31.25" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.1"/>
 <rect x="526.00" y="246.88" width="9.00" height="31.25" fill="#d6d3d1" stroke="#3f3f46" stroke-width="1.1"/>
+<path d="M478.50,278.13 V298.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<path d="M526.00,278.13 V298.00" fill="none" stroke="#1d4f91" stroke-width="0.7"/>
+<path d="M478.50,294.00 H526.00" fill="none" stroke="#1d4f91" stroke-width="1" marker-start="url(#arr0)" marker-end="url(#arr)"/>
+<text x="502.25" y="290.00" text-anchor="middle" fill="#1d4f91" font-family="sans-serif" font-size="12" font-weight="700">19</text>
 <circle cx="343.75" cy="406.25" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
 <path d="M336.50,406.25 H351.00 M343.75,399.00 V413.50" fill="none" stroke="#5c6770" stroke-width="0.6"/>
 <circle cx="343.75" cy="313.75" r="4.25" fill="#f4f6f8" stroke="#1c2430" stroke-width="1.1"/>
