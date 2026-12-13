@@ -7,6 +7,22 @@ module plate(w, l, t, r) {
                 square([w, l], center = true);
 }
 
+// Both decks. The middle is w by l. Each end adds ext and is widen wider in total.
+module deck_plate(w, l, t, r, ext, widen) {
+    hw = w / 2;
+    hh = l / 2;
+    ew = hw + widen / 2;
+    eh = hh + ext;
+    linear_extrude(t)
+        offset(r = r)
+            offset(delta = -r)
+                polygon([
+                    [ ew,  eh], [-ew,  eh], [-ew,  hh], [-hw,  hh],
+                    [-hw, -hh], [-ew, -hh], [-ew, -eh], [ ew, -eh],
+                    [ ew, -hh], [ hw, -hh], [ hw,  hh], [ ew,  hh]
+                ]);
+}
+
 module hole_z(d, h) {
     cylinder(h = h, d = d, center = true, $fn = 24);
 }

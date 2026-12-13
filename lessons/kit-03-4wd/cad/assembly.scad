@@ -12,7 +12,7 @@ for (s = standoff_xy)
     translate([s[0], s[1], ride + plate_t])
         standoff();
 
-translate([0, plate_l / 2 + 16, ride + plate_t + deck_gap + 20])
+translate([0, plate_l / 2 + end_ext + 16, ride + plate_t + deck_gap + 20])
     sonar();
 
 // Tires on the outer shafts, slotted discs in the lower-plate windows.

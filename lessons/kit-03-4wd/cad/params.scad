@@ -54,10 +54,10 @@ uno_holes = [
     [66.04, 35.56]
 ];
 uno_x0 = -53.34 / 2;   // board centred; local +y runs to world +X
-uno_y0 = -plate_l / 2; // USB edge on the rear of the plate; local +x runs to world +Y
+uno_y0 = -(plate_l / 2 + end_ext); // USB edge on the rear of the plate; local +x runs to world +Y
 
 sg90_pitch = 27.2;
-servo_y = plate_l / 2 - 22;
+servo_y = plate_l / 2 + end_ext - 22; // 22 mm in from the outer front edge
 
 hcsr04_pitch = 41;
 

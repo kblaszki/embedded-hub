@@ -2,26 +2,10 @@
 include <params.scad>
 use <shapes.scad>
 
-// Middle is plate_w wide. Each end adds end_ext and is end_widen wider in total.
-module lower_deck_plate() {
-    hw = plate_w / 2;
-    hh = plate_l / 2;
-    ew = hw + end_widen / 2;
-    eh = hh + end_ext;
-    linear_extrude(plate_t)
-        offset(r = corner_r)
-            offset(delta = -corner_r)
-                polygon([
-                    [ ew,  eh], [-ew,  eh], [-ew,  hh], [-hw,  hh],
-                    [-hw, -hh], [-ew, -hh], [-ew, -eh], [ ew, -eh],
-                    [ ew, -hh], [ hw, -hh], [ hw,  hh], [ ew,  hh]
-                ]);
-}
-
 module lower() {
     difference() {
         union() {
-            lower_deck_plate();
+            deck_plate(plate_w, plate_l, plate_t, corner_r, end_ext, end_widen);
             // 25 mm out past the side edge, 35 mm along the car, centred between the axles.
             // The extra 0.2 mm overlaps the plate so the ear joins it.
             for (sx = [-1, 1])

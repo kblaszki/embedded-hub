@@ -8,7 +8,7 @@ Each file is one printed part. `assembly.scad` only stacks them for a preview.
 | --- | --- |
 | `lower.scad` | Lower deck. Eight motor posts, four encoder windows, L298N holes, two side ears, deck posts, a cable hole. Both ends are the same |
 | `lower-plate.svg` | Dimensioned drawing of that deck: top view, front view, one station enlarged |
-| `upper.scad` | Upper deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
+| `upper.scad` | Upper deck, same ends as the lower deck. Uno R3 holes (USB off the rear edge), battery-strap slots, SG90, a window over the bridge |
 | `standoff.scad` | One post. Print four. An M3 nut presses into each end |
 | `hanger.scad` | Line-sensor bar. Prints flat. Not mounted yet; the lower deck has no lip |
 | `sonar.scad` | HC-SR04 strap for the servo horn |
@@ -50,8 +50,8 @@ Each inner shaft has a 7 × 20 mm slot, 7 mm across the car and 20 mm along it, 
 - L298N: four holes on a 37 mm square. Change `l298_pitch` if a screw misses (37 or 37.5 are both common). Two 4 × 8 mm slots sit one each side of the module, 8 mm along the board and 4 mm away from it, 1 mm clear of a 43 mm board (`l298_board`).
 - Uno: the four R3 holes, which are not a rectangle. Nylon screws, so a steel screw does not short the ground ring.
 - Standoffs: M3 through both plates. `deck_gap` (default 38 mm) is the air between them, so the bridge heatsink stays open. The upper window is there so the bridge screws can still be turned.
-- Ends: the lower deck is the same at the front and the rear. Each end adds 30 mm (`end_ext`), and that added band is 50 mm wider than the middle (`end_widen`), 25 mm on each side. Overall the lower deck is 250 mm long and 166 mm wide at the ends. The upper deck stays 116 × 190. The lip, the hanger, and the rear sonar bolts are off the plate for now. `hanger.scad` and `rear-sonar.scad` are still in the folder.
-- Side ears: the plate itself sticks out 25 mm past each side edge, 35 mm along the car, centred midway between the axles. Same 4 mm thickness as the deck.
+- Ends: both decks are the same at the front and the rear. Each end adds 30 mm (`end_ext`), and that added band is 50 mm wider than the middle (`end_widen`), 25 mm on each side. Overall each deck is 250 mm long and 166 mm wide at the ends. The USB edge of the Uno sits on the new rear edge, and the servo stays 22 mm in from the new front edge. The lip, the hanger, and the rear sonar bolts are off the plate for now. `hanger.scad` and `rear-sonar.scad` are still in the folder.
+- Side ears: the lower plate sticks out 25 mm past each side edge, 35 mm along the car, centred midway between the axles. Same 4 mm thickness as the deck. The upper deck has no ears.
 - Battery holder: it does not fit on the lower plate between the motors and the bridge. The strap slots on the upper deck are the pocket. A tray waits until the holder is measured.
 
 `ride` is the plate height in the preview. The plates themselves are flat.

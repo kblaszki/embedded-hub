@@ -4,7 +4,7 @@ use <shapes.scad>
 
 module upper() {
     difference() {
-        plate(plate_w, plate_l, plate_t, corner_r);
+        deck_plate(plate_w, plate_l, plate_t, corner_r, end_ext, end_widen);
         for (h = uno_holes)
             translate([uno_x0 + h[1], uno_y0 + h[0], plate_t / 2])
                 hole_z(m3, plate_t + 2);
